@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000766",
+  "collectedAt": "2025-11-14 09:18:06",
+  "profile": {
+    "playerID": "0000000766",
+    "name": "Rudy Owens",
+    "nameFirst": "Rudy",
+    "nameLast": "Owens",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "104",
+    "born": "1987-12-18",
+    "debut": "2016-03-19",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781980179930085/S0000000766.jpg",
+    "imagePath": "photos\\0000000766.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Rudy Owens",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781980179930085/S0000000766.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Rudy Owens",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640413016080434"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000000766",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 10,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 57.1,
+        "Whip": 1.5,
+        "Era": 6.593,
+        "PlateAppearances": 260,
+        "PitchCnt": 975,
+        "HittingCnt": 71,
+        "HomeRunCnt": 7,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 52,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 43,
+        "EarnedRunCnt": 42,
+        "GroundOut": 71,
+        "FlyOut": 45,
+        "Goao": 1.5777,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3021,
+        "Bbk": 0.403,
+        "K9": 8.162,
+        "B9": 2.354,
+        "H9": 11.145
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Rudy Owens",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641285290747159"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000000766",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 4,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

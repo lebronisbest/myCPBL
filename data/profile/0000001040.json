@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001040",
+  "collectedAt": "2025-11-12 08:34:43",
+  "profile": {
+    "playerID": "0000001040",
+    "name": "FU Wei Yao",
+    "nameFirst": "Wei Yao",
+    "nameLast": "FU",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "73",
+    "born": "1992-05-06",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

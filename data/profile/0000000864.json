@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000864",
+  "collectedAt": "2025-11-12 08:34:31",
+  "profile": {
+    "playerID": "0000000864",
+    "name": "Rudy Pemberton",
+    "nameFirst": "Rudy",
+    "nameLast": "Pemberton",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "26",
+    "height": "185",
+    "weight": "130",
+    "born": "1969-12-02",
+    "debut": "2006-04-29",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Rudy Pemberton",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Rudy Pemberton",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640294178463333"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000864",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 15,
+        "PlateAppearances": 57,
+        "HitCnt": 52,
+        "RunBattedINCnt": 13,
+        "ScoreCnt": 5,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 8,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 28,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3157,
+        "Slg": 0.5384,
+        "Avg": 0.2692,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 19,
+        "FlyOut": 11,
+        "Goao": 1.7272,
+        "Ops": 0.854,
+        "SB": 0.0,
+        "TA": 0.8,
+        "Ssa": 442.23,
+        "Xbh": 6,
+        "Bbk": 0.444
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Rudy Pemberton",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640884366499054"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000864",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "OF",
+        "DefendCnt": 12,
+        "PutoutCnt": 12,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2006": [
+        {
+          "SId": {
+            "Value": "0O325771788498955975"
+          },
+          "Cdt": "2024-11-20T21:26:18",
+          "Mdt": "2024-11-20T21:26:18",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000000864",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 45,
+          "HitCnt": 40,
+          "RunBattedINCnt": 7,
+          "HittingCnt": 8,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 13,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 16,
+          "FlyOuts": 9,
+          "Slg": 0.325,
+          "Obp": 0.2666,
+          "Avg": 0.2,
+          "Ops": 0.592,
+          "Goao": 1.7777
+        },
+        {
+          "SId": {
+            "Value": "0O325771783760339489"
+          },
+          "Cdt": "2024-11-20T21:26:18",
+          "Mdt": "2024-11-20T21:26:18",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000000864",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 12,
+          "HitCnt": 12,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 6,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 3,
+          "TotalBases": 15,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 3,
+          "FlyOuts": 2,
+          "Slg": 1.25,
+          "Obp": 0.5,
+          "Avg": 0.5,
+          "Ops": 1.75,
+          "Goao": 1.5
+        }
+      ]
+    }
+  }
+}

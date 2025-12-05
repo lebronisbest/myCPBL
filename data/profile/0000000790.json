@@ -1,0 +1,365 @@
+{
+  "playerID": "0000000790",
+  "collectedAt": "2025-11-12 08:34:15",
+  "profile": {
+    "playerID": "0000000790",
+    "name": "CHEN Shih Feng",
+    "nameFirst": "Shih Feng",
+    "nameLast": "CHEN",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "50",
+    "height": "174",
+    "weight": "95",
+    "born": "1978-01-02",
+    "debut": "2003-03-07",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "CHEN Shih Feng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Shih Feng",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435147402684227"
+        },
+        "Cdt": "2021-08-02T12:05:14",
+        "Mdt": "2021-08-02T12:05:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000790",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 59,
+        "PlateAppearances": 155,
+        "HitCnt": 148,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 5,
+        "HittingCnt": 32,
+        "OneBaseHitCnt": 22,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 46,
+        "StrikeOutCnt": 44,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2368,
+        "Slg": 0.3108,
+        "Avg": 0.2162,
+        "DoublePlayBatCnt": 5,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 42,
+        "FlyOut": 33,
+        "Goao": 1.2727,
+        "Ops": 0.548,
+        "SB": 0.5,
+        "TA": 0.418,
+        "Ssa": 332.216,
+        "Xbh": 10,
+        "Bbk": 0.09
+      },
+      {
+        "Name": "CHEN Shih Feng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Shih Feng",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435452932171544"
+        },
+        "Cdt": "2021-08-02T12:05:45",
+        "Mdt": "2021-08-02T12:05:45",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000790",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 16,
+        "PlateAppearances": 19,
+        "HitCnt": 18,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 7,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1052,
+        "Slg": 0.0555,
+        "Avg": 0.0555,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 4,
+        "Goao": 1.5,
+        "Ops": 0.161,
+        "SB": 0.0,
+        "TA": 0.1111,
+        "Ssa": 56.555,
+        "Xbh": 0,
+        "Bbk": 0.142
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "CHEN Shih Feng",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446808187522929"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000790",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 58,
+        "DefendStationName": "C",
+        "DefendCnt": 273,
+        "PutoutCnt": 236,
+        "AssistCnt": 31,
+        "ErrorCnt": 6,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 4,
+        "CaughtStealingCnt": 16,
+        "StealCnt": 50,
+        "CSPct": 0.2424,
+        "Fpct": 0.978,
+        "TotalYearGames": 58
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2003": [
+        {
+          "SId": {
+            "Value": "0M015147522965927599"
+          },
+          "Cdt": "2022-01-15T04:05:51",
+          "Mdt": "2022-01-15T04:05:51",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000790",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 135,
+          "HitCnt": 128,
+          "RunBattedINCnt": 5,
+          "HittingCnt": 29,
+          "OneBaseHitCnt": 20,
+          "TwoBaseHitCnt": 7,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 42,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 36,
+          "GroundOuts": 37,
+          "FlyOuts": 29,
+          "Slg": 0.3281,
+          "Obp": 0.25,
+          "Avg": 0.2265,
+          "Ops": 0.578,
+          "Goao": 1.2758
+        },
+        {
+          "SId": {
+            "Value": "0M015147528237401003"
+          },
+          "Cdt": "2022-01-15T04:05:51",
+          "Mdt": "2022-01-15T04:05:51",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000790",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 20,
+          "HitCnt": 20,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 5,
+          "FlyOuts": 4,
+          "Slg": 0.2,
+          "Obp": 0.15,
+          "Avg": 0.15,
+          "Ops": 0.35,
+          "Goao": 1.25
+        }
+      ],
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015138794684597178"
+          },
+          "Cdt": "2022-01-15T03:51:19",
+          "Mdt": "2022-01-15T03:51:19",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000790",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 13,
+          "HitCnt": 12,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 5,
+          "FlyOuts": 1,
+          "Slg": 0.0833,
+          "Obp": 0.1538,
+          "Avg": 0.0833,
+          "Ops": 0.237,
+          "Goao": 5.0
+        },
+        {
+          "SId": {
+            "Value": "0M015138799956981682"
+          },
+          "Cdt": "2022-01-15T03:51:19",
+          "Mdt": "2022-01-15T03:51:19",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000790",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 6,
+          "HitCnt": 6,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 1,
+          "FlyOuts": 3,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.3333
+        }
+      ]
+    }
+  }
+}

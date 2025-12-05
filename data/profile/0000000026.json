@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000026",
+  "collectedAt": "2025-11-14 09:16:38",
+  "profile": {
+    "playerID": "0000000026",
+    "name": "Randi Mallard",
+    "nameFirst": "Randi",
+    "nameLast": "Mallard",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "189",
+    "weight": "100",
+    "born": "1975-09-11",
+    "debut": "2003-03-22",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Randi Mallard",
+        "PersKindCode": "A",
+        "TeamAbbrName": "AGANS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Randi Mallard",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214449466826445653"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000026",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 6.2,
+        "Whip": 1.8,
+        "Era": 0.0,
+        "PlateAppearances": 30,
+        "PitchCnt": 112,
+        "HittingCnt": 7,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 9,
+        "FlyOut": 4,
+        "Goao": 2.25,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2916,
+        "Bbk": 1.0,
+        "K9": 6.75,
+        "B9": 6.75,
+        "H9": 9.45
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "AGANS",
+        "Engname": "Randi Mallard",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214445995444049234"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000026",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

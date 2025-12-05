@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000407",
+  "collectedAt": "2025-11-12 08:32:46",
+  "profile": {
+    "playerID": "0000000407",
+    "name": "Tauarez Ramon",
+    "nameFirst": "Tauarez",
+    "nameLast": "Ramon",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "75",
+    "born": "1968-11-12",
+    "debut": "1994-06-17",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Tauarez Ramon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Tauarez Ramon",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214434984416041117"
+        },
+        "Cdt": "2021-08-02T12:04:57",
+        "Mdt": "2021-08-02T12:04:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000407",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 14,
+        "PlateAppearances": 48,
+        "HitCnt": 39,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 6,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 14,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 14,
+        "StrikeOutCnt": 6,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.4468,
+        "Slg": 0.3589,
+        "Avg": 0.3589,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 14,
+        "FlyOut": 7,
+        "Goao": 2.0,
+        "Ops": 0.806,
+        "SB": 0.6666,
+        "TA": 0.9259,
+        "Ssa": 387.974,
+        "Xbh": 0,
+        "Bbk": 1.166
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Tauarez Ramon",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214445945156414778"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000407",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 14,
+        "DefendStationName": "SS",
+        "DefendCnt": 63,
+        "PutoutCnt": 18,
+        "AssistCnt": 40,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 5,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9206,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1994": [
+        {
+          "SId": {
+            "Value": "0M015223241116442499"
+          },
+          "Cdt": "2022-01-15T06:12:04",
+          "Mdt": "2022-01-15T06:12:04",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000000407",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 39,
+          "HitCnt": 33,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 12,
+          "OneBaseHitCnt": 12,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 12,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 4,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 14,
+          "FlyOuts": 6,
+          "Slg": 0.3636,
+          "Obp": 0.421,
+          "Avg": 0.3636,
+          "Ops": 0.785,
+          "Goao": 2.3333
+        },
+        {
+          "SId": {
+            "Value": "0M015223247478937902"
+          },
+          "Cdt": "2022-01-15T06:12:04",
+          "Mdt": "2022-01-15T06:12:04",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000000407",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 9,
+          "HitCnt": 6,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.3333,
+          "Obp": 0.5555,
+          "Avg": 0.3333,
+          "Ops": 0.889,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

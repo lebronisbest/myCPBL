@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000868",
+  "collectedAt": "2025-11-14 09:18:14",
+  "profile": {
+    "playerID": "0000000868",
+    "name": "Jose Santiago",
+    "nameFirst": "Jose",
+    "nameLast": "Santiago",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "95",
+    "born": "1974-11-15",
+    "debut": "2006-08-12",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782009875029183/S0000000868.jpg",
+    "imagePath": "photos\\0000000868.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jose Santiago",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/files/atts/0L087782009875029183/S0000000868.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jose Santiago",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640368555689448"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000868",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PitchStarting": 3,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 14.1,
+        "Whip": 2.093,
+        "Era": 5.651,
+        "PlateAppearances": 74,
+        "PitchCnt": 258,
+        "HittingCnt": 22,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 9,
+        "GroundOut": 27,
+        "FlyOut": 11,
+        "Goao": 2.4545,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3492,
+        "Bbk": 1.333,
+        "K9": 3.767,
+        "B9": 5.023,
+        "H9": 13.813
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Jose Santiago",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641384967459743"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000868",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

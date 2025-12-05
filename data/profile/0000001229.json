@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001229",
+  "collectedAt": "2025-11-12 08:34:50",
+  "profile": {
+    "playerID": "0000001229",
+    "name": "HUANG Chia Wei",
+    "nameFirst": "Chia Wei",
+    "nameLast": "HUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "80",
+    "born": "1992-04-09",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007557",
+  "collectedAt": "2025-11-12 08:25:36",
+  "profile": {
+    "playerID": "0000007557",
+    "name": "NEGISHI Ryo",
+    "nameFirst": "Ryo",
+    "nameLast": "NEGISHI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "23",
+    "height": "177",
+    "weight": "82",
+    "born": "1998-08-05",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "NEGISHI Ryo ",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0P076492691457098580/23根岸涼2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "NEGISHI Ryo ",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702320060871068"
+        },
+        "Cdt": "2025-09-27T19:30:32",
+        "Mdt": "2025-09-27T19:30:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007557",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 21,
+        "PitchStarting": 0,
+        "PitchCloser": 21,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 2,
+        "SaveOK": 2,
+        "SaveFail": 1,
+        "ReliefPointCnt": 2,
+        "InningPitched": 22.1,
+        "Whip": 1.298,
+        "Era": 4.835,
+        "PlateAppearances": 96,
+        "PitchCnt": 360,
+        "HittingCnt": 21,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 21,
+        "WildPitchCnt": 2,
+        "BalkCnt": 1,
+        "RunCnt": 17,
+        "EarnedRunCnt": 12,
+        "GroundOut": 26,
+        "FlyOut": 19,
+        "Goao": 1.3684,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2413,
+        "Bbk": 0.428,
+        "K9": 8.462,
+        "B9": 3.223,
+        "H9": 8.462
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "NEGISHI Ryo ",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702337874653832"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007557",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {}
+}

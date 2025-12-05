@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001228",
+  "collectedAt": "2025-11-12 08:34:49",
+  "profile": {
+    "playerID": "0000001228",
+    "name": "CHIU Hsing Chih",
+    "nameFirst": "Hsing Chih",
+    "nameLast": "CHIU",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "166",
+    "weight": "74",
+    "born": "1992-01-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

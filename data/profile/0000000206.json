@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000206",
+  "collectedAt": "2025-11-12 08:32:00",
+  "profile": {
+    "playerID": "0000000206",
+    "name": "In Gu Park",
+    "nameFirst": "In",
+    "nameLast": "Gu Park",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "75",
+    "born": "1970-12-30",
+    "debut": "1994-04-22",
+    "nationality": "South Korea",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000206.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "In Gu Park",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "In Gu Park",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214435364182858641"
+        },
+        "Cdt": "2021-08-02T12:05:35",
+        "Mdt": "2021-08-02T12:05:35",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000206",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "PlateAppearances": 53,
+        "HitCnt": 48,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 3,
+        "HittingCnt": 6,
+        "OneBaseHitCnt": 5,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 7,
+        "StrikeOutCnt": 12,
+        "StealBaseOKCnt": 3,
+        "Obp": 0.1923,
+        "Slg": 0.1458,
+        "Avg": 0.125,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 3,
+        "GroundOut": 21,
+        "FlyOut": 10,
+        "Goao": 2.1,
+        "Ops": 0.338,
+        "SB": 0.5,
+        "TA": 0.3111,
+        "Ssa": 142.0,
+        "Xbh": 1,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "In Gu Park",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446558514630701"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000206",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "DefendStationName": "OF",
+        "DefendCnt": 32,
+        "PutoutCnt": 30,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9687,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1994": [
+        {
+          "SId": {
+            "Value": "0M015222391023220565"
+          },
+          "Cdt": "2022-01-15T06:10:39",
+          "Mdt": "2022-01-15T06:10:39",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000000206",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 50,
+          "HitCnt": 46,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 12,
+          "GroundOuts": 20,
+          "FlyOuts": 10,
+          "Slg": 0.1304,
+          "Obp": 0.1632,
+          "Avg": 0.1086,
+          "Ops": 0.293,
+          "Goao": 2.0
+        },
+        {
+          "SId": {
+            "Value": "0M015222397395704089"
+          },
+          "Cdt": "2022-01-15T06:10:39",
+          "Mdt": "2022-01-15T06:10:39",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000000206",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 3,
+          "HitCnt": 2,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.5,
+          "Obp": 0.6666,
+          "Avg": 0.5,
+          "Ops": 1.167,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

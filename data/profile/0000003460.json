@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003460",
+  "collectedAt": "2025-11-12 08:21:32",
+  "profile": {
+    "playerID": "0000003460",
+    "name": "LO Kun",
+    "nameFirst": "Kun",
+    "nameLast": "LO",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "172",
+    "weight": "82",
+    "born": "1989-12-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

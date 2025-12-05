@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000378",
+  "collectedAt": "2025-11-14 09:17:25",
+  "profile": {
+    "playerID": "0000000378",
+    "name": "Steve Stowell",
+    "nameFirst": "Steve",
+    "nameLast": "Stowell",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "82",
+    "born": "1965-09-03",
+    "debut": "1993-04-12",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Steve Stowell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Steve Stowell",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449584182903959"
+        },
+        "Cdt": "2021-08-02T12:29:17",
+        "Mdt": "2021-08-02T12:29:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000378",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.1,
+        "Whip": 2.513,
+        "Era": 8.756,
+        "PlateAppearances": 61,
+        "PitchCnt": 230,
+        "HittingCnt": 19,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 17,
+        "FlyOut": 10,
+        "Goao": 1.7,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.4042,
+        "Bbk": 4.0,
+        "K9": 2.189,
+        "B9": 8.756,
+        "H9": 13.864
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Steve Stowell",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446415281209612"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000378",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 3,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

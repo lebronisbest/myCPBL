@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000883",
+  "collectedAt": "2025-11-12 08:34:36",
+  "profile": {
+    "playerID": "0000000883",
+    "name": "Napoleon Calzado",
+    "nameFirst": "Napoleon",
+    "nameLast": "Calzado",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "34",
+    "height": "185",
+    "weight": "98",
+    "born": "1977-02-09",
+    "debut": "2008-03-28",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Napoleon Calzado",
+        "PersKindCode": "A",
+        "TeamAbbrName": "dmedia T-REX",
+        "AcntImgPath": "/files/atts/0L087782006960231679/S0000000883.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Napoleon Calzado",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325640322747356515"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000883",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 59,
+        "PlateAppearances": 253,
+        "HitCnt": 240,
+        "RunBattedINCnt": 32,
+        "ScoreCnt": 31,
+        "HittingCnt": 75,
+        "OneBaseHitCnt": 60,
+        "TwoBaseHitCnt": 9,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 3,
+        "TotalBases": 99,
+        "StrikeOutCnt": 25,
+        "StealBaseOKCnt": 8,
+        "Obp": 0.3359,
+        "Slg": 0.4125,
+        "Avg": 0.3125,
+        "DoublePlayBatCnt": 11,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 75,
+        "FlyOut": 68,
+        "Goao": 1.1029,
+        "Ops": 0.749,
+        "SB": 0.8888,
+        "TA": 0.6666,
+        "Ssa": 631.5,
+        "Xbh": 15,
+        "Bbk": 0.4
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "dmedia T-REX",
+        "Engname": "Napoleon Calzado",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325641229225670269"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000883",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 57,
+        "DefendStationName": "3B",
+        "DefendCnt": 152,
+        "PutoutCnt": 32,
+        "AssistCnt": 100,
+        "ErrorCnt": 20,
+        "JoinDoublePlayCnt": 11,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8684,
+        "TotalYearGames": 57
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2008": [
+        {
+          "SId": {
+            "Value": "0O325757696605615956"
+          },
+          "Cdt": "2024-11-20T21:02:49",
+          "Mdt": "2024-11-20T21:02:49",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2008",
+          "KindCode": "A",
+          "HitterAcnt": "0000000883",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 197,
+          "HitCnt": 189,
+          "RunBattedINCnt": 24,
+          "HittingCnt": 57,
+          "OneBaseHitCnt": 45,
+          "TwoBaseHitCnt": 6,
+          "ThreeBaseHitCnt": 3,
+          "HomeRunCnt": 3,
+          "TotalBases": 78,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 7,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 20,
+          "GroundOuts": 61,
+          "FlyOuts": 52,
+          "Slg": 0.4126,
+          "Obp": 0.3248,
+          "Avg": 0.3015,
+          "Ops": 0.738,
+          "Goao": 1.173
+        },
+        {
+          "SId": {
+            "Value": "0O325757691977000469"
+          },
+          "Cdt": "2024-11-20T21:02:49",
+          "Mdt": "2024-11-20T21:02:49",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2008",
+          "KindCode": "A",
+          "HitterAcnt": "0000000883",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 56,
+          "HitCnt": 51,
+          "RunBattedINCnt": 8,
+          "HittingCnt": 18,
+          "OneBaseHitCnt": 15,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 21,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 14,
+          "FlyOuts": 16,
+          "Slg": 0.4117,
+          "Obp": 0.375,
+          "Avg": 0.3529,
+          "Ops": 0.787,
+          "Goao": 0.875
+        }
+      ]
+    }
+  }
+}

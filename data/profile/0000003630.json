@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003630",
+  "collectedAt": "2025-11-12 08:22:18",
+  "profile": {
+    "playerID": "0000003630",
+    "name": "TSENG Kuan Chung",
+    "nameFirst": "Kuan Chung",
+    "nameLast": "TSENG",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "67",
+    "born": "1995-06-16",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

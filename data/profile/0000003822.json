@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003822",
+  "collectedAt": "2025-11-14 01:11:40",
+  "profile": {
+    "playerID": "0000003822",
+    "name": "Alfonso Osuna",
+    "nameFirst": "Alfonso",
+    "nameLast": "Osuna",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "89",
+    "born": "1965-08-10",
+    "debut": "1998-05-27",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Alfonso Osuna",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Alfonso Osuna",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449591492396580"
+        },
+        "Cdt": "2021-08-02T12:29:19",
+        "Mdt": "2021-08-02T12:29:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003822",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.1,
+        "Whip": 1.744,
+        "Era": 5.023,
+        "PlateAppearances": 72,
+        "PitchCnt": 277,
+        "HittingCnt": 19,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 16,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 8,
+        "GroundOut": 16,
+        "FlyOut": 14,
+        "Goao": 1.1428,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2968,
+        "Bbk": 0.437,
+        "K9": 10.046,
+        "B9": 3.767,
+        "H9": 11.93
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Alfonso Osuna",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446404321159540"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003822",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

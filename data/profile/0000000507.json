@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000507",
+  "collectedAt": "2025-11-14 09:17:37",
+  "profile": {
+    "playerID": "0000000507",
+    "name": "Joe Petcka",
+    "nameFirst": "Joe",
+    "nameLast": "Petcka",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "85",
+    "born": "1970-10-20",
+    "debut": "1997-07-03",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Joe Petcka",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Joe Petcka",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449696402641368"
+        },
+        "Cdt": "2021-08-02T12:29:29",
+        "Mdt": "2021-08-02T12:29:29",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000507",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 20,
+        "PitchStarting": 1,
+        "PitchCloser": 19,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 33.1,
+        "Whip": 2.19,
+        "Era": 7.29,
+        "PlateAppearances": 173,
+        "PitchCnt": 639,
+        "HittingCnt": 48,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 18,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 35,
+        "EarnedRunCnt": 27,
+        "GroundOut": 41,
+        "FlyOut": 37,
+        "Goao": 1.1081,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3404,
+        "Bbk": 1.611,
+        "K9": 4.86,
+        "B9": 6.75,
+        "H9": 12.96
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Joe Petcka",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446096122769575"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000507",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 20,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 20
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000597",
+  "collectedAt": "2025-11-12 08:33:31",
+  "profile": {
+    "playerID": "0000000597",
+    "name": "Miguel Garcia",
+    "nameFirst": "Miguel",
+    "nameLast": "Garcia",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "83",
+    "born": "1967-04-03",
+    "debut": "1991-07-10",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Miguel Garcia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Miguel Garcia",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449439593445198"
+        },
+        "Cdt": "2021-08-02T12:29:03",
+        "Mdt": "2021-08-02T12:29:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1991",
+        "Acnt": "0000000597",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "PitchStarting": 1,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 11.1,
+        "Whip": 1.764,
+        "Era": 3.97,
+        "PlateAppearances": 54,
+        "PitchCnt": 213,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 5,
+        "GroundOut": 21,
+        "FlyOut": 7,
+        "Goao": 3.0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2631,
+        "Bbk": 1.666,
+        "K9": 4.764,
+        "B9": 7.941,
+        "H9": 7.941
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Miguel Garcia",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446202776984381"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1991",
+        "Acnt": "0000000597",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1991": [
+          {
+            "SId": {
+              "Value": "0M015237492929580423"
+            },
+            "Cdt": "2022-01-15T06:35:48",
+            "Mdt": "2022-01-15T06:35:48",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1991",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000597",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 44,
+            "PitchCnt": 171,
+            "StrikeCnt": 91,
+            "BallCnt": 80,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 16,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3125,
+            "Whip": null,
+            "Goao": 3.2
+          },
+          {
+            "SId": {
+              "Value": "0M015237498291975946"
+            },
+            "Cdt": "2022-01-15T06:35:48",
+            "Mdt": "2022-01-15T06:35:48",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1991",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000597",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 10,
+            "PitchCnt": 40,
+            "StrikeCnt": 20,
+            "BallCnt": 20,
+            "HittingCnt": 0,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.0,
+            "Whip": null,
+            "Goao": 2.5
+          }
+        ]
+      }
+    }
+  }
+}

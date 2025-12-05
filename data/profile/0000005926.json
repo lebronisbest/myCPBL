@@ -1,0 +1,25 @@
+{
+  "playerID": "0000005926",
+  "collectedAt": "2025-11-12 08:24:11",
+  "profile": {
+    "playerID": "0000005926",
+    "name": "YANG Cheng Hao",
+    "nameFirst": "Cheng Hao",
+    "nameLast": "YANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "56",
+    "height": "186",
+    "weight": "93",
+    "born": "1996-12-13",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

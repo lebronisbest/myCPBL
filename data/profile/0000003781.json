@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003781",
+  "collectedAt": "2025-11-14 09:19:24",
+  "profile": {
+    "playerID": "0000003781",
+    "name": "Vasquez Deaza",
+    "nameFirst": "Vasquez",
+    "nameLast": "Deaza",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "83",
+    "born": "1973-07-01",
+    "debut": "1995-04-08",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Vasquez Deaza",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Vasquez Deaza",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449431568488076"
+        },
+        "Cdt": "2021-08-02T12:29:02",
+        "Mdt": "2021-08-02T12:29:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000003781",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "PitchStarting": 8,
+        "PitchCloser": 1,
+        "CompleteGames": 2,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 49.1,
+        "Whip": 1.743,
+        "Era": 4.925,
+        "PlateAppearances": 231,
+        "PitchCnt": 810,
+        "HittingCnt": 64,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 32,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 35,
+        "EarnedRunCnt": 27,
+        "GroundOut": 56,
+        "FlyOut": 55,
+        "Goao": 1.0181,
+        "SacrificeHitCnt": 7,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3232,
+        "Bbk": 0.75,
+        "K9": 5.837,
+        "B9": 4.013,
+        "H9": 11.675
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Vasquez Deaza",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446035588993907"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000003781",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 1,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

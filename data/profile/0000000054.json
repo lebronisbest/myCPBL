@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000054",
+  "collectedAt": "2025-11-12 08:11:46",
+  "profile": {
+    "playerID": "0000000054",
+    "name": "Jose Vargas",
+    "nameFirst": "Jose",
+    "nameLast": "Vargas",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "186",
+    "weight": "85",
+    "born": "1977-03-25",
+    "debut": "2005-03-17",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jose Vargas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jose Vargas",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640231568307256"
+        },
+        "Cdt": "2024-11-20T17:47:02",
+        "Mdt": "2024-11-20T17:47:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000054",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "PitchStarting": 0,
+        "PitchCloser": 10,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.1,
+        "Whip": 1.645,
+        "Era": 7.838,
+        "PlateAppearances": 49,
+        "PitchCnt": 183,
+        "HittingCnt": 13,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 9,
+        "GroundOut": 8,
+        "FlyOut": 10,
+        "Goao": 0.8,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3023,
+        "Bbk": 0.384,
+        "K9": 11.322,
+        "B9": 3.483,
+        "H9": 11.322
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Jose Vargas",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641254342178834"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000054",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325778566207016345"
+            },
+            "Cdt": "2024-11-20T21:37:36",
+            "Mdt": "2024-11-20T21:37:36",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000054",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 38,
+            "PitchCnt": 139,
+            "StrikeCnt": 92,
+            "BallCnt": 47,
+            "HittingCnt": 12,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 0.625
+          },
+          {
+            "SId": {
+              "Value": "0O325778562579590858"
+            },
+            "Cdt": "2024-11-20T21:37:36",
+            "Mdt": "2024-11-20T21:37:36",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000054",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 11,
+            "PitchCnt": 44,
+            "StrikeCnt": 24,
+            "BallCnt": 20,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1428,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

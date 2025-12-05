@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003789",
+  "collectedAt": "2025-11-12 08:23:15",
+  "profile": {
+    "playerID": "0000003789",
+    "name": "Stephen Curry",
+    "nameFirst": "Stephen",
+    "nameLast": "Curry",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "198",
+    "weight": "100",
+    "born": "1965-09-13",
+    "debut": "1996-03-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Stephen Curry",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Stephen Curry",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449657128339299"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000003789",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "PitchStarting": 9,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 49.2,
+        "Whip": 1.369,
+        "Era": 3.442,
+        "PlateAppearances": 229,
+        "PitchCnt": 841,
+        "HittingCnt": 38,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 30,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 8,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 34,
+        "EarnedRunCnt": 19,
+        "GroundOut": 71,
+        "FlyOut": 54,
+        "Goao": 1.3148,
+        "SacrificeHitCnt": 7,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2087,
+        "Bbk": 1.357,
+        "K9": 5.073,
+        "B9": 5.436,
+        "H9": 6.885
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Stephen Curry",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446210669745698"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000003789",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 19,
+        "PutoutCnt": 3,
+        "AssistCnt": 11,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.7368,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1996": [
+          {
+            "SId": {
+              "Value": "0M015206266617729084"
+            },
+            "Cdt": "2022-01-15T05:43:46",
+            "Mdt": "2022-01-15T05:43:46",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1996",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003789",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 173,
+            "PitchCnt": 603,
+            "StrikeCnt": 354,
+            "BallCnt": 249,
+            "HittingCnt": 29,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 5,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 20,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 7,
+            "StrikeOutCnt": 19,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 58,
+            "FlyOuts": 40,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2071,
+            "Whip": null,
+            "Goao": 1.45
+          },
+          {
+            "SId": {
+              "Value": "0M015206261889113597"
+            },
+            "Cdt": "2022-01-15T05:43:46",
+            "Mdt": "2022-01-15T05:43:46",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1996",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003789",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 56,
+            "PitchCnt": 235,
+            "StrikeCnt": 141,
+            "BallCnt": 94,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2142,
+            "Whip": null,
+            "Goao": 0.9285
+          }
+        ]
+      }
+    }
+  }
+}

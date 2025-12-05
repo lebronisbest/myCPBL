@@ -1,0 +1,124 @@
+{
+  "playerID": "0000003821",
+  "collectedAt": "2025-11-14 01:11:39",
+  "profile": {
+    "playerID": "0000003821",
+    "name": "CHIANG Yi Te",
+    "nameFirst": "Yi Te",
+    "nameLast": "CHIANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "81",
+    "born": "1967-05-26",
+    "debut": "1998-05-21",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003821.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "CHIANG Yi Te",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHIANG Yi Te",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435406852776187"
+        },
+        "Cdt": "2021-08-02T12:05:40",
+        "Mdt": "2021-08-02T12:05:40",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003821",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 7,
+        "PlateAppearances": 11,
+        "HitCnt": 11,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2727,
+        "Slg": 0.2727,
+        "Avg": 0.2727,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 4,
+        "FlyOut": 1,
+        "Goao": 4.0,
+        "Ops": 0.546,
+        "SB": 1.0,
+        "TA": 0.5,
+        "Ssa": 285.727,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "CHIANG Yi Te",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446811433744346"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003821",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 6,
+        "DefendStationName": "C",
+        "DefendCnt": 11,
+        "PutoutCnt": 9,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 5,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

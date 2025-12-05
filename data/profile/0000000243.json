@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000243",
+  "collectedAt": "2025-11-12 08:29:53",
+  "profile": {
+    "playerID": "0000000243",
+    "name": "Matthew Apana",
+    "nameFirst": "Matthew",
+    "nameLast": "Apana",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "95",
+    "born": "1971-01-16",
+    "debut": "1999-08-06",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Matthew Apana",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Matthew Apana",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449398393862122"
+        },
+        "Cdt": "2021-08-02T12:28:59",
+        "Mdt": "2021-08-02T12:28:59",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000243",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 7,
+        "PitchStarting": 4,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 25.0,
+        "Whip": 1.64,
+        "Era": 4.32,
+        "PlateAppearances": 116,
+        "PitchCnt": 430,
+        "HittingCnt": 27,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 8,
+        "BalkCnt": 1,
+        "RunCnt": 19,
+        "EarnedRunCnt": 12,
+        "GroundOut": 47,
+        "FlyOut": 18,
+        "Goao": 2.6111,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2755,
+        "Bbk": 1.4,
+        "K9": 3.6,
+        "B9": 5.04,
+        "H9": 9.72
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Matthew Apana",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446154769278311"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000243",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015174438332270948"
+            },
+            "Cdt": "2022-01-15T04:50:42",
+            "Mdt": "2022-01-15T04:50:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000243",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 73,
+            "PitchCnt": 264,
+            "StrikeCnt": 159,
+            "BallCnt": 105,
+            "HittingCnt": 15,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 35,
+            "FlyOuts": 10,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2459,
+            "Whip": null,
+            "Goao": 3.5
+          },
+          {
+            "SId": {
+              "Value": "0M015174433604664452"
+            },
+            "Cdt": "2022-01-15T04:50:42",
+            "Mdt": "2022-01-15T04:50:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000243",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 43,
+            "PitchCnt": 162,
+            "StrikeCnt": 88,
+            "BallCnt": 74,
+            "HittingCnt": 12,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 12,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3243,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

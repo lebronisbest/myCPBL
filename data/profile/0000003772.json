@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003772",
+  "collectedAt": "2025-11-14 09:19:23",
+  "profile": {
+    "playerID": "0000003772",
+    "name": "Stanley Tarutis",
+    "nameFirst": "Stanley",
+    "nameLast": "Tarutis",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "198",
+    "weight": "98",
+    "born": "1965-08-11",
+    "debut": "1994-06-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Stanley Tarutis",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Stanley Tarutis",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449672689832990"
+        },
+        "Cdt": "2021-08-02T12:29:26",
+        "Mdt": "2021-08-02T12:29:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000003772",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "PitchStarting": 4,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 22.2,
+        "Whip": 1.544,
+        "Era": 5.161,
+        "PlateAppearances": 100,
+        "PitchCnt": 370,
+        "HittingCnt": 27,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 17,
+        "EarnedRunCnt": 13,
+        "GroundOut": 32,
+        "FlyOut": 18,
+        "Goao": 1.7777,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3068,
+        "Bbk": 0.533,
+        "K9": 5.955,
+        "B9": 3.176,
+        "H9": 10.72
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Stanley Tarutis",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446509165405982"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000003772",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 1,
+        "AssistCnt": 4,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.625,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

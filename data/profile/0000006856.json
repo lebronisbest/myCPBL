@@ -1,0 +1,124 @@
+{
+  "playerID": "0000006856",
+  "collectedAt": "2025-11-14 09:20:18",
+  "profile": {
+    "playerID": "0000006856",
+    "name": "TUNG Shun Chieh",
+    "nameFirst": "Shun Chieh",
+    "nameLast": "TUNG",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "81",
+    "born": "2004-03-13",
+    "debut": "2025-04-03",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0N062548652428161593/38董順傑2025.jpg",
+    "imagePath": "photos\\0000006856.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "TUNG Shun Chieh",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0N062548652428161593/38董順傑2025.jpg",
+        "IsAvgQualify": null,
+        "Engname": "TUNG Shun Chieh",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P281549966880423184"
+        },
+        "Cdt": "2025-10-08T15:16:36",
+        "Mdt": "2025-10-08T15:16:36",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000006856",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PlateAppearances": 12,
+        "HitCnt": 12,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 2,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 2,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0833,
+        "Slg": 0.1666,
+        "Avg": 0.0833,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 5,
+        "Goao": 0.6,
+        "Ops": 0.25,
+        "SB": 0.0,
+        "TA": 0.1818,
+        "Ssa": 95.333,
+        "Xbh": 1,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "TUNG Shun Chieh",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P281549965551838642"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000006856",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 4,
+        "PutoutCnt": 4,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

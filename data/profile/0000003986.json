@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003986",
+  "collectedAt": "2025-11-12 08:24:05",
+  "profile": {
+    "playerID": "0000003986",
+    "name": "Steve Smyth",
+    "nameFirst": "Steve",
+    "nameLast": "Smyth",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "100",
+    "born": "1978-06-03",
+    "debut": "2006-03-24",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Steve Smyth",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782209352886176/S0000003986.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Steve Smyth",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640244520378185"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003986",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "PitchStarting": 13,
+        "PitchCloser": 1,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 75.2,
+        "Whip": 1.453,
+        "Era": 3.33,
+        "PlateAppearances": 336,
+        "PitchCnt": 1252,
+        "HittingCnt": 78,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 32,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 65,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 37,
+        "EarnedRunCnt": 28,
+        "GroundOut": 103,
+        "FlyOut": 55,
+        "Goao": 1.8727,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2671,
+        "Bbk": 0.538,
+        "K9": 7.731,
+        "B9": 3.806,
+        "H9": 9.277
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Steve Smyth",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641205284408363"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003986",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 25,
+        "PutoutCnt": 4,
+        "AssistCnt": 17,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.84,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2006": [
+          {
+            "SId": {
+              "Value": "0O325771362054664989"
+            },
+            "Cdt": "2024-11-20T21:25:36",
+            "Mdt": "2024-11-20T21:25:36",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003986",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 283,
+            "PitchCnt": 1069,
+            "StrikeCnt": 623,
+            "BallCnt": 446,
+            "HittingCnt": 69,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 8,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 29,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 49,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 88,
+            "FlyOuts": 47,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2816,
+            "Whip": null,
+            "Goao": 1.8723
+          },
+          {
+            "SId": {
+              "Value": "0O325771367326148493"
+            },
+            "Cdt": "2024-11-20T21:25:36",
+            "Mdt": "2024-11-20T21:25:36",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003986",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 53,
+            "PitchCnt": 179,
+            "StrikeCnt": 129,
+            "BallCnt": 50,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 16,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1914,
+            "Whip": null,
+            "Goao": 1.875
+          }
+        ]
+      }
+    }
+  }
+}

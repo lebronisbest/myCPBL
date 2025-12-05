@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001822",
+  "collectedAt": "2025-11-12 08:35:35",
+  "profile": {
+    "playerID": "0000001822",
+    "name": "CHANG Wen Wei",
+    "nameFirst": "Wen Wei",
+    "nameLast": "CHANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "80",
+    "born": "1991-10-03",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

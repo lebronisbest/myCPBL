@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002667",
+  "collectedAt": "2025-11-12 08:16:29",
+  "profile": {
+    "playerID": "0000002667",
+    "name": "Dioni Soriano",
+    "nameFirst": "Dioni",
+    "nameLast": "Soriano",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1982-12-30",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

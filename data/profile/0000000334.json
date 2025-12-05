@@ -1,0 +1,87 @@
+{
+  "playerID": "0000000334",
+  "collectedAt": "2025-11-12 08:32:28",
+  "profile": {
+    "playerID": "0000000334",
+    "name": "Jung, Hyun Taek",
+    "nameFirst": "Jung,",
+    "nameLast": "Hyun Taek",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "47",
+    "height": "191",
+    "weight": "90",
+    "born": "1980-02-22",
+    "debut": "",
+    "nationality": "South Korea",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "Jung, Hyun Taek",
+        "PersKindCode": "D",
+        "TeamAbbrName": "義大二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Jung, Hyun Taek",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640464281665724"
+        },
+        "Cdt": "2024-11-20T17:47:26",
+        "Mdt": "2024-11-20T17:47:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000334",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 60,
+        "TotalGames": 11,
+        "PlateAppearances": 28,
+        "HitCnt": 25,
+        "RunBattedINCnt": 5,
+        "ScoreCnt": 4,
+        "HittingCnt": 6,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 8,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3214,
+        "Slg": 0.32,
+        "Avg": 0.24,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 7,
+        "FlyOut": 9,
+        "Goao": 0.7777,
+        "Ops": 0.641,
+        "SB": 0.0,
+        "TA": 0.5789,
+        "Ssa": 273.0,
+        "Xbh": 2,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000001239",
+  "collectedAt": "2025-11-12 08:34:51",
+  "profile": {
+    "playerID": "0000001239",
+    "name": "LIN Tsung Chien",
+    "nameFirst": "Tsung Chien",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "179",
+    "weight": "72",
+    "born": "1991-07-29",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LIN Tsung Chien",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "LIN Tsung Chien",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640282246071299"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000001239",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.0,
+        "Whip": 2.0,
+        "Era": 2.25,
+        "PlateAppearances": 21,
+        "PitchCnt": 79,
+        "HittingCnt": 4,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 1,
+        "EarnedRunCnt": 1,
+        "GroundOut": 6,
+        "FlyOut": 5,
+        "Goao": 1.2,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2857,
+        "Bbk": 5.0,
+        "K9": 2.25,
+        "B9": 9.0,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LIN Tsung Chien",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640885267077420"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000001239",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

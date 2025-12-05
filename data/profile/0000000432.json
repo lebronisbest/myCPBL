@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000432",
+  "collectedAt": "2025-11-12 08:32:50",
+  "profile": {
+    "playerID": "0000000432",
+    "name": "Ikuo Ikeda",
+    "nameFirst": "Ikuo",
+    "nameLast": "Ikeda",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "84",
+    "born": "1974-06-22",
+    "debut": "1995-05-25",
+    "nationality": "Japan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ikuo Ikeda",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Ikuo Ikeda",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449519776678111"
+        },
+        "Cdt": "2021-08-02T12:29:10",
+        "Mdt": "2021-08-02T12:29:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000432",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 27.2,
+        "Whip": 1.337,
+        "Era": 4.879,
+        "PlateAppearances": 116,
+        "PitchCnt": 453,
+        "HittingCnt": 26,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 21,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 15,
+        "GroundOut": 27,
+        "FlyOut": 31,
+        "Goao": 0.8709,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2549,
+        "Bbk": 0.523,
+        "K9": 6.831,
+        "B9": 3.578,
+        "H9": 8.457
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Ikuo Ikeda",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446352042348248"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000432",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 0,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1995": [
+          {
+            "SId": {
+              "Value": "0M015217606305483626"
+            },
+            "Cdt": "2022-01-15T06:02:40",
+            "Mdt": "2022-01-15T06:02:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000432",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 93,
+            "PitchCnt": 350,
+            "StrikeCnt": 220,
+            "BallCnt": 130,
+            "HittingCnt": 19,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 18,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 21,
+            "FlyOuts": 27,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2317,
+            "Whip": null,
+            "Goao": 0.7777
+          },
+          {
+            "SId": {
+              "Value": "0M015217601677878130"
+            },
+            "Cdt": "2022-01-15T06:02:40",
+            "Mdt": "2022-01-15T06:02:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000432",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 23,
+            "PitchCnt": 97,
+            "StrikeCnt": 55,
+            "BallCnt": 42,
+            "HittingCnt": 7,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.35,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

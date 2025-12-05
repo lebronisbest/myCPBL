@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003417",
+  "collectedAt": "2025-11-14 01:11:16",
+  "profile": {
+    "playerID": "0000003417",
+    "name": "YANG Yu Wei",
+    "nameFirst": "Yu Wei",
+    "nameLast": "YANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "172",
+    "weight": "78",
+    "born": "1988-02-16",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YANG Yu Wei",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YANG Yu Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640326597608122"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003417",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "PlateAppearances": 3,
+        "HitCnt": 2,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "YANG Yu Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640883012107541"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003417",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "OF",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

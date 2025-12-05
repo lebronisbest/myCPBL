@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002603",
+  "collectedAt": "2025-11-14 09:18:41",
+  "profile": {
+    "playerID": "0000002603",
+    "name": "Todd Rizzo",
+    "nameFirst": "Todd",
+    "nameLast": "Rizzo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "189",
+    "weight": "102",
+    "born": "1971-05-24",
+    "debut": "2004-03-08",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Todd Rizzo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Todd Rizzo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449602937654789"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000002603",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 11.1,
+        "Whip": 1.5,
+        "Era": 7.147,
+        "PlateAppearances": 52,
+        "PitchCnt": 185,
+        "HittingCnt": 12,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 25,
+        "FlyOut": 6,
+        "Goao": 4.1666,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2727,
+        "Bbk": 1.25,
+        "K9": 3.176,
+        "B9": 3.97,
+        "H9": 9.529
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Todd Rizzo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446135458310763"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000002603",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 1,
+        "AssistCnt": 7,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

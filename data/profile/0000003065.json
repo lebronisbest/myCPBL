@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003065",
+  "collectedAt": "2025-11-14 09:18:59",
+  "profile": {
+    "playerID": "0000003065",
+    "name": "YEN Cheng Tsai",
+    "nameFirst": "Cheng Tsai",
+    "nameLast": "YEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "92",
+    "born": "1982-10-14",
+    "debut": "2010-03-28",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "YEN Cheng Tsai",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "YEN Cheng Tsai",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640290357222393"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003065",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 22,
+        "PitchStarting": 1,
+        "PitchCloser": 21,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 33.1,
+        "Whip": 1.65,
+        "Era": 6.48,
+        "PlateAppearances": 158,
+        "PitchCnt": 518,
+        "HittingCnt": 39,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 18,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 30,
+        "EarnedRunCnt": 24,
+        "GroundOut": 41,
+        "FlyOut": 41,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2932,
+        "Bbk": 1.055,
+        "K9": 4.86,
+        "B9": 4.32,
+        "H9": 10.53
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "YEN Cheng Tsai",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640939996231544"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003065",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

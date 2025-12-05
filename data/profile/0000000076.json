@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000076",
+  "collectedAt": "2025-11-12 08:11:52",
+  "profile": {
+    "playerID": "0000000076",
+    "name": "LIU Chia Hua",
+    "nameFirst": "Chia Hua",
+    "nameLast": "LIU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "61",
+    "height": "174",
+    "weight": "80",
+    "born": "1984-10-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LIU Chia Hua",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LIU Chia Hua",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640238817550778"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000076",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 11,
+        "PitchStarting": 0,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 13.1,
+        "Whip": 2.175,
+        "Era": 8.1,
+        "PlateAppearances": 71,
+        "PitchCnt": 238,
+        "HittingCnt": 19,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 12,
+        "GroundOut": 23,
+        "FlyOut": 13,
+        "Goao": 1.7692,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3454,
+        "Bbk": 7.0,
+        "K9": 1.35,
+        "B9": 6.75,
+        "H9": 12.825
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LIU Chia Hua",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640948242428607"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000076",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

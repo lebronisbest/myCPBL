@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000869",
+  "collectedAt": "2025-11-14 09:18:15",
+  "profile": {
+    "playerID": "0000000869",
+    "name": "Robert Averett",
+    "nameFirst": "Robert",
+    "nameLast": "Averett",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "100",
+    "born": "1976-09-30",
+    "debut": "2006-09-02",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robert Averett",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Robert Averett",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640368090568465"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000869",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "PitchStarting": 3,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 24.1,
+        "Whip": 1.356,
+        "Era": 3.698,
+        "PlateAppearances": 111,
+        "PitchCnt": 443,
+        "HittingCnt": 25,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 25,
+        "WildPitchCnt": 3,
+        "BalkCnt": 1,
+        "RunCnt": 12,
+        "EarnedRunCnt": 10,
+        "GroundOut": 36,
+        "FlyOut": 13,
+        "Goao": 2.7692,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2551,
+        "Bbk": 0.48,
+        "K9": 9.246,
+        "B9": 2.958,
+        "H9": 9.246
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Robert Averett",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641083988043521"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000869",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 3,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

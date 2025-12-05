@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002558",
+  "collectedAt": "2025-11-14 01:10:42",
+  "profile": {
+    "playerID": "0000002558",
+    "name": "Daniel Magee",
+    "nameFirst": "Daniel",
+    "nameLast": "Magee",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "85",
+    "born": "1968-04-09",
+    "debut": "1999-03-20",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Daniel Magee",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782058392750417/S0000002558.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Daniel Magee",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449586866259321"
+        },
+        "Cdt": "2021-08-02T12:29:17",
+        "Mdt": "2021-08-02T12:29:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000002558",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 25,
+        "PitchStarting": 14,
+        "PitchCloser": 11,
+        "CompleteGames": 2,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 8,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 111.0,
+        "Whip": 1.234,
+        "Era": 3.0,
+        "PlateAppearances": 462,
+        "PitchCnt": 1752,
+        "HittingCnt": 82,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 55,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 95,
+        "WildPitchCnt": 7,
+        "BalkCnt": 1,
+        "RunCnt": 47,
+        "EarnedRunCnt": 37,
+        "GroundOut": 140,
+        "FlyOut": 85,
+        "Goao": 1.647,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2107,
+        "Bbk": 0.631,
+        "K9": 7.702,
+        "B9": 4.459,
+        "H9": 6.648
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Daniel Magee",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446155521376993"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002558",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 28,
+        "PutoutCnt": 5,
+        "AssistCnt": 19,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8571,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

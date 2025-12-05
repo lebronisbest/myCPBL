@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003226",
+  "collectedAt": "2025-11-12 08:20:17",
+  "profile": {
+    "playerID": "0000003226",
+    "name": "CHEN Kai Wen",
+    "nameFirst": "Kai Wen",
+    "nameLast": "CHEN",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "172",
+    "weight": "75",
+    "born": "1985-01-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

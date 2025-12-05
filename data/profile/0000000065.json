@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000065",
+  "collectedAt": "2025-11-14 09:16:43",
+  "profile": {
+    "playerID": "0000000065",
+    "name": "Gustavo Martinez",
+    "nameFirst": "Gustavo",
+    "nameLast": "Martinez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "80",
+    "born": "1975-11-09",
+    "debut": "2006-03-21",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781869702064953/S0000000065.jpg",
+    "imagePath": "photos\\0000000065.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gustavo Martinez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781869702064953/S0000000065.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gustavo Martinez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640248271112323"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000065",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "PitchStarting": 7,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.0,
+        "Whip": 1.705,
+        "Era": 4.235,
+        "PlateAppearances": 159,
+        "PitchCnt": 578,
+        "HittingCnt": 35,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 16,
+        "GroundOut": 58,
+        "FlyOut": 25,
+        "Goao": 2.32,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2755,
+        "Bbk": 1.733,
+        "K9": 3.97,
+        "B9": 6.088,
+        "H9": 9.264
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Gustavo Martinez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640798043655683"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000065",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 2,
+        "AssistCnt": 11,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8125,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

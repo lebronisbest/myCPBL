@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003309",
+  "collectedAt": "2025-11-12 08:21:03",
+  "profile": {
+    "playerID": "0000003309",
+    "name": "HSIEH Ming Han",
+    "nameFirst": "Ming Han",
+    "nameLast": "HSIEH",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "78",
+    "born": "1989-02-20",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

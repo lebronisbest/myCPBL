@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000539",
+  "collectedAt": "2025-11-12 08:33:17",
+  "profile": {
+    "playerID": "0000000539",
+    "name": "Garvin Alston",
+    "nameFirst": "Garvin",
+    "nameLast": "Alston",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "186",
+    "weight": "90",
+    "born": "1971-12-08",
+    "debut": "1999-07-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Garvin Alston",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781944728308345/S0000000539.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Garvin Alston",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449649219425034"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000539",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 13,
+        "PitchStarting": 0,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 22.2,
+        "Whip": 1.147,
+        "Era": 3.176,
+        "PlateAppearances": 94,
+        "PitchCnt": 344,
+        "HittingCnt": 19,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 21,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 8,
+        "GroundOut": 25,
+        "FlyOut": 22,
+        "Goao": 1.1363,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2235,
+        "Bbk": 0.333,
+        "K9": 8.338,
+        "B9": 2.779,
+        "H9": 7.544
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Garvin Alston",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446108185844854"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000539",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015169901548724796"
+            },
+            "Cdt": "2022-01-15T04:43:10",
+            "Mdt": "2022-01-15T04:43:10",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000539",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 66,
+            "PitchCnt": 241,
+            "StrikeCnt": 161,
+            "BallCnt": 80,
+            "HittingCnt": 12,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 19,
+            "FlyOuts": 18,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2033,
+            "Whip": null,
+            "Goao": 1.0555
+          },
+          {
+            "SId": {
+              "Value": "0M015169906810208210"
+            },
+            "Cdt": "2022-01-15T04:43:10",
+            "Mdt": "2022-01-15T04:43:10",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000539",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 28,
+            "PitchCnt": 103,
+            "StrikeCnt": 66,
+            "BallCnt": 37,
+            "HittingCnt": 7,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2692,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

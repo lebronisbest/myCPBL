@@ -1,0 +1,131 @@
+{
+  "playerID": "0000001047",
+  "collectedAt": "2025-11-12 08:34:43",
+  "profile": {
+    "playerID": "0000001047",
+    "name": "CHEN Ching Li",
+    "nameFirst": "Ching Li",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "82",
+    "born": "1990-04-27",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHEN Ching Li",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHEN Ching Li",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640338176807655"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000001047",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "PitchStarting": 0,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 1.0,
+        "Whip": 1.0,
+        "Era": 0.0,
+        "PlateAppearances": 4,
+        "PitchCnt": 13,
+        "HittingCnt": 1,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 1,
+        "Goao": 2.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 0.0,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "CHEN Ching Li",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640831600524043"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000001047",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

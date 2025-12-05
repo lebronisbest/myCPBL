@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000220",
+  "collectedAt": "2025-11-12 08:32:03",
+  "profile": {
+    "playerID": "0000000220",
+    "name": "Marshall Boze",
+    "nameFirst": "Marshall",
+    "nameLast": "Boze",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "97",
+    "born": "1971-05-23",
+    "debut": "1997-07-09",
+    "nationality": "United States",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Marshall Boze",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "S",
+        "Engname": "Marshall Boze",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449680736138765"
+        },
+        "Cdt": "2021-08-02T12:29:27",
+        "Mdt": "2021-08-02T12:29:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000220",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 23,
+        "PitchStarting": 2,
+        "PitchCloser": 21,
+        "CompleteGames": 1,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 3,
+        "SaveOK": 5,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 51.0,
+        "Whip": 1.352,
+        "Era": 1.941,
+        "PlateAppearances": 216,
+        "PitchCnt": 846,
+        "HittingCnt": 48,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 44,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 14,
+        "EarnedRunCnt": 11,
+        "GroundOut": 68,
+        "FlyOut": 34,
+        "Goao": 2.0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2513,
+        "Bbk": 0.5,
+        "K9": 7.764,
+        "B9": 3.705,
+        "H9": 8.47
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Marshall Boze",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446210242995225"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000220",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 23,
+        "DefendStationName": "P",
+        "DefendCnt": 12,
+        "PutoutCnt": 4,
+        "AssistCnt": 6,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 23
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015198055141123304"
+            },
+            "Cdt": "2022-01-15T05:30:04",
+            "Mdt": "2022-01-15T05:30:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000220",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 164,
+            "PitchCnt": 641,
+            "StrikeCnt": 382,
+            "BallCnt": 259,
+            "HittingCnt": 35,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 18,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 35,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 55,
+            "FlyOuts": 21,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.243,
+            "Whip": null,
+            "Goao": 2.619
+          },
+          {
+            "SId": {
+              "Value": "0M015198050414618818"
+            },
+            "Cdt": "2022-01-15T05:30:04",
+            "Mdt": "2022-01-15T05:30:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000220",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 52,
+            "PitchCnt": 202,
+            "StrikeCnt": 125,
+            "BallCnt": 77,
+            "HittingCnt": 13,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2765,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

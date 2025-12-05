@@ -1,0 +1,131 @@
+{
+  "playerID": "0000001348",
+  "collectedAt": "2025-11-12 08:34:58",
+  "profile": {
+    "playerID": "0000001348",
+    "name": "HU Chien Ting",
+    "nameFirst": "Chien Ting",
+    "nameLast": "HU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "179",
+    "weight": "86",
+    "born": "1990-03-01",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "HU Chien Ting ",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HU Chien Ting ",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640315464619572"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000001348",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "PitchStarting": 2,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 11.0,
+        "Whip": 1.545,
+        "Era": 2.454,
+        "PlateAppearances": 45,
+        "PitchCnt": 199,
+        "HittingCnt": 5,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 11,
+        "FlyOut": 11,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.1562,
+        "Bbk": 2.0,
+        "K9": 4.909,
+        "B9": 9.818,
+        "H9": 4.09
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "HU Chien Ting ",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641305419726056"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000001348",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

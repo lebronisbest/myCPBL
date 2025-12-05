@@ -1,0 +1,124 @@
+{
+  "playerID": "0000006570",
+  "collectedAt": "2025-11-14 09:20:09",
+  "profile": {
+    "playerID": "0000006570",
+    "name": "Carlos FRANCO",
+    "nameFirst": "Carlos",
+    "nameLast": "FRANCO",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "109",
+    "born": "1991-12-20",
+    "debut": "2022-10-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0M257674111867615047/卡洛斯.jpg",
+    "imagePath": "photos\\0000006570.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Carlos FRANCO",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0M257674111867615047/卡洛斯.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Carlos FRANCO",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396560596255887"
+        },
+        "Cdt": "2025-01-03T11:00:56",
+        "Mdt": "2025-01-03T11:00:56",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006570",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PlateAppearances": 39,
+        "HitCnt": 35,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 3,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 8,
+        "StrikeOutCnt": 13,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2307,
+        "Slg": 0.2285,
+        "Avg": 0.1428,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 14,
+        "FlyOut": 3,
+        "Goao": 4.6666,
+        "Ops": 0.46,
+        "SB": 0.0,
+        "TA": 0.375,
+        "Ssa": 185.857,
+        "Xbh": 1,
+        "Bbk": 0.307
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Carlos FRANCO",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397270547139832"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006570",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "DefendStationName": "3B",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

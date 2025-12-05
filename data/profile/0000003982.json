@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003982",
+  "collectedAt": "2025-11-14 09:19:50",
+  "profile": {
+    "playerID": "0000003982",
+    "name": "Scott Sobkowiak",
+    "nameFirst": "Scott",
+    "nameLast": "Sobkowiak",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "195",
+    "weight": "110",
+    "born": "1977-10-26",
+    "debut": "2005-08-30",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Scott Sobkowiak",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Scott Sobkowiak",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640411897273313"
+        },
+        "Cdt": "2024-11-20T17:47:21",
+        "Mdt": "2024-11-20T17:47:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003982",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 24.0,
+        "Whip": 1.416,
+        "Era": 4.125,
+        "PlateAppearances": 107,
+        "PitchCnt": 389,
+        "HittingCnt": 29,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 11,
+        "GroundOut": 27,
+        "FlyOut": 32,
+        "Goao": 0.8437,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2843,
+        "Bbk": 0.357,
+        "K9": 5.25,
+        "B9": 1.875,
+        "H9": 10.875
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Scott Sobkowiak",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640966088325773"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003982",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

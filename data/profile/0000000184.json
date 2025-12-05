@@ -1,0 +1,206 @@
+{
+  "playerID": "0000000184",
+  "collectedAt": "2025-11-12 08:31:54",
+  "profile": {
+    "playerID": "0000000184",
+    "name": "Kevin Thomas",
+    "nameFirst": "Kevin",
+    "nameLast": "Thomas",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "187",
+    "weight": "92",
+    "born": "1969-09-18",
+    "debut": "1993-07-10",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000184.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Kevin Thomas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Kevin Thomas",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214435655673873724"
+        },
+        "Cdt": "2021-08-02T12:06:05",
+        "Mdt": "2021-08-02T12:06:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000184",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "PlateAppearances": 5,
+        "HitCnt": 5,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Kevin Thomas",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446178940056371"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000184",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "1B",
+        "DefendCnt": 9,
+        "PutoutCnt": 9,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      },
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Kevin Thomas",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446796071742553"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000184",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 1,
+        "DefendStationName": "C",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 1,
+        "StealCnt": 1,
+        "CSPct": 0.5,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1993": [
+        {
+          "SId": {
+            "Value": "0M015227632237343646"
+          },
+          "Cdt": "2022-01-15T06:19:23",
+          "Mdt": "2022-01-15T06:19:23",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1993",
+          "KindCode": "A",
+          "HitterAcnt": "0000000184",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 2,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002670",
+  "collectedAt": "2025-11-14 09:18:49",
+  "profile": {
+    "playerID": "0000002670",
+    "name": "Eric Wordekemper",
+    "nameFirst": "Eric",
+    "nameLast": "Wordekemper",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "99",
+    "born": "1983-08-08",
+    "debut": "2012-04-08",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Eric Wordekemper",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Eric Wordekemper",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640329056769000"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000002670",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PitchStarting": 9,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 53.2,
+        "Whip": 1.453,
+        "Era": 4.36,
+        "PlateAppearances": 238,
+        "PitchCnt": 856,
+        "HittingCnt": 57,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 38,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 28,
+        "EarnedRunCnt": 26,
+        "GroundOut": 76,
+        "FlyOut": 46,
+        "Goao": 1.6521,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2714,
+        "Bbk": 0.552,
+        "K9": 6.372,
+        "B9": 3.521,
+        "H9": 9.559
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Eric Wordekemper",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641300012387770"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000002670",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 19,
+        "PutoutCnt": 5,
+        "AssistCnt": 14,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

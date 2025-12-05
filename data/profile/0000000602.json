@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000602",
+  "collectedAt": "2025-11-12 08:33:33",
+  "profile": {
+    "playerID": "0000000602",
+    "name": "Mike Roesler",
+    "nameFirst": "Mike",
+    "nameLast": "Roesler",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "195",
+    "weight": "83",
+    "born": "1963-09-12",
+    "debut": "1994-06-25",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Mike Roesler",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Mike Roesler",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449397722450956"
+        },
+        "Cdt": "2021-08-02T12:28:59",
+        "Mdt": "2021-08-02T12:28:59",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000602",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 1,
+        "PitchStarting": 1,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 3.1,
+        "Whip": 3.3,
+        "Era": 10.8,
+        "PlateAppearances": 21,
+        "PitchCnt": 75,
+        "HittingCnt": 8,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 4,
+        "GroundOut": 6,
+        "FlyOut": 4,
+        "Goao": 1.5,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4705,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 8.1,
+        "H9": 21.6
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Mike Roesler",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446340535906750"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000602",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1994": [
+          {
+            "SId": {
+              "Value": "0M015220648525847540"
+            },
+            "Cdt": "2022-01-15T06:07:43",
+            "Mdt": "2022-01-15T06:07:43",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000602",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 18,
+            "PitchCnt": 59,
+            "StrikeCnt": 36,
+            "BallCnt": 23,
+            "HittingCnt": 8,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.5,
+            "Whip": null,
+            "Goao": 2.0
+          },
+          {
+            "SId": {
+              "Value": "0M015220643897332064"
+            },
+            "Cdt": "2022-01-15T06:07:43",
+            "Mdt": "2022-01-15T06:07:43",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000602",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 3,
+            "PitchCnt": 16,
+            "StrikeCnt": 6,
+            "BallCnt": 10,
+            "HittingCnt": 0,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.0,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

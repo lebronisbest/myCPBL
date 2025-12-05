@@ -1,0 +1,131 @@
+{
+  "playerID": "0000004631",
+  "collectedAt": "2025-11-14 09:19:54",
+  "profile": {
+    "playerID": "0000004631",
+    "name": "Taylor Jordan",
+    "nameFirst": "Taylor",
+    "nameLast": "Jordan",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "196",
+    "weight": "96",
+    "born": "1989-01-17",
+    "debut": "2018-08-26",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Taylor Jordan",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Taylor Jordan",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397202311148081"
+        },
+        "Cdt": "2025-01-03T11:01:59",
+        "Mdt": "2025-01-03T11:01:59",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2018",
+        "Acnt": "0000004631",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "PitchStarting": 6,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 37.2,
+        "Whip": 1.646,
+        "Era": 5.973,
+        "PlateAppearances": 169,
+        "PitchCnt": 614,
+        "HittingCnt": 55,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 31,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 29,
+        "EarnedRunCnt": 25,
+        "GroundOut": 44,
+        "FlyOut": 30,
+        "Goao": 1.4666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3481,
+        "Bbk": 0.225,
+        "K9": 7.407,
+        "B9": 1.672,
+        "H9": 13.141
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Taylor Jordan",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397701684181999"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2018",
+        "Acnt": "0000004631",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 3,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

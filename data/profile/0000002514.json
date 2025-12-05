@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002514",
+  "collectedAt": "2025-11-14 01:10:41",
+  "profile": {
+    "playerID": "0000002514",
+    "name": "Kevin Wickander",
+    "nameFirst": "Kevin",
+    "nameLast": "Wickander",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "85",
+    "born": "1965-01-04",
+    "debut": "1994-06-12",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kevin Wickander",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Kevin Wickander",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449545349646691"
+        },
+        "Cdt": "2021-08-02T12:29:14",
+        "Mdt": "2021-08-02T12:29:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000002514",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.2,
+        "Whip": 2.357,
+        "Era": 3.857,
+        "PlateAppearances": 24,
+        "PitchCnt": 91,
+        "HittingCnt": 8,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 3,
+        "FlyOut": 5,
+        "Goao": 0.6,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3809,
+        "Bbk": 0.6,
+        "K9": 9.642,
+        "B9": 5.785,
+        "H9": 15.428
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Kevin Wickander",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446312007095393"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000002514",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

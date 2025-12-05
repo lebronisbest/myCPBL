@@ -1,0 +1,131 @@
+{
+  "playerID": "0000005494",
+  "collectedAt": "2025-11-12 08:23:55",
+  "profile": {
+    "playerID": "0000005494",
+    "name": "Brett Oberholtzer",
+    "nameFirst": "Brett",
+    "nameLast": "Oberholtzer",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "185",
+    "weight": "104",
+    "born": "1989-07-01",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Brett Oberholtzer",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Brett Oberholtzer",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003396654500975544"
+        },
+        "Cdt": "2025-01-03T11:01:04",
+        "Mdt": "2025-01-03T11:01:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2019",
+        "Acnt": "0000005494",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 75,
+        "TotalGames": 7,
+        "PitchStarting": 7,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 37.0,
+        "Whip": 1.054,
+        "Era": 2.189,
+        "PlateAppearances": 145,
+        "PitchCnt": 532,
+        "HittingCnt": 31,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 32,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 9,
+        "GroundOut": 48,
+        "FlyOut": 25,
+        "Goao": 1.92,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2296,
+        "Bbk": 0.281,
+        "K9": 7.783,
+        "B9": 1.945,
+        "H9": 7.54
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Brett Oberholtzer",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397079490186737"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2019",
+        "Acnt": "0000005494",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 75,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 3,
+        "AssistCnt": 5,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

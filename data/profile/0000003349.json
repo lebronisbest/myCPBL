@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003349",
+  "collectedAt": "2025-11-12 08:21:14",
+  "profile": {
+    "playerID": "0000003349",
+    "name": "WANG Sheng Jung",
+    "nameFirst": "Sheng Jung",
+    "nameLast": "WANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "61",
+    "height": "177",
+    "weight": "80",
+    "born": "1982-03-17",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "WANG Sheng Jung",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "WANG Sheng Jung",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640277423375270"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000003349",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 30,
+        "TotalGames": 13,
+        "PitchStarting": 0,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 1,
+        "ReliefPointCnt": 1,
+        "InningPitched": 14.1,
+        "Whip": 1.534,
+        "Era": 3.139,
+        "PlateAppearances": 66,
+        "PitchCnt": 222,
+        "HittingCnt": 16,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 5,
+        "GroundOut": 23,
+        "FlyOut": 13,
+        "Goao": 1.7692,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2807,
+        "Bbk": 1.0,
+        "K9": 4.395,
+        "B9": 3.767,
+        "H9": 10.046
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "WANG Sheng Jung",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641323848262931"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000003349",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 30,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 0,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

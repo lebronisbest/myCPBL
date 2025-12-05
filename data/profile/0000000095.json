@@ -1,0 +1,124 @@
+{
+  "playerID": "0000000095",
+  "collectedAt": "2025-11-14 09:16:50",
+  "profile": {
+    "playerID": "0000000095",
+    "name": "Nate Gold",
+    "nameFirst": "Nate",
+    "nameLast": "Gold",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "104",
+    "born": "1980-06-12",
+    "debut": "2009-03-29",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781874605104997/S0000000095.jpg",
+    "imagePath": "photos\\0000000095.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Nate Gold",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781874605104997/S0000000095.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Nate Gold",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640339773861050"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000000095",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 18,
+        "PlateAppearances": 76,
+        "HitCnt": 68,
+        "RunBattedINCnt": 11,
+        "ScoreCnt": 11,
+        "HittingCnt": 15,
+        "OneBaseHitCnt": 8,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 30,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3026,
+        "Slg": 0.4411,
+        "Avg": 0.2205,
+        "DoublePlayBatCnt": 4,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 17,
+        "FlyOut": 27,
+        "Goao": 0.6296,
+        "Ops": 0.744,
+        "SB": 0.0,
+        "TA": 0.6551,
+        "Ssa": 385.588,
+        "Xbh": 7,
+        "Bbk": 0.888
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Nate Gold",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641289302597524"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000000095",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 18,
+        "DefendStationName": "1B",
+        "DefendCnt": 176,
+        "PutoutCnt": 162,
+        "AssistCnt": 12,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 17,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9886,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {}
+}

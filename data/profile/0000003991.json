@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003991",
+  "collectedAt": "2025-11-12 08:24:06",
+  "profile": {
+    "playerID": "0000003991",
+    "name": "Alexander Herrera",
+    "nameFirst": "Alexander",
+    "nameLast": "Herrera",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "95",
+    "born": "1976-11-05",
+    "debut": "2006-06-27",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Alexander Herrera",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782204269240617/S0000003991.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Alexander Herrera",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640240564250562"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003991",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "PitchStarting": 8,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.1,
+        "Whip": 1.781,
+        "Era": 3.451,
+        "PlateAppearances": 216,
+        "PitchCnt": 883,
+        "HittingCnt": 43,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 36,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 39,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 17,
+        "GroundOut": 51,
+        "FlyOut": 44,
+        "Goao": 1.159,
+        "SacrificeHitCnt": 7,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2529,
+        "Bbk": 1.0,
+        "K9": 7.917,
+        "B9": 7.308,
+        "H9": 8.729
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Alexander Herrera",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640962500443326"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003991",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 4,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2006": [
+          {
+            "SId": {
+              "Value": "0O325771424295596302"
+            },
+            "Cdt": "2024-11-20T21:25:41",
+            "Mdt": "2024-11-20T21:25:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003991",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 171,
+            "PitchCnt": 716,
+            "StrikeCnt": 415,
+            "BallCnt": 301,
+            "HittingCnt": 36,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 6,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 30,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 31,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 40,
+            "FlyOuts": 32,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2706,
+            "Whip": null,
+            "Goao": 1.25
+          },
+          {
+            "SId": {
+              "Value": "0O325771420567071816"
+            },
+            "Cdt": "2024-11-20T21:25:41",
+            "Mdt": "2024-11-20T21:25:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003991",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 45,
+            "PitchCnt": 162,
+            "StrikeCnt": 96,
+            "BallCnt": 66,
+            "HittingCnt": 7,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1891,
+            "Whip": null,
+            "Goao": 0.9166
+          }
+        ]
+      }
+    }
+  }
+}

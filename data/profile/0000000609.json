@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000609",
+  "collectedAt": "2025-11-14 01:10:01",
+  "profile": {
+    "playerID": "0000000609",
+    "name": "Scott Fredrickon",
+    "nameFirst": "Scott",
+    "nameLast": "Fredrickon",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "95",
+    "born": "1967-08-19",
+    "debut": "1997-03-06",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Scott Fredrickon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781958320761974/S0000000609.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Scott Fredrickon",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449724574421763"
+        },
+        "Cdt": "2021-08-02T12:29:31",
+        "Mdt": "2021-08-02T12:29:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000609",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 7,
+        "PitchStarting": 1,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.1,
+        "Whip": 1.864,
+        "Era": 7.297,
+        "PlateAppearances": 61,
+        "PitchCnt": 221,
+        "HittingCnt": 16,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 10,
+        "GroundOut": 16,
+        "FlyOut": 15,
+        "Goao": 1.0666,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3137,
+        "Bbk": 1.333,
+        "K9": 4.378,
+        "B9": 5.108,
+        "H9": 11.675
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Scott Fredrickon",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446315352851822"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000609",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

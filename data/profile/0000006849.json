@@ -1,0 +1,132 @@
+{
+  "playerID": "0000006849",
+  "collectedAt": "2025-11-14 09:20:17",
+  "profile": {
+    "playerID": "0000006849",
+    "name": "Yin Po Huai",
+    "nameFirst": "Yin",
+    "nameLast": "Po Huai",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "95",
+    "born": "2004-04-30",
+    "debut": "2024-03-31",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0N066404016997150668/84尹柏淮2025.jpg",
+    "imagePath": "photos\\0000006849.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yin Po Huai",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0N066404016997150668/84尹柏淮2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Yin Po Huai",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P084635306920017228"
+        },
+        "Cdt": "2025-03-25T17:38:49",
+        "Mdt": "2025-03-25T17:38:49",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000006849",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "PitchStarting": 0,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 1,
+        "InningPitched": 13.2,
+        "Whip": 1.756,
+        "Era": 7.902,
+        "PlateAppearances": 63,
+        "PitchCnt": 235,
+        "HittingCnt": 19,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 12,
+        "GroundOut": 12,
+        "FlyOut": 20,
+        "Goao": 0.6,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3454,
+        "Bbk": 0.714,
+        "K9": 4.609,
+        "B9": 3.292,
+        "H9": 12.512
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Yin Po Huai",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P084635510452129181"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000006849",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

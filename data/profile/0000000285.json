@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000285",
+  "collectedAt": "2025-11-14 01:09:31",
+  "profile": {
+    "playerID": "0000000285",
+    "name": "Clinton Hosford",
+    "nameFirst": "Clinton",
+    "nameLast": "Hosford",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "87",
+    "born": "1980-08-08",
+    "debut": "2005-06-25",
+    "nationality": "Canada",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Clinton Hosford",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Clinton Hosford",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640246963897923"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000285",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 101,
+        "TotalGames": 16,
+        "PitchStarting": 5,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 42.2,
+        "Whip": 1.687,
+        "Era": 4.64,
+        "PlateAppearances": 196,
+        "PitchCnt": 691,
+        "HittingCnt": 48,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 6,
+        "BalkCnt": 0,
+        "RunCnt": 27,
+        "EarnedRunCnt": 22,
+        "GroundOut": 67,
+        "FlyOut": 27,
+        "Goao": 2.4814,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.284,
+        "Bbk": 0.928,
+        "K9": 5.906,
+        "B9": 5.062,
+        "H9": 10.125
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Clinton Hosford",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325641409316280015"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000285",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 101,
+        "TotalGames": 16,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 1,
+        "AssistCnt": 9,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {}
+}

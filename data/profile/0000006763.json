@@ -1,0 +1,132 @@
+{
+  "playerID": "0000006763",
+  "collectedAt": "2025-11-14 09:20:14",
+  "profile": {
+    "playerID": "0000006763",
+    "name": "Keury MELLA",
+    "nameFirst": "Keury",
+    "nameLast": "MELLA",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "106",
+    "born": "1993-08-02",
+    "debut": "2022-04-23",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0M101630492193352339/柯瑞.jpg",
+    "imagePath": "photos\\0000006763.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Keury MELLA",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0M101630492193352339/柯瑞.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Keury MELLA",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396730682082223"
+        },
+        "Cdt": "2025-01-03T11:01:12",
+        "Mdt": "2025-01-03T11:01:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006763",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 28,
+        "PitchStarting": 11,
+        "PitchCloser": 17,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 8,
+        "SaveOK": 7,
+        "SaveFail": 2,
+        "ReliefPointCnt": 0,
+        "InningPitched": 76.0,
+        "Whip": 1.46,
+        "Era": 4.263,
+        "PlateAppearances": 336,
+        "PitchCnt": 1297,
+        "HittingCnt": 89,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 51,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 46,
+        "EarnedRunCnt": 36,
+        "GroundOut": 105,
+        "FlyOut": 67,
+        "Goao": 1.5671,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2927,
+        "Bbk": 0.47,
+        "K9": 6.039,
+        "B9": 2.605,
+        "H9": 10.539
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Keury MELLA",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397622483369866"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006763",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 23,
+        "PutoutCnt": 7,
+        "AssistCnt": 14,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.913,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {}
+}

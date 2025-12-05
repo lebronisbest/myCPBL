@@ -1,0 +1,249 @@
+{
+  "playerID": "0000003826",
+  "collectedAt": "2025-11-12 08:23:25",
+  "profile": {
+    "playerID": "0000003826",
+    "name": "Brian Grebeck",
+    "nameFirst": "Brian",
+    "nameLast": "Grebeck",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "73",
+    "born": "1967-08-31",
+    "debut": "1998-07-17",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Brian Grebeck",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Brian Grebeck",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435654154156754"
+        },
+        "Cdt": "2021-08-02T12:06:05",
+        "Mdt": "2021-08-02T12:06:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003826",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "PlateAppearances": 17,
+        "HitCnt": 14,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 4,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 4,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3529,
+        "Slg": 0.2857,
+        "Avg": 0.2142,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 6,
+        "Goao": 0.5,
+        "Ops": 0.639,
+        "SB": 0.0,
+        "TA": 0.6363,
+        "Ssa": 223.285,
+        "Xbh": 1,
+        "Bbk": 1.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Brian Grebeck",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214445905111070723"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003826",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 3,
+        "DefendStationName": "SS",
+        "DefendCnt": 15,
+        "PutoutCnt": 4,
+        "AssistCnt": 11,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Brian Grebeck",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446881183567670"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003826",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 2,
+        "DefendStationName": "2B",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015182492981136345"
+          },
+          "Cdt": "2022-01-15T05:04:09",
+          "Mdt": "2022-01-15T05:04:09",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003826",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 14,
+          "HitCnt": 11,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 3,
+          "FlyOuts": 4,
+          "Slg": 0.1818,
+          "Obp": 0.3571,
+          "Avg": 0.1818,
+          "Ops": 0.539,
+          "Goao": 0.75
+        },
+        {
+          "SId": {
+            "Value": "0M015182498254520859"
+          },
+          "Cdt": "2022-01-15T05:04:09",
+          "Mdt": "2022-01-15T05:04:09",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003826",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 3,
+          "HitCnt": 3,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 2,
+          "Slg": 0.6666,
+          "Obp": 0.3333,
+          "Avg": 0.3333,
+          "Ops": 1.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

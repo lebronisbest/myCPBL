@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003203",
+  "collectedAt": "2025-11-12 08:20:42",
+  "profile": {
+    "playerID": "0000003203",
+    "name": "TSAI I Hsuan",
+    "nameFirst": "I Hsuan",
+    "nameLast": "TSAI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "99",
+    "height": "179",
+    "weight": "79",
+    "born": "1987-11-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "TSAI I Hsuan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "TSAI I Hsuan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640431949925541"
+        },
+        "Cdt": "2024-11-20T17:47:22",
+        "Mdt": "2024-11-20T17:47:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000003203",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 1,
+        "PitchStarting": 1,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 5.2,
+        "Whip": 1.941,
+        "Era": 7.941,
+        "PlateAppearances": 25,
+        "PitchCnt": 111,
+        "HittingCnt": 5,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 5,
+        "GroundOut": 5,
+        "FlyOut": 6,
+        "Goao": 0.8333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2941,
+        "Bbk": 3.5,
+        "K9": 3.176,
+        "B9": 9.529,
+        "H9": 7.941
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "TSAI I Hsuan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641121494150149"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000003203",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

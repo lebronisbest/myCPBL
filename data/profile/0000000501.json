@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000501",
+  "collectedAt": "2025-11-14 09:17:36",
+  "profile": {
+    "playerID": "0000000501",
+    "name": "David Matthew",
+    "nameFirst": "David",
+    "nameLast": "Matthew",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "86",
+    "born": "1968-09-11",
+    "debut": "1996-04-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "David Matthew",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "David Matthew",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214435019686067393"
+        },
+        "Cdt": "2021-08-02T12:05:01",
+        "Mdt": "2021-08-02T12:05:01",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000000501",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PlateAppearances": 16,
+        "HitCnt": 15,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.125,
+        "Slg": 0.0666,
+        "Avg": 0.0666,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 9,
+        "FlyOut": 2,
+        "Goao": 4.5,
+        "Ops": 0.192,
+        "SB": 0.0,
+        "TA": 0.1333,
+        "Ssa": 67.666,
+        "Xbh": 0,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "David Matthew",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214445944469840653"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000000501",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "SS",
+        "DefendCnt": 15,
+        "PutoutCnt": 4,
+        "AssistCnt": 10,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9333,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

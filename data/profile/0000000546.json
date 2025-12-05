@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000546",
+  "collectedAt": "2025-11-12 08:33:18",
+  "profile": {
+    "playerID": "0000000546",
+    "name": "LU Shih Ching",
+    "nameFirst": "Shih Ching",
+    "nameLast": "LU",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "81",
+    "born": "1975-10-18",
+    "debut": "1999-09-19",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781945541035317/S0000000546.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "LU Shih Ching",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781945541035317/S0000000546.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LU Shih Ching",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214435397272440755"
+        },
+        "Cdt": "2021-08-02T12:05:38",
+        "Mdt": "2021-08-02T12:05:38",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000546",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 6,
+        "PlateAppearances": 13,
+        "HitCnt": 12,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 1,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4615,
+        "Slg": 0.5,
+        "Avg": 0.4166,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 3,
+        "FlyOut": 2,
+        "Goao": 1.5,
+        "Ops": 0.962,
+        "SB": 0.0,
+        "TA": 0.7777,
+        "Ssa": 442.666,
+        "Xbh": 1,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "LU Shih Ching",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446677514698742"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000546",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 5,
+        "DefendStationName": "2B",
+        "DefendCnt": 17,
+        "PutoutCnt": 3,
+        "AssistCnt": 11,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8235,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015170084880622726"
+          },
+          "Cdt": "2022-01-15T04:43:28",
+          "Mdt": "2022-01-15T04:43:28",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000546",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 12,
+          "HitCnt": 11,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 3,
+          "FlyOuts": 1,
+          "Slg": 0.5454,
+          "Obp": 0.5,
+          "Avg": 0.4545,
+          "Ops": 1.045,
+          "Goao": 3.0
+        },
+        {
+          "SId": {
+            "Value": "0M015170089152117230"
+          },
+          "Cdt": "2022-01-15T04:43:28",
+          "Mdt": "2022-01-15T04:43:28",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000546",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

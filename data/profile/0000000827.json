@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000827",
+  "collectedAt": "2025-11-14 09:18:09",
+  "profile": {
+    "playerID": "0000000827",
+    "name": "WANG Tien Hsiang",
+    "nameFirst": "Tien Hsiang",
+    "nameLast": "WANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "86",
+    "born": "1980-04-30",
+    "debut": "2004-04-25",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "WANG Tien Hsiang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WANG Tien Hsiang",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435163406099259"
+        },
+        "Cdt": "2021-08-02T12:05:16",
+        "Mdt": "2021-08-02T12:05:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000827",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 23,
+        "PlateAppearances": 51,
+        "HitCnt": 45,
+        "RunBattedINCnt": 8,
+        "ScoreCnt": 1,
+        "HittingCnt": 11,
+        "OneBaseHitCnt": 9,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 13,
+        "StrikeOutCnt": 15,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2857,
+        "Slg": 0.2888,
+        "Avg": 0.2444,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 16,
+        "FlyOut": 6,
+        "Goao": 2.6666,
+        "Ops": 0.575,
+        "SB": 0.0,
+        "TA": 0.4444,
+        "Ssa": 297.444,
+        "Xbh": 2,
+        "Bbk": 0.2
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "WANG Tien Hsiang",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446525766584939"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000827",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "OF",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.5,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

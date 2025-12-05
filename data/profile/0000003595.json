@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003595",
+  "collectedAt": "2025-11-12 08:22:08",
+  "profile": {
+    "playerID": "0000003595",
+    "name": "LIU Pin Chen",
+    "nameFirst": "Pin Chen",
+    "nameLast": "LIU",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "165",
+    "weight": "64",
+    "born": "1981-06-18",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIU Pin Chen",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/files/atts/0L087782159456711482/59劉品辰2025.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIU Pin Chen",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640389902740858"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000003595",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 16,
+        "PlateAppearances": 52,
+        "HitCnt": 40,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 1,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 4,
+        "StrikeOutCnt": 20,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2,
+        "Slg": 0.1,
+        "Avg": 0.1,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 7,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 18,
+        "FlyOut": 5,
+        "Goao": 3.6,
+        "Ops": 0.3,
+        "SB": 0.0,
+        "TA": 0.2368,
+        "Ssa": 119.0,
+        "Xbh": 0,
+        "Bbk": 0.25
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LIU Pin Chen",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641405127037573"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000003595",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 15,
+        "DefendStationName": "OF",
+        "DefendCnt": 28,
+        "PutoutCnt": 24,
+        "AssistCnt": 2,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9285,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

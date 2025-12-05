@@ -1,0 +1,282 @@
+{
+  "playerID": "0000000480",
+  "collectedAt": "2025-11-12 08:33:01",
+  "profile": {
+    "playerID": "0000000480",
+    "name": "William Svevo",
+    "nameFirst": "William",
+    "nameLast": "Svevo",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "174",
+    "weight": "80",
+    "born": "1966-07-11",
+    "debut": "1995-03-23",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "William Svevo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "William Svevo",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214434936875116534"
+        },
+        "Cdt": "2021-08-02T12:04:53",
+        "Mdt": "2021-08-02T12:04:53",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000480",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 40,
+        "PlateAppearances": 154,
+        "HitCnt": 140,
+        "RunBattedINCnt": 13,
+        "ScoreCnt": 26,
+        "HittingCnt": 28,
+        "OneBaseHitCnt": 21,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 3,
+        "TotalBases": 41,
+        "StrikeOutCnt": 15,
+        "StealBaseOKCnt": 11,
+        "Obp": 0.2614,
+        "Slg": 0.2928,
+        "Avg": 0.2,
+        "DoublePlayBatCnt": 4,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 56,
+        "FlyOut": 43,
+        "Goao": 1.3023,
+        "Ops": 0.554,
+        "SB": 0.8461,
+        "TA": 0.5508,
+        "Ssa": 366.0,
+        "Xbh": 7,
+        "Bbk": 0.8
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "William Svevo",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446001309163557"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000480",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 36,
+        "DefendStationName": "SS",
+        "DefendCnt": 191,
+        "PutoutCnt": 59,
+        "AssistCnt": 120,
+        "ErrorCnt": 12,
+        "JoinDoublePlayCnt": 22,
+        "JoinTripplePlayCnt": 1,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9371,
+        "TotalYearGames": 39
+      },
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "William Svevo",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446722679110395"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000480",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "2B",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 39
+      },
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "William Svevo",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446642765356235"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000480",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "OF",
+        "DefendCnt": 3,
+        "PutoutCnt": 3,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 39
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1995": [
+        {
+          "SId": {
+            "Value": "0M015212638160617820"
+          },
+          "Cdt": "2022-01-15T05:54:22",
+          "Mdt": "2022-01-15T05:54:22",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000480",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 141,
+          "HitCnt": 129,
+          "RunBattedINCnt": 7,
+          "HittingCnt": 24,
+          "OneBaseHitCnt": 19,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 33,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 8,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 13,
+          "GroundOuts": 53,
+          "FlyOuts": 41,
+          "Slg": 0.2558,
+          "Obp": 0.2428,
+          "Avg": 0.186,
+          "Ops": 0.499,
+          "Goao": 1.2926
+        },
+        {
+          "SId": {
+            "Value": "0M015212633432101344"
+          },
+          "Cdt": "2022-01-15T05:54:22",
+          "Mdt": "2022-01-15T05:54:22",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000480",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 13,
+          "HitCnt": 11,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 8,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 3,
+          "FlyOuts": 2,
+          "Slg": 0.7272,
+          "Obp": 0.4615,
+          "Avg": 0.3636,
+          "Ops": 1.189,
+          "Goao": 1.5
+        }
+      ]
+    }
+  }
+}

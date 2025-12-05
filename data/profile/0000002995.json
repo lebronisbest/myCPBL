@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002995",
+  "collectedAt": "2025-11-12 08:19:00",
+  "profile": {
+    "playerID": "0000002995",
+    "name": "CHOU Heng Yu",
+    "nameFirst": "Heng Yu",
+    "nameLast": "CHOU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "76",
+    "born": "1982-01-31",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHOU Heng Yu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHOU Heng Yu",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640300643389422"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002995",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 16.2,
+        "Whip": 1.26,
+        "Era": 1.62,
+        "PlateAppearances": 69,
+        "PitchCnt": 227,
+        "HittingCnt": 18,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 3,
+        "GroundOut": 21,
+        "FlyOut": 21,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2727,
+        "Bbk": 0.5,
+        "K9": 3.239,
+        "B9": 1.62,
+        "H9": 9.72
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHOU Heng Yu",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640821281461740"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002995",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

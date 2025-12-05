@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003271",
+  "collectedAt": "2025-11-12 08:20:57",
+  "profile": {
+    "playerID": "0000003271",
+    "name": "LIN Cheng Hsiung",
+    "nameFirst": "Cheng Hsiung",
+    "nameLast": "LIN",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "29",
+    "height": "166",
+    "weight": "83",
+    "born": "1983-02-07",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

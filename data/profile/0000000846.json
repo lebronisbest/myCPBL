@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000846",
+  "collectedAt": "2025-11-12 08:30:01",
+  "profile": {
+    "playerID": "0000000846",
+    "name": "Yamazaki Tomokazu",
+    "nameFirst": "Yamazaki",
+    "nameLast": "Tomokazu",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "90",
+    "born": "1974-04-22",
+    "debut": "2005-03-16",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yamazaki Tomokazu",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Yamazaki Tomokazu",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640252899807449"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000846",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 5,
+        "PitchStarting": 1,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 13.2,
+        "Whip": 2.195,
+        "Era": 9.219,
+        "PlateAppearances": 70,
+        "PitchCnt": 259,
+        "HittingCnt": 24,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 14,
+        "EarnedRunCnt": 14,
+        "GroundOut": 19,
+        "FlyOut": 9,
+        "Goao": 2.1111,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3934,
+        "Bbk": 0.636,
+        "K9": 7.243,
+        "B9": 3.951,
+        "H9": 15.804
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Yamazaki Tomokazu",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641180498300881"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000846",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325778132352414262"
+            },
+            "Cdt": "2024-11-20T21:36:52",
+            "Mdt": "2024-11-20T21:36:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000846",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 60,
+            "PitchCnt": 224,
+            "StrikeCnt": 133,
+            "BallCnt": 91,
+            "HittingCnt": 21,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4038,
+            "Whip": null,
+            "Goao": 1.75
+          },
+          {
+            "SId": {
+              "Value": "0O325778137624808776"
+            },
+            "Cdt": "2024-11-20T21:36:52",
+            "Mdt": "2024-11-20T21:36:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000846",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 10,
+            "PitchCnt": 31,
+            "StrikeCnt": 23,
+            "BallCnt": 8,
+            "HittingCnt": 3,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 5.0
+          }
+        ]
+      }
+    }
+  }
+}

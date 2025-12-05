@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000587",
+  "collectedAt": "2025-11-14 09:17:49",
+  "profile": {
+    "playerID": "0000000587",
+    "name": "Ramon Garcia",
+    "nameFirst": "Ramon",
+    "nameLast": "Garcia",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "101",
+    "born": "1969-09-02",
+    "debut": "1995-05-14",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramon Garcia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ramon Garcia",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449420875128449"
+        },
+        "Cdt": "2021-08-02T12:29:02",
+        "Mdt": "2021-08-02T12:29:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000587",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 8.0,
+        "Whip": 2.0,
+        "Era": 10.125,
+        "PlateAppearances": 42,
+        "PitchCnt": 135,
+        "HittingCnt": 12,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 8,
+        "FlyOut": 12,
+        "Goao": 0.6666,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3636,
+        "Bbk": 1.5,
+        "K9": 4.5,
+        "B9": 4.5,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Ramon Garcia",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446347226781360"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000587",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

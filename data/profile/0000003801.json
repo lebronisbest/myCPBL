@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003801",
+  "collectedAt": "2025-11-14 09:19:26",
+  "profile": {
+    "playerID": "0000003801",
+    "name": "Eduardo Zambrano",
+    "nameFirst": "Eduardo",
+    "nameLast": "Zambrano",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "90",
+    "born": "1966-02-01",
+    "debut": "1997-03-05",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Eduardo Zambrano",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Eduardo Zambrano",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435185066747641"
+        },
+        "Cdt": "2021-08-02T12:05:18",
+        "Mdt": "2021-08-02T12:05:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003801",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 26,
+        "PlateAppearances": 95,
+        "HitCnt": 78,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 9,
+        "HittingCnt": 18,
+        "OneBaseHitCnt": 13,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 3,
+        "TotalBases": 29,
+        "StrikeOutCnt": 22,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3684,
+        "Slg": 0.3717,
+        "Avg": 0.2307,
+        "DoublePlayBatCnt": 6,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 19,
+        "FlyOut": 19,
+        "Goao": 1.0,
+        "Ops": 0.74,
+        "SB": 0.3333,
+        "TA": 0.7205,
+        "Ssa": 349.769,
+        "Xbh": 5,
+        "Bbk": 0.772
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Eduardo Zambrano",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446522395575442"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003801",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 25,
+        "DefendStationName": "OF",
+        "DefendCnt": 33,
+        "PutoutCnt": 33,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

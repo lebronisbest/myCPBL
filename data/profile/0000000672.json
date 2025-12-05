@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000672",
+  "collectedAt": "2025-11-12 08:33:48",
+  "profile": {
+    "playerID": "0000000672",
+    "name": "CHIU Hsin Pang",
+    "nameFirst": "Hsin Pang",
+    "nameLast": "CHIU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "176",
+    "weight": "78",
+    "born": "1978-10-30",
+    "debut": "2001-08-25",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "CHIU Hsin Pang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781973032124402/S0000000672.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "CHIU Hsin Pang",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449678036240253"
+        },
+        "Cdt": "2021-08-02T12:29:27",
+        "Mdt": "2021-08-02T12:29:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000000672",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.0,
+        "Whip": 1.0,
+        "Era": 4.5,
+        "PlateAppearances": 15,
+        "PitchCnt": 48,
+        "HittingCnt": 4,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 5,
+        "FlyOut": 4,
+        "Goao": 1.25,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2857,
+        "Bbk": 0.0,
+        "K9": 4.5,
+        "B9": 0.0,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "CHIU Hsin Pang",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446361648827527"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000000672",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2001": [
+          {
+            "SId": {
+              "Value": "0M015158288807813778"
+            },
+            "Cdt": "2022-01-15T04:23:47",
+            "Mdt": "2022-01-15T04:23:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000672",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 11,
+            "PitchCnt": 35,
+            "StrikeCnt": 22,
+            "BallCnt": 13,
+            "HittingCnt": 3,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3,
+            "Whip": null,
+            "Goao": 0.75
+          },
+          {
+            "SId": {
+              "Value": "0M015158283170307282"
+            },
+            "Cdt": "2022-01-15T04:23:47",
+            "Mdt": "2022-01-15T04:23:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000672",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 4,
+            "PitchCnt": 13,
+            "StrikeCnt": 8,
+            "BallCnt": 5,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 2,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.25,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

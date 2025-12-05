@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003383",
+  "collectedAt": "2025-11-12 08:21:21",
+  "profile": {
+    "playerID": "0000003383",
+    "name": "HUANG Ming Te",
+    "nameFirst": "Ming Te",
+    "nameLast": "HUANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "173",
+    "weight": "70",
+    "born": "1986-11-30",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HUANG Ming Te",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HUANG Ming Te",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640405895829349"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000003383",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 29,
+        "TotalGames": 5,
+        "PlateAppearances": 10,
+        "HitCnt": 10,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 2,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.4,
+        "Slg": 0.6,
+        "Avg": 0.4,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 4,
+        "FlyOut": 1,
+        "Goao": 4.0,
+        "Ops": 1.0,
+        "SB": 1.0,
+        "TA": 1.1666,
+        "Ssa": 411.0,
+        "Xbh": 2,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "HUANG Ming Te",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641388529795602"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000003383",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 29,
+        "TotalGames": 4,
+        "DefendStationName": "OF",
+        "DefendCnt": 4,
+        "PutoutCnt": 4,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

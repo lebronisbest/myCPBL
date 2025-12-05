@@ -1,0 +1,249 @@
+{
+  "playerID": "0000000707",
+  "collectedAt": "2025-11-12 08:33:56",
+  "profile": {
+    "playerID": "0000000707",
+    "name": "Antonio Alvarez",
+    "nameFirst": "Antonio",
+    "nameLast": "Alvarez",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "28",
+    "height": "185",
+    "weight": "90",
+    "born": "1979-05-10",
+    "debut": "2007-05-01",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Antonio Alvarez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Antonio Alvarez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640281133147093"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000707",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 32,
+        "PlateAppearances": 132,
+        "HitCnt": 121,
+        "RunBattedINCnt": 25,
+        "ScoreCnt": 20,
+        "HittingCnt": 41,
+        "OneBaseHitCnt": 25,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 8,
+        "TotalBases": 73,
+        "StrikeOutCnt": 20,
+        "StealBaseOKCnt": 5,
+        "Obp": 0.3712,
+        "Slg": 0.6033,
+        "Avg": 0.3388,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 31,
+        "FlyOut": 32,
+        "Goao": 0.9687,
+        "Ops": 0.974,
+        "SB": 0.8333,
+        "TA": 1.0238,
+        "Ssa": 696.842,
+        "Xbh": 16,
+        "Bbk": 0.4
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Antonio Alvarez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640878342726338"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000707",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 19,
+        "DefendStationName": "OF",
+        "DefendCnt": 24,
+        "PutoutCnt": 23,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 21
+      },
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Antonio Alvarez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640872383768700"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000707",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "2B",
+        "DefendCnt": 21,
+        "PutoutCnt": 9,
+        "AssistCnt": 10,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9047,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2007": [
+        {
+          "SId": {
+            "Value": "0O325762887228487437"
+          },
+          "Cdt": "2024-11-20T21:11:27",
+          "Mdt": "2024-11-20T21:11:27",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2007",
+          "KindCode": "A",
+          "HitterAcnt": "0000000707",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 112,
+          "HitCnt": 103,
+          "RunBattedINCnt": 23,
+          "HittingCnt": 34,
+          "OneBaseHitCnt": 20,
+          "TwoBaseHitCnt": 7,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 7,
+          "TotalBases": 62,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 3,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 4,
+          "StrikeOutCnt": 13,
+          "GroundOuts": 28,
+          "FlyOuts": 31,
+          "Slg": 0.6019,
+          "Obp": 0.3571,
+          "Avg": 0.33,
+          "Ops": 0.959,
+          "Goao": 0.9032
+        },
+        {
+          "SId": {
+            "Value": "0O325762882490862941"
+          },
+          "Cdt": "2024-11-20T21:11:27",
+          "Mdt": "2024-11-20T21:11:27",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2007",
+          "KindCode": "A",
+          "HitterAcnt": "0000000707",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 20,
+          "HitCnt": 18,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 7,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 11,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 7,
+          "GroundOuts": 3,
+          "FlyOuts": 1,
+          "Slg": 0.6111,
+          "Obp": 0.45,
+          "Avg": 0.3888,
+          "Ops": 1.061,
+          "Goao": 3.0
+        }
+      ]
+    }
+  }
+}

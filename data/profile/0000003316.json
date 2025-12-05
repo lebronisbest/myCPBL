@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003316",
+  "collectedAt": "2025-11-12 08:21:04",
+  "profile": {
+    "playerID": "0000003316",
+    "name": "CHOU Yu Chih",
+    "nameFirst": "Yu Chih",
+    "nameLast": "CHOU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "80",
+    "born": "1989-08-27",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHOU Yu Chih",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "CHOU Yu Chih",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640287191716340"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000003316",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 6,
+        "PitchStarting": 2,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.2,
+        "Whip": 1.736,
+        "Era": 4.263,
+        "PlateAppearances": 57,
+        "PitchCnt": 181,
+        "HittingCnt": 16,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 6,
+        "GroundOut": 24,
+        "FlyOut": 9,
+        "Goao": 2.6666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3265,
+        "Bbk": 3.0,
+        "K9": 1.421,
+        "B9": 4.263,
+        "H9": 11.368
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHOU Yu Chih",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640828822319763"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000003316",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

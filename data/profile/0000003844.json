@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003844",
+  "collectedAt": "2025-11-12 08:23:29",
+  "profile": {
+    "playerID": "0000003844",
+    "name": "Gary Haught",
+    "nameFirst": "Gary",
+    "nameLast": "Haught",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "87",
+    "born": "1970-09-29",
+    "debut": "1999-07-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gary Haught",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gary Haught",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449529042188376"
+        },
+        "Cdt": "2021-08-02T12:29:11",
+        "Mdt": "2021-08-02T12:29:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003844",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 14,
+        "PitchStarting": 0,
+        "PitchCloser": 14,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 15.0,
+        "Whip": 1.2,
+        "Era": 3.6,
+        "PlateAppearances": 62,
+        "PitchCnt": 233,
+        "HittingCnt": 14,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 21,
+        "FlyOut": 12,
+        "Goao": 1.75,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.5,
+        "K9": 6.0,
+        "B9": 2.4,
+        "H9": 8.4
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Gary Haught",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446101327862922"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003844",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 2,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015171155757561255"
+            },
+            "Cdt": "2022-01-15T04:45:15",
+            "Mdt": "2022-01-15T04:45:15",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003844",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 45,
+            "PitchCnt": 178,
+            "StrikeCnt": 111,
+            "BallCnt": 67,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2439,
+            "Whip": null,
+            "Goao": 1.875
+          },
+          {
+            "SId": {
+              "Value": "0M015171150020955778"
+            },
+            "Cdt": "2022-01-15T04:45:15",
+            "Mdt": "2022-01-15T04:45:15",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003844",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 17,
+            "PitchCnt": 53,
+            "StrikeCnt": 38,
+            "BallCnt": 15,
+            "HittingCnt": 4,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2666,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

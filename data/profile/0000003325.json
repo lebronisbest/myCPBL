@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003325",
+  "collectedAt": "2025-11-14 01:11:10",
+  "profile": {
+    "playerID": "0000003325",
+    "name": "CHIANG Ping Feng",
+    "nameFirst": "Ping Feng",
+    "nameLast": "CHIANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "96",
+    "born": "1985-09-27",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHIANG Ping Feng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHIANG Ping Feng",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640302516843082"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000003325",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 2,
+        "PitchStarting": 1,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 3.1,
+        "Whip": 3.6,
+        "Era": 18.9,
+        "PlateAppearances": 21,
+        "PitchCnt": 47,
+        "HittingCnt": 11,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 7,
+        "GroundOut": 3,
+        "FlyOut": 5,
+        "Goao": 0.6,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.647,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 2.7,
+        "H9": 29.7
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHIANG Ping Feng",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641074510794997"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000003325",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

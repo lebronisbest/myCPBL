@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003453",
+  "collectedAt": "2025-11-12 08:21:30",
+  "profile": {
+    "playerID": "0000003453",
+    "name": "TENG Yi Shan",
+    "nameFirst": "Yi Shan",
+    "nameLast": "TENG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "83",
+    "born": "1990-03-12",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "TENG Yi Shan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "TENG Yi Shan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640286751495886"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000003453",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 27,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 5.0,
+        "Whip": 1.0,
+        "Era": 0.0,
+        "PlateAppearances": 19,
+        "PitchCnt": 68,
+        "HittingCnt": 1,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 4,
+        "Goao": 1.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.0666,
+        "Bbk": 1.0,
+        "K9": 7.2,
+        "B9": 7.2,
+        "H9": 1.8
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "TENG Yi Shan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641093542137384"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000003453",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 27,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

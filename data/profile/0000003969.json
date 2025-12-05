@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003969",
+  "collectedAt": "2025-11-14 09:19:48",
+  "profile": {
+    "playerID": "0000003969",
+    "name": "Isabel Giron",
+    "nameFirst": "Isabel",
+    "nameLast": "Giron",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "80",
+    "born": "1973-11-17",
+    "debut": "2004-09-10",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Isabel Giron",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Isabel Giron",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449385416084175"
+        },
+        "Cdt": "2021-08-02T12:28:58",
+        "Mdt": "2021-08-02T12:28:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000003969",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 42.2,
+        "Whip": 1.171,
+        "Era": 2.531,
+        "PlateAppearances": 177,
+        "PitchCnt": 623,
+        "HittingCnt": 37,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 33,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 16,
+        "EarnedRunCnt": 12,
+        "GroundOut": 44,
+        "FlyOut": 47,
+        "Goao": 0.9361,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2371,
+        "Bbk": 0.484,
+        "K9": 6.96,
+        "B9": 2.742,
+        "H9": 7.804
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Isabel Giron",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214445957614086464"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000003969",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 2,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

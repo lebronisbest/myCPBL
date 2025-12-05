@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003509",
+  "collectedAt": "2025-11-12 08:21:45",
+  "profile": {
+    "playerID": "0000003509",
+    "name": "HUNG Chih Yang",
+    "nameFirst": "Chih Yang",
+    "nameLast": "HUNG",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "73",
+    "born": "1985-11-07",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HUNG Chih Yang",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HUNG Chih Yang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640332903933969"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003509",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "PlateAppearances": 5,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 3,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.8,
+        "Slg": 0.75,
+        "Avg": 0.75,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 1.55,
+        "SB": 0.0,
+        "TA": 4.0,
+        "Ssa": 753.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "HUNG Chih Yang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640985413710654"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003509",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "DefendStationName": "3B",
+        "DefendCnt": 6,
+        "PutoutCnt": 0,
+        "AssistCnt": 3,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.5,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

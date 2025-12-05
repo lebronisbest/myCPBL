@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002687",
+  "collectedAt": "2025-11-14 01:10:50",
+  "profile": {
+    "playerID": "0000002687",
+    "name": "William R.W. Murphy",
+    "nameFirst": "William",
+    "nameLast": "R.W. Murphy",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "95",
+    "born": "1981-05-09",
+    "debut": "2014-08-30",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "William R.W. Murphy",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "William R.W. Murphy",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640540148423420"
+        },
+        "Cdt": "2024-11-20T17:47:34",
+        "Mdt": "2024-11-20T17:47:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000002687",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 6,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.2,
+        "Whip": 1.413,
+        "Era": 3.375,
+        "PlateAppearances": 148,
+        "PitchCnt": 568,
+        "HittingCnt": 32,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 22,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 13,
+        "GroundOut": 48,
+        "FlyOut": 28,
+        "Goao": 1.7142,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.248,
+        "Bbk": 0.818,
+        "K9": 5.711,
+        "B9": 4.413,
+        "H9": 8.307
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "William R.W. Murphy",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641102167806759"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000002687",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

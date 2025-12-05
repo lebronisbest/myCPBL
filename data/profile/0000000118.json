@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000118",
+  "collectedAt": "2025-11-14 09:16:52",
+  "profile": {
+    "playerID": "0000000118",
+    "name": "Leonard DiNardo",
+    "nameFirst": "Leonard",
+    "nameLast": "DiNardo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "198",
+    "weight": "103",
+    "born": "1979-09-14",
+    "debut": "2012-03-20",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Leonard DiNardo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Leonard DiNardo",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640336609334143"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000000118",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 10,
+        "PitchCloser": 0,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 58.0,
+        "Whip": 1.586,
+        "Era": 4.5,
+        "PlateAppearances": 266,
+        "PitchCnt": 932,
+        "HittingCnt": 79,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 37,
+        "EarnedRunCnt": 29,
+        "GroundOut": 108,
+        "FlyOut": 35,
+        "Goao": 3.0857,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3224,
+        "Bbk": 0.571,
+        "K9": 4.344,
+        "B9": 2.017,
+        "H9": 12.258
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Leonard DiNardo",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641004262862351"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000000118",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 0,
+        "AssistCnt": 10,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

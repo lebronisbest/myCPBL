@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007280",
+  "collectedAt": "2025-11-12 08:25:26",
+  "profile": {
+    "playerID": "0000007280",
+    "name": "LIU Yi Chih",
+    "nameFirst": "Yi Chih",
+    "nameLast": "LIU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "73",
+    "height": "179",
+    "weight": "85",
+    "born": "2002-10-07",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LIU Yi Chih ",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0P064583867547603307/劉亦智2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "LIU Yi Chih ",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P269693197086144709"
+        },
+        "Cdt": "2025-09-26T19:15:18",
+        "Mdt": "2025-09-26T19:15:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007280",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 65,
+        "TotalGames": 23,
+        "PitchStarting": 0,
+        "PitchCloser": 23,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 4,
+        "InningPitched": 15.1,
+        "Whip": 1.826,
+        "Era": 5.282,
+        "PlateAppearances": 71,
+        "PitchCnt": 283,
+        "HittingCnt": 19,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 12,
+        "FlyOut": 17,
+        "Goao": 0.7058,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3166,
+        "Bbk": 0.769,
+        "K9": 7.63,
+        "B9": 5.282,
+        "H9": 11.152
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "LIU Yi Chih ",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P269693198823555311"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007280",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 65,
+        "TotalGames": 23,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 23
+      }
+    ]
+  },
+  "splits": {}
+}

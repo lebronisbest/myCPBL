@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003783",
+  "collectedAt": "2025-11-14 01:11:39",
+  "profile": {
+    "playerID": "0000003783",
+    "name": "Jose Lara",
+    "nameFirst": "Jose",
+    "nameLast": "Lara",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "78",
+    "born": "1971-09-05",
+    "debut": "1995-06-10",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jose Lara",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Jose Lara",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449501210666287"
+        },
+        "Cdt": "2021-08-02T12:29:09",
+        "Mdt": "2021-08-02T12:29:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000003783",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.1,
+        "Whip": 1.5,
+        "Era": 4.673,
+        "PlateAppearances": 76,
+        "PitchCnt": 272,
+        "HittingCnt": 19,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 16,
+        "FlyOut": 25,
+        "Goao": 0.64,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2753,
+        "Bbk": 0.777,
+        "K9": 4.673,
+        "B9": 3.634,
+        "H9": 9.865
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Jose Lara",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446376577309700"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000003783",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

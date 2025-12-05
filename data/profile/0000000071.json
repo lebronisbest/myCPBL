@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000071",
+  "collectedAt": "2025-11-14 09:16:45",
+  "profile": {
+    "playerID": "0000000071",
+    "name": "Martin Vargas",
+    "nameFirst": "Martin",
+    "nameLast": "Vargas",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "90",
+    "born": "1977-02-22",
+    "debut": "2006-08-13",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781865618428484/S0000000071.jpg",
+    "imagePath": "photos\\0000000071.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Martin Vargas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781865618428484/S0000000071.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Martin Vargas",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640244187475864"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000071",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 2,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.1,
+        "Whip": 2.181,
+        "Era": 7.363,
+        "PlateAppearances": 37,
+        "PitchCnt": 135,
+        "HittingCnt": 8,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 6,
+        "GroundOut": 12,
+        "FlyOut": 4,
+        "Goao": 3.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3076,
+        "Bbk": 3.333,
+        "K9": 3.681,
+        "B9": 9.818,
+        "H9": 9.818
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Martin Vargas",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641084065322248"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000071",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

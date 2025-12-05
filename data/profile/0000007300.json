@@ -1,0 +1,25 @@
+{
+  "playerID": "0000007300",
+  "collectedAt": "2025-11-12 08:25:31",
+  "profile": {
+    "playerID": "0000007300",
+    "name": "FANG Yu Huai",
+    "nameFirst": "Yu Huai",
+    "nameLast": "FANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "57",
+    "height": "186",
+    "weight": "80",
+    "born": "2003-03-03",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

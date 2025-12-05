@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002689",
+  "collectedAt": "2025-11-14 01:10:51",
+  "profile": {
+    "playerID": "0000002689",
+    "name": "Amaury Rivas",
+    "nameFirst": "Amaury",
+    "nameLast": "Rivas",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "90",
+    "born": "1985-12-20",
+    "debut": "2014-09-04",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Amaury Rivas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Amaury Rivas",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640375507259280"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000002689",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 30.1,
+        "Whip": 0.824,
+        "Era": 2.076,
+        "PlateAppearances": 120,
+        "PitchCnt": 408,
+        "HittingCnt": 19,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 7,
+        "GroundOut": 44,
+        "FlyOut": 19,
+        "Goao": 2.3157,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.1792,
+        "Bbk": 0.461,
+        "K9": 7.714,
+        "B9": 1.78,
+        "H9": 5.637
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Amaury Rivas",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640838952833259"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000002689",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

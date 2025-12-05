@@ -1,0 +1,338 @@
+{
+  "playerID": "0000003958",
+  "collectedAt": "2025-11-12 08:44:01",
+  "profile": {},
+  "batting": {
+    "A": [
+      {
+        "Name": "LEE Shih Yang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0N323057229441130373/51_李軾揚.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LEE Shih Yang",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214434942734265072"
+        },
+        "Cdt": "2021-08-02T12:04:53",
+        "Mdt": "2021-08-02T12:04:53",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000003958",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PlateAppearances": 3,
+        "HitCnt": 3,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      },
+      {
+        "Name": "LEE Shih Yang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0N323057229441130373/51_李軾揚.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LEE Shih Yang",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640375091999099"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003958",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PlateAppearances": 0,
+        "HitCnt": 0,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "LEE Shih Yang",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446474439468724"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000003958",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "OF",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "LEE Shih Yang",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641317040363982"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003958",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015138174108219402"
+          },
+          "Cdt": "2022-01-15T03:50:17",
+          "Mdt": "2022-01-15T03:50:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000003958",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 3,
+          "HitCnt": 3,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        },
+        {
+          "SId": {
+            "Value": "0M015138179471693916"
+          },
+          "Cdt": "2022-01-15T03:50:17",
+          "Mdt": "2022-01-15T03:50:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000003958",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 0,
+          "HitCnt": 0,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ],
+      "2005": [
+        {
+          "SId": {
+            "Value": "0O325777685654451472"
+          },
+          "Cdt": "2024-11-20T21:36:08",
+          "Mdt": "2024-11-20T21:36:08",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2005",
+          "KindCode": "A",
+          "HitterAcnt": "0000003958",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 0,
+          "HitCnt": 0,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

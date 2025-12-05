@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003456",
+  "collectedAt": "2025-11-12 08:21:31",
+  "profile": {
+    "playerID": "0000003456",
+    "name": "FU Ching Kai",
+    "nameFirst": "Ching Kai",
+    "nameLast": "FU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "83",
+    "born": "1990-02-05",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

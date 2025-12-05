@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000574",
+  "collectedAt": "2025-11-14 09:17:48",
+  "profile": {
+    "playerID": "0000000574",
+    "name": "LIN Wen Cheng",
+    "nameFirst": "Wen Cheng",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "85",
+    "born": "1965-01-01",
+    "debut": "1991-03-28",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "LIN Wen Cheng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LIN Wen Cheng",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449460729495697"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1991",
+        "Acnt": "0000000574",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 30,
+        "PitchStarting": 14,
+        "PitchCloser": 16,
+        "CompleteGames": 2,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 7,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 119.1,
+        "Whip": 1.131,
+        "Era": 3.393,
+        "PlateAppearances": 499,
+        "PitchCnt": 1647,
+        "HittingCnt": 120,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 46,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 63,
+        "EarnedRunCnt": 45,
+        "GroundOut": 152,
+        "FlyOut": 161,
+        "Goao": 0.944,
+        "SacrificeHitCnt": 15,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2603,
+        "Bbk": 0.434,
+        "K9": 3.469,
+        "B9": 1.131,
+        "H9": 9.05
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "LIN Wen Cheng",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446199040564640"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1991",
+        "Acnt": "0000000574",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 30,
+        "DefendStationName": "P",
+        "DefendCnt": 33,
+        "PutoutCnt": 4,
+        "AssistCnt": 26,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 30
+      }
+    ]
+  },
+  "splits": {}
+}

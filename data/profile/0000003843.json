@@ -1,0 +1,283 @@
+{
+  "playerID": "0000003843",
+  "collectedAt": "2025-11-12 08:23:28",
+  "profile": {
+    "playerID": "0000003843",
+    "name": "Gabriel Martinez",
+    "nameFirst": "Gabriel",
+    "nameLast": "Martinez",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1974-01-07",
+    "debut": "1999-06-25",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003843.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Gabriel Martinez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Gabriel Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214434904054958899"
+        },
+        "Cdt": "2021-08-02T12:04:49",
+        "Mdt": "2021-08-02T12:04:49",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003843",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 49,
+        "PlateAppearances": 197,
+        "HitCnt": 177,
+        "RunBattedINCnt": 16,
+        "ScoreCnt": 20,
+        "HittingCnt": 56,
+        "OneBaseHitCnt": 45,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 3,
+        "TotalBases": 73,
+        "StrikeOutCnt": 26,
+        "StealBaseOKCnt": 25,
+        "Obp": 0.3608,
+        "Slg": 0.4124,
+        "Avg": 0.3163,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StealBaseFailCnt": 8,
+        "GroundOut": 56,
+        "FlyOut": 45,
+        "Goao": 1.2444,
+        "Ops": 0.773,
+        "SB": 0.7575,
+        "TA": 0.8682,
+        "Ssa": 529.384,
+        "Xbh": 11,
+        "Bbk": 0.538
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Gabriel Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446669467402988"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003843",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 28,
+        "DefendStationName": "2B",
+        "DefendCnt": 114,
+        "PutoutCnt": 40,
+        "AssistCnt": 69,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 8,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9561,
+        "TotalYearGames": 48
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Gabriel Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446016303199307"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003843",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 25,
+        "DefendStationName": "SS",
+        "DefendCnt": 127,
+        "PutoutCnt": 34,
+        "AssistCnt": 83,
+        "ErrorCnt": 10,
+        "JoinDoublePlayCnt": 13,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9212,
+        "TotalYearGames": 48
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Gabriel Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446659556012797"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003843",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 48
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015171127076785654"
+          },
+          "Cdt": "2022-01-15T04:45:11",
+          "Mdt": "2022-01-15T04:45:11",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003843",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 172,
+          "HitCnt": 155,
+          "RunBattedINCnt": 13,
+          "HittingCnt": 46,
+          "OneBaseHitCnt": 38,
+          "TwoBaseHitCnt": 6,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 58,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 3,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 5,
+          "StrikeOutCnt": 24,
+          "GroundOuts": 52,
+          "FlyOuts": 39,
+          "Slg": 0.3741,
+          "Obp": 0.3372,
+          "Avg": 0.2967,
+          "Ops": 0.711,
+          "Goao": 1.3333
+        },
+        {
+          "SId": {
+            "Value": "0M015171122248270168"
+          },
+          "Cdt": "2022-01-15T04:45:11",
+          "Mdt": "2022-01-15T04:45:11",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003843",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 25,
+          "HitCnt": 22,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 10,
+          "OneBaseHitCnt": 7,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 15,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 4,
+          "FlyOuts": 6,
+          "Slg": 0.6818,
+          "Obp": 0.52,
+          "Avg": 0.4545,
+          "Ops": 1.202,
+          "Goao": 0.6666
+        }
+      ]
+    }
+  }
+}

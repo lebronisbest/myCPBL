@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003979",
+  "collectedAt": "2025-11-14 01:11:51",
+  "profile": {
+    "playerID": "0000003979",
+    "name": "Wascar Serrano",
+    "nameFirst": "Wascar",
+    "nameLast": "Serrano",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "80",
+    "born": "1981-06-21",
+    "debut": "2005-07-29",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Wascar Serrano",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Wascar Serrano",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640248787970983"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003979",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "PitchStarting": 9,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 63.0,
+        "Whip": 1.285,
+        "Era": 2.857,
+        "PlateAppearances": 262,
+        "PitchCnt": 974,
+        "HittingCnt": 59,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 39,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 20,
+        "GroundOut": 72,
+        "FlyOut": 66,
+        "Goao": 1.0909,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.261,
+        "Bbk": 0.666,
+        "K9": 5.571,
+        "B9": 3.142,
+        "H9": 8.428
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Wascar Serrano",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641198578081191"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003979",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 18,
+        "PutoutCnt": 5,
+        "AssistCnt": 12,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9444,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

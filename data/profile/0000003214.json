@@ -1,0 +1,88 @@
+{
+  "playerID": "0000003214",
+  "collectedAt": "2025-11-14 09:32:14",
+  "profile": {
+    "playerID": "0000003214",
+    "name": "CHEN Tsung Hung",
+    "nameFirst": "Tsung Hung",
+    "nameLast": "CHEN",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "83",
+    "born": "1983-12-19",
+    "debut": "2008-03-21",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782119355735785/81_陳宗宏.jpg",
+    "imagePath": "photos\\0000003214.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "CHEN Tsung Hung",
+        "PersKindCode": "A",
+        "TeamAbbrName": "dmedia T-REX",
+        "AcntImgPath": "/files/atts/0L087782119355735785/81_陳宗宏.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Tsung Hung",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325640321291529088"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000003214",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 27,
+        "PlateAppearances": 41,
+        "HitCnt": 34,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 8,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 7,
+        "StrikeOutCnt": 6,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.275,
+        "Slg": 0.2058,
+        "Avg": 0.147,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 20,
+        "FlyOut": 4,
+        "Goao": 5.0,
+        "Ops": 0.481,
+        "SB": 0.0,
+        "TA": 0.4062,
+        "Ssa": 159.058,
+        "Xbh": 1,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

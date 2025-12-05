@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000748",
+  "collectedAt": "2025-11-14 09:18:03",
+  "profile": {
+    "playerID": "0000000748",
+    "name": "Armando Galarraga",
+    "nameFirst": "Armando",
+    "nameLast": "Galarraga",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "112",
+    "born": "1982-01-15",
+    "debut": "2014-04-25",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781986821850069/S0000000748.jpg",
+    "imagePath": "photos\\0000000748.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Armando Galarraga",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781986821850069/S0000000748.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Armando Galarraga",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640290534614369"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000000748",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 6,
+        "PitchCloser": 4,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 50.1,
+        "Whip": 1.291,
+        "Era": 4.47,
+        "PlateAppearances": 210,
+        "PitchCnt": 667,
+        "HittingCnt": 52,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 26,
+        "EarnedRunCnt": 25,
+        "GroundOut": 79,
+        "FlyOut": 52,
+        "Goao": 1.5192,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2722,
+        "Bbk": 1.25,
+        "K9": 2.145,
+        "B9": 2.324,
+        "H9": 9.298
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Armando Galarraga",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640987843278444"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000000748",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 3,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

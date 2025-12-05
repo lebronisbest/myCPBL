@@ -1,0 +1,216 @@
+{
+  "playerID": "0000003814",
+  "collectedAt": "2025-11-12 08:23:22",
+  "profile": {
+    "playerID": "0000003814",
+    "name": "Robert Chance",
+    "nameFirst": "Robert",
+    "nameLast": "Chance",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "93",
+    "born": "1964-10-26",
+    "debut": "1997-08-28",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Robert Chance",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Robert Chance",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435367083322678"
+        },
+        "Cdt": "2021-08-02T12:05:35",
+        "Mdt": "2021-08-02T12:05:35",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003814",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 19,
+        "PlateAppearances": 77,
+        "HitCnt": 63,
+        "RunBattedINCnt": 12,
+        "ScoreCnt": 11,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 8,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 28,
+        "StrikeOutCnt": 22,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.3506,
+        "Slg": 0.4444,
+        "Avg": 0.2222,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 15,
+        "FlyOut": 13,
+        "Goao": 1.1538,
+        "Ops": 0.795,
+        "SB": 1.0,
+        "TA": 0.9387,
+        "Ssa": 390.222,
+        "Xbh": 6,
+        "Bbk": 0.59
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Robert Chance",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446521255108007"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003814",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 19,
+        "DefendStationName": "OF",
+        "DefendCnt": 25,
+        "PutoutCnt": 21,
+        "AssistCnt": 2,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.92,
+        "TotalYearGames": 19
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015193647410690433"
+          },
+          "Cdt": "2022-01-15T05:22:43",
+          "Mdt": "2022-01-15T05:22:43",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003814",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 74,
+          "HitCnt": 62,
+          "RunBattedINCnt": 12,
+          "HittingCnt": 14,
+          "OneBaseHitCnt": 8,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 4,
+          "TotalBases": 28,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 10,
+          "IntentionalBasesONBallsCnt": 3,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 22,
+          "GroundOuts": 15,
+          "FlyOuts": 12,
+          "Slg": 0.4516,
+          "Obp": 0.3378,
+          "Avg": 0.2258,
+          "Ops": 0.79,
+          "Goao": 1.25
+        },
+        {
+          "SId": {
+            "Value": "0M015193642782184947"
+          },
+          "Cdt": "2022-01-15T05:22:43",
+          "Mdt": "2022-01-15T05:22:43",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003814",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 3,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.6666,
+          "Avg": 0.0,
+          "Ops": 0.667,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

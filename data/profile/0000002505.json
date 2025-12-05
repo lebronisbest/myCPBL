@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002505",
+  "collectedAt": "2025-11-14 09:18:31",
+  "profile": {
+    "playerID": "0000002505",
+    "name": "Brinson Arden",
+    "nameFirst": "Brinson",
+    "nameLast": "Arden",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "87",
+    "born": "1962-11-30",
+    "debut": "1991-03-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Brinson Arden",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Brinson Arden",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449711885306915"
+        },
+        "Cdt": "2021-08-02T12:29:31",
+        "Mdt": "2021-08-02T12:29:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1991",
+        "Acnt": "0000002505",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "PitchStarting": 9,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 52.1,
+        "Whip": 1.585,
+        "Era": 5.675,
+        "PlateAppearances": 237,
+        "PitchCnt": 894,
+        "HittingCnt": 60,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 40,
+        "EarnedRunCnt": 33,
+        "GroundOut": 63,
+        "FlyOut": 62,
+        "Goao": 1.0161,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2926,
+        "Bbk": 1.0,
+        "K9": 4.471,
+        "B9": 3.955,
+        "H9": 10.318
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Brinson Arden",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446228882465010"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1991",
+        "Acnt": "0000002505",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 6,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

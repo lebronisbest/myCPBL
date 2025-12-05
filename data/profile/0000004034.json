@@ -1,0 +1,132 @@
+{
+  "playerID": "0000004034",
+  "collectedAt": "2025-11-14 09:19:52",
+  "profile": {
+    "playerID": "0000004034",
+    "name": "Greg Smith",
+    "nameFirst": "Greg",
+    "nameLast": "Smith",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "90",
+    "born": "1983-12-22",
+    "debut": "2016-04-01",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782217339563789/S0000004034.jpg",
+    "imagePath": "photos\\0000004034.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Greg Smith",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087782217339563789/S0000004034.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Greg Smith",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640362558416903"
+        },
+        "Cdt": "2024-11-20T17:47:16",
+        "Mdt": "2024-11-20T17:47:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000004034",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PitchStarting": 8,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.2,
+        "Whip": 1.791,
+        "Era": 8.462,
+        "PlateAppearances": 216,
+        "PitchCnt": 774,
+        "HittingCnt": 65,
+        "HomeRunCnt": 9,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 31,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 48,
+        "EarnedRunCnt": 42,
+        "GroundOut": 54,
+        "FlyOut": 46,
+        "Goao": 1.1739,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.3385,
+        "Bbk": 0.645,
+        "K9": 6.246,
+        "B9": 3.022,
+        "H9": 13.097
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Greg Smith",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640832625896040"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000004034",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 17,
+        "PutoutCnt": 7,
+        "AssistCnt": 9,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9411,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

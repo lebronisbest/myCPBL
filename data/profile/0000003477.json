@@ -1,0 +1,87 @@
+{
+  "playerID": "0000003477",
+  "collectedAt": "2025-11-14 01:11:21",
+  "profile": {
+    "playerID": "0000003477",
+    "name": "SU Jung Tai",
+    "nameFirst": "Jung Tai",
+    "nameLast": "SU",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "73",
+    "born": "1988-11-18",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "SU Jung Tai",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "SU Jung Tai",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640317656781014"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003477",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 54,
+        "TotalGames": 3,
+        "PlateAppearances": 9,
+        "HitCnt": 9,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 4,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

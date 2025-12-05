@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000629",
+  "collectedAt": "2025-11-12 08:29:57",
+  "profile": {
+    "playerID": "0000000629",
+    "name": "Ramon Atonio",
+    "nameFirst": "Ramon",
+    "nameLast": "Atonio",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "188",
+    "weight": "82",
+    "born": "1972-11-25",
+    "debut": "1998-04-26",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramon Atonio",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781962044963973/S0000000629.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ramon Atonio",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449462746123671"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000629",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.1,
+        "Whip": 1.615,
+        "Era": 6.23,
+        "PlateAppearances": 20,
+        "PitchCnt": 65,
+        "HittingCnt": 6,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 7,
+        "FlyOut": 5,
+        "Goao": 1.4,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3157,
+        "Bbk": 1.0,
+        "K9": 2.076,
+        "B9": 2.076,
+        "H9": 12.461
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Ramon Atonio",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446278652275407"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000629",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015183676644785134"
+            },
+            "Cdt": "2022-01-15T05:06:07",
+            "Mdt": "2022-01-15T05:06:07",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000629",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 13,
+            "PitchCnt": 37,
+            "StrikeCnt": 24,
+            "BallCnt": 13,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3076,
+            "Whip": null,
+            "Goao": 1.25
+          },
+          {
+            "SId": {
+              "Value": "0M015183671916270648"
+            },
+            "Cdt": "2022-01-15T05:06:07",
+            "Mdt": "2022-01-15T05:06:07",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000629",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 7,
+            "PitchCnt": 28,
+            "StrikeCnt": 16,
+            "BallCnt": 12,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 2,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 2.0
+          }
+        ]
+      }
+    }
+  }
+}

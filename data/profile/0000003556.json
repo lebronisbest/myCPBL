@@ -1,0 +1,250 @@
+{
+  "playerID": "0000003556",
+  "collectedAt": "2025-11-12 08:21:58",
+  "profile": {
+    "playerID": "0000003556",
+    "name": "WANG Pao Huang",
+    "nameFirst": "Pao Huang",
+    "nameLast": "WANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "64",
+    "born": "1988-07-14",
+    "debut": "2014-03-22",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782142827720979/S0000003556.jpg",
+    "imagePath": "photos\\0000003556.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "WANG Pao Huang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782142827720979/S0000003556.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WANG Pao Huang",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640486123157869"
+        },
+        "Cdt": "2024-11-20T17:47:27",
+        "Mdt": "2024-11-20T17:47:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000003556",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PlateAppearances": 8,
+        "HitCnt": 7,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 0,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.5,
+        "Slg": 0.4285,
+        "Avg": 0.4285,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.929,
+        "SB": 0.5,
+        "TA": 1.0,
+        "Ssa": 436.571,
+        "Xbh": 0,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "WANG Pao Huang",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641253596956417"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000003556",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "DefendStationName": "2B",
+        "DefendCnt": 9,
+        "PutoutCnt": 6,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "WANG Pao Huang",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641083819182127"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000003556",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "DefendStationName": "C",
+        "DefendCnt": 8,
+        "PutoutCnt": 7,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 1,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2014": [
+        {
+          "SId": {
+            "Value": "0O325726044338875221"
+          },
+          "Cdt": "2024-11-20T20:10:03",
+          "Mdt": "2024-11-20T20:10:03",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2014",
+          "KindCode": "A",
+          "HitterAcnt": "0000003556",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 7,
+          "HitCnt": 6,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.3333,
+          "Obp": 0.4285,
+          "Avg": 0.3333,
+          "Ops": 0.762,
+          "Goao": 0.0
+        },
+        {
+          "SId": {
+            "Value": "0O325726040600350735"
+          },
+          "Cdt": "2024-11-20T20:10:03",
+          "Mdt": "2024-11-20T20:10:03",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2014",
+          "KindCode": "A",
+          "HitterAcnt": "0000003556",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 1.0,
+          "Obp": 1.0,
+          "Avg": 1.0,
+          "Ops": 2.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

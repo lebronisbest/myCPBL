@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000677",
+  "collectedAt": "2025-11-12 08:33:49",
+  "profile": {
+    "playerID": "0000000677",
+    "name": "Keigo Imai",
+    "nameFirst": "Keigo",
+    "nameLast": "Imai",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "80",
+    "born": "1974-07-16",
+    "debut": "2003-03-05",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Keigo Imai",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Keigo Imai",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449446398359440"
+        },
+        "Cdt": "2021-08-02T12:29:03",
+        "Mdt": "2021-08-02T12:29:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000677",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 2,
+        "PitchCloser": 2,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 15.0,
+        "Whip": 1.666,
+        "Era": 2.4,
+        "PlateAppearances": 72,
+        "PitchCnt": 250,
+        "HittingCnt": 16,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 4,
+        "GroundOut": 26,
+        "FlyOut": 14,
+        "Goao": 1.8571,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.258,
+        "Bbk": 1.285,
+        "K9": 4.2,
+        "B9": 5.4,
+        "H9": 9.6
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Keigo Imai",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446441603810895"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000677",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015144131032046254"
+            },
+            "Cdt": "2022-01-15T04:00:12",
+            "Mdt": "2022-01-15T04:00:12",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000677",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 57,
+            "PitchCnt": 183,
+            "StrikeCnt": 110,
+            "BallCnt": 73,
+            "HittingCnt": 15,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2884,
+            "Whip": null,
+            "Goao": 2.6666
+          },
+          {
+            "SId": {
+              "Value": "0M015144136304430768"
+            },
+            "Cdt": "2022-01-15T04:00:12",
+            "Mdt": "2022-01-15T04:00:12",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000677",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 15,
+            "PitchCnt": 66,
+            "StrikeCnt": 28,
+            "BallCnt": 38,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 2,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1,
+            "Whip": null,
+            "Goao": 0.4
+          }
+        ]
+      }
+    }
+  }
+}

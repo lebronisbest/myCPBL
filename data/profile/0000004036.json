@@ -1,0 +1,246 @@
+{
+  "playerID": "0000004036",
+  "collectedAt": "2025-11-12 08:23:22",
+  "profile": {
+    "playerID": "0000004036",
+    "name": "Efrain Nieves",
+    "nameFirst": "Efrain",
+    "nameLast": "Nieves",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "46",
+    "height": "183",
+    "weight": "78",
+    "born": "1989-11-15",
+    "debut": "2016-05-31",
+    "nationality": "Puerto Rico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Efrain Nieves",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Efrain Nieves",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640400452848924"
+        },
+        "Cdt": "2024-11-20T17:47:19",
+        "Mdt": "2024-11-20T17:47:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000004036",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "PitchStarting": 10,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 7,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 57.1,
+        "Whip": 1.848,
+        "Era": 6.122,
+        "PlateAppearances": 279,
+        "PitchCnt": 1131,
+        "HittingCnt": 72,
+        "HomeRunCnt": 10,
+        "BasesONBallsCnt": 34,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 53,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 43,
+        "EarnedRunCnt": 39,
+        "GroundOut": 74,
+        "FlyOut": 42,
+        "Goao": 1.7619,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3012,
+        "Bbk": 0.716,
+        "K9": 8.319,
+        "B9": 5.337,
+        "H9": 11.302
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Efrain Nieves",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641000930347923"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000004036",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 1,
+        "AssistCnt": 7,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2016": [
+          {
+            "SId": {
+              "Value": "0O325714011666240626"
+            },
+            "Cdt": "2024-11-20T19:50:01",
+            "Mdt": "2024-11-20T19:50:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2016",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004036",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 182,
+            "PitchCnt": 750,
+            "StrikeCnt": 460,
+            "BallCnt": 290,
+            "HittingCnt": 53,
+            "HomeRunCnt": 7,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 21,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 40,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 39,
+            "FlyOuts": 27,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 1.4444
+          },
+          {
+            "SId": {
+              "Value": "0O325714012201129643"
+            },
+            "Cdt": "2024-11-20T19:50:01",
+            "Mdt": "2024-11-20T19:50:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2016",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004036",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 97,
+            "PitchCnt": 375,
+            "StrikeCnt": 217,
+            "BallCnt": 158,
+            "HittingCnt": 19,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 13,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 35,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2375,
+            "Whip": null,
+            "Goao": 2.3333
+          }
+        ]
+      }
+    }
+  }
+}

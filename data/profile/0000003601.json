@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003601",
+  "collectedAt": "2025-11-12 08:22:10",
+  "profile": {
+    "playerID": "0000003601",
+    "name": "WU Chia Cheng",
+    "nameFirst": "Chia Cheng",
+    "nameLast": "WU",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "93",
+    "born": "1989-12-04",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

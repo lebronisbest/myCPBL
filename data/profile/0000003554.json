@@ -1,0 +1,132 @@
+{
+  "playerID": "0000003554",
+  "collectedAt": "2025-11-14 09:19:14",
+  "profile": {
+    "playerID": "0000003554",
+    "name": "LIN Wang Yi",
+    "nameFirst": "Wang Yi",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "99",
+    "born": "1988-06-28",
+    "debut": "2012-04-11",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782147554236465/林旺億.JPG",
+    "imagePath": "photos\\0000003554.JPG"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "LIN Wang Yi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087782147554236465/林旺億.JPG",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LIN Wang Yi",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640259713409673"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000003554",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 3,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 2,
+        "ReliefPointCnt": 0,
+        "InningPitched": 20.2,
+        "Whip": 2.661,
+        "Era": 8.274,
+        "PlateAppearances": 114,
+        "PitchCnt": 477,
+        "HittingCnt": 34,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 21,
+        "EarnedRunCnt": 19,
+        "GroundOut": 15,
+        "FlyOut": 28,
+        "Goao": 0.5357,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.382,
+        "Bbk": 1.466,
+        "K9": 6.532,
+        "B9": 9.145,
+        "H9": 14.806
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "LIN Wang Yi",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640838885441183"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000003554",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

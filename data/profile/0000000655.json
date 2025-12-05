@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000655",
+  "collectedAt": "2025-11-12 08:33:44",
+  "profile": {
+    "playerID": "0000000655",
+    "name": "Felix Antonio",
+    "nameFirst": "Felix",
+    "nameLast": "Antonio",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "176",
+    "weight": "80",
+    "born": "1976-01-07",
+    "debut": "1999-06-21",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Felix Antonio",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Felix Antonio",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449687175521853"
+        },
+        "Cdt": "2021-08-02T12:29:27",
+        "Mdt": "2021-08-02T12:29:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000655",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 47.0,
+        "Whip": 1.361,
+        "Era": 4.404,
+        "PlateAppearances": 200,
+        "PitchCnt": 745,
+        "HittingCnt": 41,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 25,
+        "EarnedRunCnt": 23,
+        "GroundOut": 56,
+        "FlyOut": 52,
+        "Goao": 1.0769,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2426,
+        "Bbk": 0.888,
+        "K9": 5.17,
+        "B9": 4.404,
+        "H9": 7.851
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Felix Antonio",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446459512735050"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000655",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 12,
+        "PutoutCnt": 3,
+        "AssistCnt": 9,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015172273772215276"
+            },
+            "Cdt": "2022-01-15T04:47:06",
+            "Mdt": "2022-01-15T04:47:06",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000655",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 170,
+            "PitchCnt": 628,
+            "StrikeCnt": 389,
+            "BallCnt": 239,
+            "HittingCnt": 39,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 5,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 20,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 22,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 45,
+            "FlyOuts": 43,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2746,
+            "Whip": null,
+            "Goao": 1.0465
+          },
+          {
+            "SId": {
+              "Value": "0M015172278044600780"
+            },
+            "Cdt": "2022-01-15T04:47:06",
+            "Mdt": "2022-01-15T04:47:06",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000655",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 30,
+            "PitchCnt": 111,
+            "StrikeCnt": 65,
+            "BallCnt": 46,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.074,
+            "Whip": null,
+            "Goao": 1.2222
+          }
+        ]
+      }
+    }
+  }
+}

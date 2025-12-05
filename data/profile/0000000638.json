@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000638",
+  "collectedAt": "2025-11-14 09:17:54",
+  "profile": {
+    "playerID": "0000000638",
+    "name": "Edward Ponte",
+    "nameFirst": "Edward",
+    "nameLast": "Ponte",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "87",
+    "born": "1966-09-20",
+    "debut": "1998-08-05",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Edward Ponte",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Edward Ponte",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449572368821098"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000638",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "PitchStarting": 1,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 6.0,
+        "Whip": 1.833,
+        "Era": 7.5,
+        "PlateAppearances": 29,
+        "PitchCnt": 102,
+        "HittingCnt": 10,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 5,
+        "GroundOut": 10,
+        "FlyOut": 3,
+        "Goao": 3.3333,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3846,
+        "Bbk": 0.5,
+        "K9": 6.0,
+        "B9": 1.5,
+        "H9": 15.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Edward Ponte",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446312398682708"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000638",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 0,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

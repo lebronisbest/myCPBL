@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003487",
+  "collectedAt": "2025-11-14 01:11:22",
+  "profile": {
+    "playerID": "0000003487",
+    "name": "LIN Chia Ju",
+    "nameFirst": "Chia Ju",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "90",
+    "born": "1990-04-25",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LIN Chia Ju",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LIN Chia Ju",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640298835192736"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003487",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 53,
+        "TotalGames": 4,
+        "PitchStarting": 1,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.2,
+        "Whip": 1.968,
+        "Era": 5.062,
+        "PlateAppearances": 50,
+        "PitchCnt": 165,
+        "HittingCnt": 15,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 11,
+        "FlyOut": 18,
+        "Goao": 0.6111,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3571,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 5.062,
+        "H9": 12.656
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "LIN Chia Ju",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641120864655090"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003487",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 53,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

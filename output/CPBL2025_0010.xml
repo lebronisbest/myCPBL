@@ -1,0 +1,149 @@
+<boxscore game_id="FUB202501010" date="2025/01/01" site="TPE01" visitor="CTB" visitor_city="Taichung" visitor_name="Brothers" home="FUB" home_city="New Taipei" home_name="Guardians" start_time="6:35PM" day_night="night" temperature="0" wind_direction="unknown" wind_speed="-1" field_condition="unknown" precip="unknown" sky="unknown" time_of_game="0" attendance="0" umpire_hp="(none)" umpire_1b="(none)" umpire_2b="(none)" umpire_3b="(none)" >
+  <linescore away_runs="0" away_hits="4" away_errors="3" home_runs="1" home_hits="4" home_errors="0">
+    <inning_line_score away="0" home="0" inning="1"/>
+    <inning_line_score away="0" home="1" inning="2"/>
+    <inning_line_score away="0" home="0" inning="3"/>
+    <inning_line_score away="0" home="0" inning="4"/>
+    <inning_line_score away="0" home="0" inning="5"/>
+    <inning_line_score away="0" home="0" inning="6"/>
+    <inning_line_score away="0" home="0" inning="7"/>
+    <inning_line_score away="0" home="0" inning="8"/>
+    <inning_line_score away="0" home="x" inning="9"/>
+  </linescore>
+  <players team="CTB" lob="4" dp="1" tp="0" risp_ab="4" risp_h="0">
+    <player id="nivar151" lname="Rodriguez" fname="Nivaldo" slot="0" seq="1" pos="1" >
+      <fielding pos="1" outs="15" po="0" a="0" e="0" dp="0" tp="0" bip="13" bf="0" />
+    </player>
+    <player id="huane271" lname="Huang" fname="En Sih" slot="0" seq="2" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="1" bf="0" />
+    </player>
+    <player id="wuxxl276" lname="Wu" fname="Li Chen" slot="0" seq="3" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="3" bf="0" />
+    </player>
+    <player id="wangk776" lname="Wang" fname="Kai Cheng" slot="0" seq="4" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="2" bf="0" />
+    </player>
+    <player id="sungc225" lname="Sung" fname="Cheng Jui" slot="1" seq="1" pos="8" >
+      <batting ab="4" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="1" cs="0" />
+      <fielding pos="8" outs="24" po="1" a="0" e="0" dp="0" tp="0" bip="19" bf="1" />
+    </player>
+    <player id="huanw298" lname="Huang" fname="Wei Sheng" slot="2" seq="1" pos="5" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="5" outs="24" po="0" a="1" e="0" dp="0" tp="0" bip="19" bf="1" />
+    </player>
+    <player id="wangc307" lname="Wang" fname="Cheng Shun" slot="2" seq="2" pos="h" ph_inning="9" >
+      <batting ab="1" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="chanj730" lname="Chang" fname="Jen Wei" slot="2" seq="3" pos="r" pr_inning="9" >
+      <batting ab="0" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="chenc609" lname="Chen" fname="Chun Hsiu" slot="3" seq="1" pos="3" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="3" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="3" outs="24" po="5" a="0" e="0" dp="1" tp="0" bip="19" bf="0" />
+    </player>
+    <player id="tsens569" lname="Tseng" fname="Song En" slot="4" seq="1" pos="7" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="7" outs="24" po="4" a="0" e="0" dp="0" tp="0" bip="19" bf="4" />
+    </player>
+    <player id="chiak636" lname="Chiang" fname="Kun Yu" slot="5" seq="1" pos="6" >
+      <batting ab="3" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="6" outs="24" po="2" a="5" e="0" dp="1" tp="0" bip="19" bf="7" />
+    </player>
+    <player id="chant297" lname="Chan" fname="Tzu Hsien" slot="6" seq="1" pos="9" >
+      <batting ab="2" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="1" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="9" outs="24" po="1" a="0" e="2" dp="0" tp="0" bip="19" bf="1" />
+    </player>
+    <player id="wangw929" lname="Wang" fname="Wei Chen" slot="7" seq="1" pos="d" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="1" />
+    </player>
+    <player id="kaoxy285" lname="Kao" fname="Yu Chieh" slot="8" seq="1" pos="2" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="2" outs="24" po="9" a="0" e="0" dp="0" tp="0" bip="19" bf="0" />
+    </player>
+    <player id="yueht291" lname="Yueh" fname="Tung Hua" slot="9" seq="1" pos="4" >
+      <batting ab="2" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="1" cs="0" />
+      <fielding pos="4" outs="24" po="2" a="1" e="1" dp="1" tp="0" bip="19" bf="0" />
+    </player>
+  </players>
+  <players team="FUB" lob="6" dp="1" tp="0" risp_ab="7" risp_h="1">
+    <player id="shawm749" lname="Morimando" fname="Shawn" slot="0" seq="1" pos="1" >
+      <fielding pos="1" outs="21" po="0" a="0" e="0" dp="0" tp="0" bip="15" bf="0" />
+    </player>
+    <player id="endef592" lname="Franco" fname="Enderson" slot="0" seq="2" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="3" bf="0" />
+    </player>
+    <player id="tsenj227" lname="Tseng" fname="Jyun Yue" slot="0" seq="3" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="3" bf="0" />
+    </player>
+    <player id="leext473" lname="Lee" fname="Tsung Hsien" slot="1" seq="1" pos="4" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="4" outs="27" po="7" a="3" e="0" dp="1" tp="0" bip="21" bf="6" />
+    </player>
+    <player id="chouc868" lname="Chou" fname="Chia Le" slot="2" seq="1" pos="97" >
+      <batting ab="4" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="7" outs="6" po="1" a="0" e="0" dp="0" tp="0" bip="6" bf="1" />
+      <fielding pos="9" outs="21" po="2" a="0" e="0" dp="0" tp="0" bip="15" bf="2" />
+    </player>
+    <player id="shenh362" lname="Shen" fname="Hao Wei" slot="3" seq="1" pos="8" >
+      <batting ab="3" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="1" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="8" outs="27" po="1" a="0" e="0" dp="0" tp="0" bip="21" bf="1" />
+    </player>
+    <player id="chany888" lname="Chang" fname="Yu Cheng" slot="4" seq="1" pos="6" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="1" cs="0" />
+      <fielding pos="6" outs="27" po="2" a="3" e="0" dp="1" tp="0" bip="21" bf="4" />
+    </player>
+    <player id="daixp645" lname="Dai" fname="Pei Feng" slot="5" seq="1" pos="2" >
+      <batting ab="2" r="1" h="1" d="1" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="2" outs="27" po="8" a="1" e="0" dp="0" tp="0" bip="21" bf="0" />
+    </player>
+    <player id="fanxk352" lname="Fan" fname="Kuo Chen" slot="6" seq="1" pos="3" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="1" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="3" outs="27" po="6" a="0" e="0" dp="1" tp="0" bip="21" bf="1" />
+    </player>
+    <player id="tungt737" lname="Tung" fname="Tzu En" slot="7" seq="1" pos="5" >
+      <batting ab="2" r="0" h="1" d="0" t="0" hr="0" bi="1" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="5" outs="27" po="0" a="2" e="0" dp="0" tp="0" bip="21" bf="2" />
+    </player>
+    <player id="wangn089" lname="Wang" fname="Nian Hao" slot="8" seq="1" pos="d" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="tsaic861" lname="Tsai" fname="Chia Yen" slot="9" seq="1" pos="7" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="7" outs="21" po="0" a="0" e="0" dp="0" tp="0" bip="15" bf="0" />
+    </player>
+    <player id="linxc339" lname="Lin" fname="Che Hsuan" slot="9" seq="2" pos="9" >
+      <batting ab="0" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="9" outs="6" po="0" a="0" e="0" dp="0" tp="0" bip="6" bf="0" />
+    </player>
+  </players>
+  <pitching team="CTB">
+    <pitcher id="nivar151" lname="Rodriguez" fname="Nivaldo" gs="1" cg="0" sho="0" gf="0" outs="15" ab="19" bf="20" h="3" r="1" er="1" hr="0" bb="1" ibb="0" so="6" wp="0" bk="0" hb="0" gb="2" fb="6" pitch="91" strike="59" />
+    <pitcher id="huane271" lname="Huang" fname="En Sih" gs="0" cg="0" sho="0" gf="0" outs="3" ab="2" bf="4" h="0" r="0" er="0" hr="0" bb="1" ibb="0" so="1" wp="0" bk="0" hb="1" gb="1" fb="0" pitch="16" strike="8" />
+    <pitcher id="wuxxl276" lname="Wu" fname="Li Chen" gs="0" cg="0" sho="0" gf="0" outs="3" ab="3" bf="3" h="0" r="0" er="0" hr="0" bb="0" ibb="0" so="0" wp="0" bk="0" hb="0" gb="1" fb="2" pitch="8" strike="5" />
+    <pitcher id="wangk776" lname="Wang" fname="Kai Cheng" gs="0" cg="0" sho="0" gf="1" outs="3" ab="4" bf="4" h="1" r="0" er="0" hr="0" bb="0" ibb="0" so="2" wp="0" bk="0" hb="0" gb="1" fb="0" pitch="14" strike="11" />
+  </pitching>
+  <pitching team="FUB">
+    <pitcher id="shawm749" lname="Morimando" fname="Shawn" gs="1" cg="0" sho="0" gf="0" outs="21" ab="22" bf="24" h="3" r="0" er="0" hr="0" bb="2" ibb="0" so="7" wp="0" bk="0" hb="0" gb="4" fb="7" pitch="93" strike="61" />
+    <pitcher id="endef592" lname="Franco" fname="Enderson" gs="0" cg="0" sho="0" gf="0" outs="3" ab="3" bf="3" h="0" r="0" er="0" hr="0" bb="0" ibb="0" so="0" wp="0" bk="0" hb="0" gb="1" fb="2" pitch="16" strike="11" />
+    <pitcher id="tsenj227" lname="Tseng" fname="Jyun Yue" gs="0" cg="0" sho="0" gf="1" outs="3" ab="4" bf="4" h="1" r="0" er="0" hr="0" bb="0" ibb="0" so="1" wp="0" bk="0" hb="0" gb="0" fb="1" pitch="18" strike="11" />
+  </pitching>
+  <doubles>
+    <double batter="daixp645" pitcher="nivar151" inning="2" half="1"/>
+  </doubles>
+  <hitbypitches>
+    <hitbypitch batter="shenh362" pitcher="huane271" inning="6" half="1"/>
+  </hitbypitches>
+  <stolenbases>
+    <stolenbase runner="sungc225" pitcher="shawm749" catcher="daixp645" inning="1" half="0" base="2" pickoff="0"/>
+    <stolenbase runner="yueht291" pitcher="shawm749" catcher="daixp645" inning="3" half="0" base="2" pickoff="0"/>
+    <stolenbase runner="chany888" pitcher="nivar151" catcher="kaoxy285" inning="4" half="1" base="2" pickoff="0"/>
+  </stolenbases>
+  <caughtstealings>
+    <caughtstealing runner="wangw929" pitcher="shawm749" catcher="daixp645" inning="5" half="0" base="2" pickoff="0"/>
+  </caughtstealings>
+  <doubleplays>
+    <doubleplay inning="2" half="0" player1="chany888" player2="leext473" player3="fanxk352" />
+    <doubleplay inning="6" half="1" player1="chiak636" player2="yueht291" player3="chenc609" />
+  </doubleplays>
+</boxscore>
+

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003385",
+  "collectedAt": "2025-11-12 08:21:21",
+  "profile": {
+    "playerID": "0000003385",
+    "name": "SU Wei Chieh",
+    "nameFirst": "Wei Chieh",
+    "nameLast": "SU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "87",
+    "height": "176",
+    "weight": "73",
+    "born": "1987-11-11",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

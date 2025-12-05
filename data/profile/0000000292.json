@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000292",
+  "collectedAt": "2025-11-14 01:09:33",
+  "profile": {
+    "playerID": "0000000292",
+    "name": "Clint Weibl",
+    "nameFirst": "Clint",
+    "nameLast": "Weibl",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "95",
+    "born": "1975-03-17",
+    "debut": "2006-03-22",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Clint Weibl",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/files/atts/0L087781904262201676/S0000000292.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Clint Weibl",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640390879698396"
+        },
+        "Cdt": "2024-11-20T17:47:19",
+        "Mdt": "2024-11-20T17:47:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000292",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "PitchStarting": 14,
+        "PitchCloser": 8,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 6,
+        "Loses": 4,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 98.0,
+        "Whip": 1.132,
+        "Era": 3.581,
+        "PlateAppearances": 402,
+        "PitchCnt": 1513,
+        "HittingCnt": 90,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 72,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 42,
+        "EarnedRunCnt": 39,
+        "GroundOut": 128,
+        "FlyOut": 85,
+        "Goao": 1.5058,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2452,
+        "Bbk": 0.375,
+        "K9": 6.612,
+        "B9": 1.928,
+        "H9": 8.265
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Clint Weibl",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640911912112625"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000292",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 21,
+        "PutoutCnt": 2,
+        "AssistCnt": 19,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

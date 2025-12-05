@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003827",
+  "collectedAt": "2025-11-12 08:23:25",
+  "profile": {
+    "playerID": "0000003827",
+    "name": "Wallace Ritchie",
+    "nameFirst": "Wallace",
+    "nameLast": "Ritchie",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "80",
+    "born": "1965-07-11",
+    "debut": "1998-07-24",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Wallace Ritchie",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Wallace Ritchie",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449647152416550"
+        },
+        "Cdt": "2021-08-02T12:29:23",
+        "Mdt": "2021-08-02T12:29:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003827",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 2,
+        "PitchStarting": 1,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 5.0,
+        "Whip": 2.8,
+        "Era": 10.8,
+        "PlateAppearances": 27,
+        "PitchCnt": 109,
+        "HittingCnt": 10,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 3,
+        "FlyOut": 4,
+        "Goao": 0.75,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4545,
+        "Bbk": 0.666,
+        "K9": 10.8,
+        "B9": 7.2,
+        "H9": 18.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Wallace Ritchie",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446094221294558"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003827",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015182530964408360"
+            },
+            "Cdt": "2022-01-15T05:04:12",
+            "Mdt": "2022-01-15T05:04:12",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003827",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 21,
+            "PitchCnt": 87,
+            "StrikeCnt": 50,
+            "BallCnt": 37,
+            "HittingCnt": 8,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4444,
+            "Whip": null,
+            "Goao": 0.25
+          },
+          {
+            "SId": {
+              "Value": "0M015182535236992874"
+            },
+            "Cdt": "2022-01-15T05:04:12",
+            "Mdt": "2022-01-15T05:04:12",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003827",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 6,
+            "PitchCnt": 22,
+            "StrikeCnt": 13,
+            "BallCnt": 9,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 2,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.5,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000079",
+  "collectedAt": "2025-11-14 09:16:47",
+  "profile": {
+    "playerID": "0000000079",
+    "name": "Josmir Romero",
+    "nameFirst": "Josmir",
+    "nameLast": "Romero",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "102",
+    "born": "1980-11-18",
+    "debut": "2007-04-19",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781866897276439/S0000000079.jpg",
+    "imagePath": "photos\\0000000079.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Josmir Romero",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781866897276439/S0000000079.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Josmir Romero",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640230810593022"
+        },
+        "Cdt": "2024-11-20T17:47:02",
+        "Mdt": "2024-11-20T17:47:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000079",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 9.0,
+        "Whip": 1.222,
+        "Era": 4.0,
+        "PlateAppearances": 38,
+        "PitchCnt": 142,
+        "HittingCnt": 10,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 4,
+        "GroundOut": 9,
+        "FlyOut": 14,
+        "Goao": 0.6428,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2857,
+        "Bbk": 0.666,
+        "K9": 3.0,
+        "B9": 1.0,
+        "H9": 10.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Josmir Romero",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641324654501118"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000079",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

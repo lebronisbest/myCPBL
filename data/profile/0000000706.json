@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000706",
+  "collectedAt": "2025-11-12 08:33:55",
+  "profile": {
+    "playerID": "0000000706",
+    "name": "David Glick",
+    "nameFirst": "David",
+    "nameLast": "Glick",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "28",
+    "height": "182",
+    "weight": "86",
+    "born": "1976-04-02",
+    "debut": "2007-03-29",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "David Glick",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "David Glick",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640432322674409"
+        },
+        "Cdt": "2024-11-20T17:47:22",
+        "Mdt": "2024-11-20T17:47:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000706",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 1,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 3.2,
+        "Whip": 1.363,
+        "Era": 12.272,
+        "PlateAppearances": 18,
+        "PitchCnt": 67,
+        "HittingCnt": 4,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 5,
+        "GroundOut": 7,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2857,
+        "Bbk": 0.75,
+        "K9": 9.818,
+        "B9": 2.454,
+        "H9": 9.818
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "David Glick",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641196436766137"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000706",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2007": [
+          {
+            "SId": {
+              "Value": "0O325762854349742971"
+            },
+            "Cdt": "2024-11-20T21:11:24",
+            "Mdt": "2024-11-20T21:11:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000706",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 8,
+            "PitchCnt": 37,
+            "StrikeCnt": 24,
+            "BallCnt": 13,
+            "HittingCnt": 3,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.375,
+            "Whip": null,
+            "Goao": 0.0
+          },
+          {
+            "SId": {
+              "Value": "0O325762859611136484"
+            },
+            "Cdt": "2024-11-20T21:11:24",
+            "Mdt": "2024-11-20T21:11:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000706",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 10,
+            "PitchCnt": 30,
+            "StrikeCnt": 18,
+            "BallCnt": 12,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 4,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1666,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

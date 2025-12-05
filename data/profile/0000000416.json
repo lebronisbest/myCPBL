@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000416",
+  "collectedAt": "2025-11-12 08:29:54",
+  "profile": {
+    "playerID": "0000000416",
+    "name": "Gary Eave",
+    "nameFirst": "Gary",
+    "nameLast": "Eave",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "193",
+    "weight": "93",
+    "born": "1963-07-22",
+    "debut": "1993-05-30",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gary Eave",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gary Eave",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449392777195097"
+        },
+        "Cdt": "2021-08-02T12:28:59",
+        "Mdt": "2021-08-02T12:28:59",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000416",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 16,
+        "PitchStarting": 13,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 71.2,
+        "Whip": 1.548,
+        "Era": 5.023,
+        "PlateAppearances": 318,
+        "PitchCnt": 1246,
+        "HittingCnt": 72,
+        "HomeRunCnt": 10,
+        "BasesONBallsCnt": 39,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 42,
+        "WildPitchCnt": 5,
+        "BalkCnt": 1,
+        "RunCnt": 43,
+        "EarnedRunCnt": 40,
+        "GroundOut": 94,
+        "FlyOut": 69,
+        "Goao": 1.3623,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2647,
+        "Bbk": 0.952,
+        "K9": 5.274,
+        "B9": 4.897,
+        "H9": 9.041
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Gary Eave",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446046224849621"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000416",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 16,
+        "DefendStationName": "P",
+        "DefendCnt": 24,
+        "PutoutCnt": 6,
+        "AssistCnt": 18,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1993": [
+          {
+            "SId": {
+              "Value": "0M015228907334251734"
+            },
+            "Cdt": "2022-01-15T06:21:30",
+            "Mdt": "2022-01-15T06:21:30",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000416",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 259,
+            "PitchCnt": 978,
+            "StrikeCnt": 569,
+            "BallCnt": 409,
+            "HittingCnt": 56,
+            "HomeRunCnt": 7,
+            "SacrificeHitCnt": 6,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 27,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 30,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 82,
+            "FlyOuts": 62,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2488,
+            "Whip": null,
+            "Goao": 1.3225
+          },
+          {
+            "SId": {
+              "Value": "0M015228902606745248"
+            },
+            "Cdt": "2022-01-15T06:21:30",
+            "Mdt": "2022-01-15T06:21:30",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000416",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 59,
+            "PitchCnt": 265,
+            "StrikeCnt": 136,
+            "BallCnt": 129,
+            "HittingCnt": 16,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 12,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 12,
+            "FlyOuts": 7,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3404,
+            "Whip": null,
+            "Goao": 1.7142
+          }
+        ]
+      }
+    }
+  }
+}

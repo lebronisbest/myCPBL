@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003160",
+  "collectedAt": "2025-11-12 08:20:34",
+  "profile": {
+    "playerID": "0000003160",
+    "name": "SHIH Ming Chuan",
+    "nameFirst": "Ming Chuan",
+    "nameLast": "SHIH",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "95",
+    "born": "1985-08-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "SHIH Ming Chuan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "SHIH Ming Chuan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640288648035507"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003160",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 7,
+        "PitchStarting": 0,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 14.0,
+        "Whip": 1.357,
+        "Era": 3.857,
+        "PlateAppearances": 59,
+        "PitchCnt": 198,
+        "HittingCnt": 13,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 6,
+        "GroundOut": 16,
+        "FlyOut": 21,
+        "Goao": 0.7619,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 2.0,
+        "K9": 1.928,
+        "B9": 3.857,
+        "H9": 8.357
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "SHIH Ming Chuan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640828808725133"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003160",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

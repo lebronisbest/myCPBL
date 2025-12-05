@@ -1,0 +1,123 @@
+{
+  "playerID": "0000005916",
+  "collectedAt": "2025-11-12 08:24:11",
+  "profile": {
+    "playerID": "0000005916",
+    "name": "LIN Chieh Chen",
+    "nameFirst": "Chieh Chen",
+    "nameLast": "LIN",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "53",
+    "height": "181",
+    "weight": "85",
+    "born": "1994-08-23",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIN Chieh Chen",
+        "PersKindCode": "D",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L088846735593476142/林桀晨.JPG",
+        "IsAvgQualify": null,
+        "Engname": "LIN Chieh Chen",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003396540842508348"
+        },
+        "Cdt": "2025-01-03T11:00:54",
+        "Mdt": "2025-01-03T11:00:54",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2020",
+        "Acnt": "0000005916",
+        "KindCode": "D",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 86,
+        "TotalGames": 4,
+        "PlateAppearances": 4,
+        "HitCnt": 2,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.75,
+        "Slg": 0.5,
+        "Avg": 0.5,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 1,
+        "Goao": 0.0,
+        "Ops": 1.25,
+        "SB": 0.0,
+        "TA": 3.0,
+        "Ssa": 501.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "LIN Chieh Chen",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397901161470731"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2020",
+        "Acnt": "0000005916",
+        "KindCode": "D",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 86,
+        "TotalGames": 4,
+        "DefendStationName": "1B",
+        "DefendCnt": 5,
+        "PutoutCnt": 4,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

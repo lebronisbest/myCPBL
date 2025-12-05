@@ -1,0 +1,123 @@
+{
+  "playerID": "0000007306",
+  "collectedAt": "2025-11-12 08:25:32",
+  "profile": {
+    "playerID": "0000007306",
+    "name": "HUANG Zan Wei",
+    "nameFirst": "Zan Wei",
+    "nameLast": "HUANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "123",
+    "height": "182",
+    "weight": "85",
+    "born": "2005-09-05",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HUANG Zan Wei",
+        "PersKindCode": "D",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0P065514698538481010/123黃贊維2025.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HUANG Zan Wei",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P270702316373225558"
+        },
+        "Cdt": "2025-09-27T19:30:31",
+        "Mdt": "2025-09-27T19:30:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007306",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 74,
+        "TotalGames": 25,
+        "PlateAppearances": 68,
+        "HitCnt": 54,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 3,
+        "HittingCnt": 11,
+        "OneBaseHitCnt": 10,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 12,
+        "StrikeOutCnt": 10,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3015,
+        "Slg": 0.2222,
+        "Avg": 0.2037,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 20,
+        "FlyOut": 19,
+        "Goao": 1.0526,
+        "Ops": 0.524,
+        "SB": 0.0,
+        "TA": 0.4666,
+        "Ssa": 245.703,
+        "Xbh": 1,
+        "Bbk": 0.8
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "HUANG Zan Wei",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P270702339422846247"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007306",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 74,
+        "TotalGames": 23,
+        "DefendStationName": "C",
+        "DefendCnt": 109,
+        "PutoutCnt": 99,
+        "AssistCnt": 8,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 6,
+        "StealCnt": 19,
+        "CSPct": 0.24,
+        "Fpct": 0.9816,
+        "TotalYearGames": 23
+      }
+    ]
+  },
+  "splits": {}
+}

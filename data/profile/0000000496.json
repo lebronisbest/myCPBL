@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000496",
+  "collectedAt": "2025-11-12 08:33:05",
+  "profile": {
+    "playerID": "0000000496",
+    "name": "Robert Moore",
+    "nameFirst": "Robert",
+    "nameLast": "Moore",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "193",
+    "weight": "100",
+    "born": "1958-11-08",
+    "debut": "1992-07-30",
+    "nationality": "United States",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robert Moore",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "S",
+        "Engname": "Robert Moore",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449426399828778"
+        },
+        "Cdt": "2021-08-02T12:29:01",
+        "Mdt": "2021-08-02T12:29:01",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1992",
+        "Acnt": "0000000496",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 1,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 8.0,
+        "Whip": 1.5,
+        "Era": 4.5,
+        "PlateAppearances": 37,
+        "PitchCnt": 147,
+        "HittingCnt": 5,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 4,
+        "GroundOut": 14,
+        "FlyOut": 8,
+        "Goao": 1.75,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.1785,
+        "Bbk": 4.0,
+        "K9": 2.25,
+        "B9": 7.875,
+        "H9": 5.625
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Robert Moore",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446330457343551"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1992",
+        "Acnt": "0000000496",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.5,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1992": [
+          {
+            "SId": {
+              "Value": "0M015231448221356966"
+            },
+            "Cdt": "2022-01-15T06:25:44",
+            "Mdt": "2022-01-15T06:25:44",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1992",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000496",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 22,
+            "PitchCnt": 83,
+            "StrikeCnt": 40,
+            "BallCnt": 43,
+            "HittingCnt": 3,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1875,
+            "Whip": null,
+            "Goao": 1.1666
+          },
+          {
+            "SId": {
+              "Value": "0M015231443593840470"
+            },
+            "Cdt": "2022-01-15T06:25:44",
+            "Mdt": "2022-01-15T06:25:44",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1992",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000496",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 15,
+            "PitchCnt": 64,
+            "StrikeCnt": 40,
+            "BallCnt": 24,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1666,
+            "Whip": null,
+            "Goao": 3.5
+          }
+        ]
+      }
+    }
+  }
+}

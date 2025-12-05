@@ -1,0 +1,193 @@
+{
+  "playerID": "0000003291",
+  "collectedAt": "2025-11-12 08:21:00",
+  "profile": {
+    "playerID": "0000003291",
+    "name": "CHEN Chun Lin",
+    "nameFirst": "Chun Lin",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "90",
+    "height": "181",
+    "weight": "70",
+    "born": "1988-01-01",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHEN Chun Lin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Chun Lin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640338507974964"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003291",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 1,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHEN Chun Lin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHEN Chun Lin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640295147433876"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003291",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 19,
+        "PitchStarting": 7,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 0,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 55.0,
+        "Whip": 1.327,
+        "Era": 2.454,
+        "PlateAppearances": 231,
+        "PitchCnt": 846,
+        "HittingCnt": 56,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 0,
+        "BalkCnt": 1,
+        "RunCnt": 24,
+        "EarnedRunCnt": 15,
+        "GroundOut": 69,
+        "FlyOut": 62,
+        "Goao": 1.1129,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2692,
+        "Bbk": 0.629,
+        "K9": 4.418,
+        "B9": 2.781,
+        "H9": 9.163
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "CHEN Chun Lin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641201889804246"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003291",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 19,
+        "DefendStationName": "P",
+        "DefendCnt": 18,
+        "PutoutCnt": 2,
+        "AssistCnt": 13,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 19
+      }
+    ]
+  },
+  "splits": {}
+}

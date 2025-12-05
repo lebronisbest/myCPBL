@@ -1,0 +1,173 @@
+{
+  "playerID": "0000000599",
+  "collectedAt": "2025-11-12 08:33:32",
+  "profile": {
+    "playerID": "0000000599",
+    "name": "Gregg Ritchie",
+    "nameFirst": "Gregg",
+    "nameLast": "Ritchie",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "193",
+    "weight": "90",
+    "born": "1964-01-25",
+    "debut": "1995-07-15",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000599.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Gregg Ritchie",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Gregg Ritchie",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435593054183407"
+        },
+        "Cdt": "2021-08-02T12:05:58",
+        "Mdt": "2021-08-02T12:05:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000599",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PlateAppearances": 5,
+        "HitCnt": 5,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 0,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2,
+        "Slg": 0.2,
+        "Avg": 0.2,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.4,
+        "SB": 0.0,
+        "TA": 0.25,
+        "Ssa": 206.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Gregg Ritchie",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446643384149901"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000599",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1995": [
+        {
+          "SId": {
+            "Value": "0M015214665520170823"
+          },
+          "Cdt": "2022-01-15T05:57:46",
+          "Mdt": "2022-01-15T05:57:46",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000599",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 3,
+          "FlyOuts": 0,
+          "Slg": 0.2,
+          "Obp": 0.2,
+          "Avg": 0.2,
+          "Ops": 0.4,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

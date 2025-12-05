@@ -1,0 +1,25 @@
+{
+  "playerID": "0000005560",
+  "collectedAt": "2025-11-12 08:24:05",
+  "profile": {
+    "playerID": "0000005560",
+    "name": "LIN Yi Hao",
+    "nameFirst": "Yi Hao",
+    "nameLast": "LIN",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "62",
+    "height": "180",
+    "weight": "68",
+    "born": "2000-10-30",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

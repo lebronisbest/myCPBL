@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002669",
+  "collectedAt": "2025-11-14 09:18:48",
+  "profile": {
+    "playerID": "0000002669",
+    "name": "Yuya Kamada",
+    "nameFirst": "Yuya",
+    "nameLast": "Kamada",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "184",
+    "weight": "80",
+    "born": "1978-11-30",
+    "debut": "2012-03-18",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yuya Kamada",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Yuya Kamada",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640293367694970"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000002669",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "PitchStarting": 25,
+        "PitchCloser": 1,
+        "CompleteGames": 2,
+        "ShoutOut": 0,
+        "NoBaseBalled": 1,
+        "Wins": 16,
+        "Loses": 7,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 171.1,
+        "Whip": 1.138,
+        "Era": 3.151,
+        "PlateAppearances": 701,
+        "PitchCnt": 2464,
+        "HittingCnt": 169,
+        "HomeRunCnt": 13,
+        "BasesONBallsCnt": 26,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 119,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 67,
+        "EarnedRunCnt": 60,
+        "GroundOut": 185,
+        "FlyOut": 196,
+        "Goao": 0.9438,
+        "SacrificeHitCnt": 14,
+        "SacrificeFlyCnt": 9,
+        "PK": 0.0,
+        "Avg": 0.2616,
+        "Bbk": 0.268,
+        "K9": 6.25,
+        "B9": 1.365,
+        "H9": 8.877
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Yuya Kamada",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641349459453363"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000002669",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "DefendStationName": "P",
+        "DefendCnt": 43,
+        "PutoutCnt": 9,
+        "AssistCnt": 34,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {}
+}

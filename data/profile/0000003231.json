@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003231",
+  "collectedAt": "2025-11-12 08:42:37",
+  "profile": {
+    "playerID": "0000003231",
+    "name": "YANG Lin En",
+    "nameFirst": "Lin En",
+    "nameLast": "YANG",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "82",
+    "height": "172",
+    "weight": "70",
+    "born": "1978-02-04",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

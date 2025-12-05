@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003838",
+  "collectedAt": "2025-11-12 08:23:27",
+  "profile": {
+    "playerID": "0000003838",
+    "name": "Jeffrey Matulevich",
+    "nameFirst": "Jeffrey",
+    "nameLast": "Matulevich",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "98",
+    "born": "1970-04-15",
+    "debut": "1999-03-16",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jeffrey Matulevich",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782175680303578/S0000003838.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jeffrey Matulevich",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449566399762460"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003838",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 35,
+        "PitchStarting": 0,
+        "PitchCloser": 35,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 52.2,
+        "Whip": 1.386,
+        "Era": 3.246,
+        "PlateAppearances": 227,
+        "PitchCnt": 749,
+        "HittingCnt": 55,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 38,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 19,
+        "GroundOut": 88,
+        "FlyOut": 24,
+        "Goao": 3.6666,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2736,
+        "Bbk": 0.578,
+        "K9": 6.493,
+        "B9": 3.075,
+        "H9": 9.398
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Jeffrey Matulevich",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446163302051503"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003838",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 35,
+        "DefendStationName": "P",
+        "DefendCnt": 18,
+        "PutoutCnt": 2,
+        "AssistCnt": 16,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 35
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015170986848277718"
+            },
+            "Cdt": "2022-01-15T04:44:58",
+            "Mdt": "2022-01-15T04:44:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003838",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 171,
+            "PitchCnt": 569,
+            "StrikeCnt": 368,
+            "BallCnt": 201,
+            "HittingCnt": 45,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 26,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 64,
+            "FlyOuts": 22,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2941,
+            "Whip": null,
+            "Goao": 2.909
+          },
+          {
+            "SId": {
+              "Value": "0M015170981110661222"
+            },
+            "Cdt": "2022-01-15T04:44:58",
+            "Mdt": "2022-01-15T04:44:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003838",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 56,
+            "PitchCnt": 184,
+            "StrikeCnt": 109,
+            "BallCnt": 75,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2083,
+            "Whip": null,
+            "Goao": 12.0
+          }
+        ]
+      }
+    }
+  }
+}

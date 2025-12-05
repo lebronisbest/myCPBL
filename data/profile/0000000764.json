@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000764",
+  "collectedAt": "2025-11-14 09:18:06",
+  "profile": {
+    "playerID": "0000000764",
+    "name": "Donovan Hand",
+    "nameFirst": "Donovan",
+    "nameLast": "Hand",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "110",
+    "born": "1986-04-20",
+    "debut": "2016-03-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781980535051068/S0000000764.jpg",
+    "imagePath": "photos\\0000000764.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Donovan Hand",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781980535051068/S0000000764.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Donovan Hand",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640410014515317"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000000764",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.0,
+        "Whip": 2.352,
+        "Era": 9.0,
+        "PlateAppearances": 92,
+        "PitchCnt": 332,
+        "HittingCnt": 35,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 23,
+        "EarnedRunCnt": 17,
+        "GroundOut": 19,
+        "FlyOut": 22,
+        "Goao": 0.8636,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.4069,
+        "Bbk": 0.454,
+        "K9": 5.823,
+        "B9": 2.647,
+        "H9": 18.529
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Donovan Hand",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641419176776311"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000000764",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

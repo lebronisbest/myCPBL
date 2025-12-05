@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007588",
+  "collectedAt": "2025-11-14 09:20:29",
+  "profile": {
+    "playerID": "0000007588",
+    "name": "Cameron  ALLDRED",
+    "nameFirst": "Cameron",
+    "nameLast": "ALLDRED",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "98",
+    "born": "1996-07-25",
+    "debut": "2025-08-24",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Cameron  ALLDRED",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Cameron  ALLDRED",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P281549939375793327"
+        },
+        "Cdt": "2025-10-08T15:16:33",
+        "Mdt": "2025-10-08T15:16:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007588",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "PitchStarting": 7,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 39.0,
+        "Whip": 1.102,
+        "Era": 2.076,
+        "PlateAppearances": 155,
+        "PitchCnt": 618,
+        "HittingCnt": 35,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 30,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 41,
+        "FlyOut": 39,
+        "Goao": 1.0512,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.243,
+        "Bbk": 0.333,
+        "K9": 6.923,
+        "B9": 1.846,
+        "H9": 8.076
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Cameron  ALLDRED",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P281549958420307415"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007588",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

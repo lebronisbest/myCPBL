@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003403",
+  "collectedAt": "2025-11-12 08:21:12",
+  "profile": {
+    "playerID": "0000003403",
+    "name": "LIN Chia Hsin",
+    "nameFirst": "Chia Hsin",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "80",
+    "born": "1988-05-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003006",
+  "collectedAt": "2025-11-12 08:19:03",
+  "profile": {
+    "playerID": "0000003006",
+    "name": "CHEN Yen Chih",
+    "nameFirst": "Yen Chih",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "0",
+    "weight": "0",
+    "born": "",
+    "debut": "",
+    "nationality": "Individual Stats",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHEN Yen Chih",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHEN Yen Chih",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640301844365129"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003006",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 20,
+        "TotalGames": 1,
+        "PitchStarting": 0,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 0.1,
+        "Whip": 6.0,
+        "Era": 0.0,
+        "PlateAppearances": 3,
+        "PitchCnt": 10,
+        "HittingCnt": 2,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.6666,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 0.0,
+        "H9": 54.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "CHEN Yen Chih",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640938405060063"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003006",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 20,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

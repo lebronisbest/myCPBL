@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000244",
+  "collectedAt": "2025-11-14 09:17:08",
+  "profile": {
+    "playerID": "0000000244",
+    "name": "Adam Butler",
+    "nameFirst": "Adam",
+    "nameLast": "Butler",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "109",
+    "born": "1973-08-17",
+    "debut": "1999-08-13",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Adam Butler",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Adam Butler",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449573939242155"
+        },
+        "Cdt": "2021-08-02T12:29:17",
+        "Mdt": "2021-08-02T12:29:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000244",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 13,
+        "PitchStarting": 0,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 23.0,
+        "Whip": 1.608,
+        "Era": 3.913,
+        "PlateAppearances": 105,
+        "PitchCnt": 404,
+        "HittingCnt": 25,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 10,
+        "GroundOut": 14,
+        "FlyOut": 26,
+        "Goao": 0.5384,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2777,
+        "Bbk": 0.428,
+        "K9": 10.956,
+        "B9": 4.695,
+        "H9": 9.782
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Adam Butler",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446439831423032"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000244",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

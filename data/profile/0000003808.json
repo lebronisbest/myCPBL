@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003808",
+  "collectedAt": "2025-11-14 09:19:27",
+  "profile": {
+    "playerID": "0000003808",
+    "name": "Kaith Gordon",
+    "nameFirst": "Kaith",
+    "nameLast": "Gordon",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "100",
+    "born": "1969-01-22",
+    "debut": "1997-07-03",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Kaith Gordon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Kaith Gordon",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435496671446355"
+        },
+        "Cdt": "2021-08-02T12:05:49",
+        "Mdt": "2021-08-02T12:05:49",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003808",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 16,
+        "PlateAppearances": 51,
+        "HitCnt": 49,
+        "RunBattedINCnt": 12,
+        "ScoreCnt": 5,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 6,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 26,
+        "StrikeOutCnt": 16,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3137,
+        "Slg": 0.5306,
+        "Avg": 0.2857,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 10,
+        "FlyOut": 9,
+        "Goao": 1.1111,
+        "Ops": 0.845,
+        "SB": 1.0,
+        "TA": 0.7837,
+        "Ssa": 411.714,
+        "Xbh": 8,
+        "Bbk": 0.125
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Kaith Gordon",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446731498404831"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003808",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 14,
+        "DefendStationName": "OF",
+        "DefendCnt": 15,
+        "PutoutCnt": 13,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

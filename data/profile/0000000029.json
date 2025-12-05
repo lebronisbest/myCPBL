@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000029",
+  "collectedAt": "2025-11-12 08:11:40",
+  "profile": {
+    "playerID": "0000000029",
+    "name": "Kim Jong Ho",
+    "nameFirst": "Kim",
+    "nameLast": "Jong Ho",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "80",
+    "born": "1973-05-24",
+    "debut": "2003-06-14",
+    "nationality": "South Korea",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kim Jong Ho",
+        "PersKindCode": "A",
+        "TeamAbbrName": "AGANS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kim Jong Ho",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214449595775553767"
+        },
+        "Cdt": "2021-08-02T12:29:18",
+        "Mdt": "2021-08-02T12:29:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000029",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PitchStarting": 5,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 25.2,
+        "Whip": 1.558,
+        "Era": 4.909,
+        "PlateAppearances": 120,
+        "PitchCnt": 465,
+        "HittingCnt": 30,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 14,
+        "GroundOut": 35,
+        "FlyOut": 28,
+        "Goao": 1.25,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2777,
+        "Bbk": 0.8,
+        "K9": 5.259,
+        "B9": 3.506,
+        "H9": 10.519
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "AGANS",
+        "Engname": "Kim Jong Ho",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214445914156427117"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000029",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 0,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015149395880020848"
+            },
+            "Cdt": "2022-01-15T04:08:58",
+            "Mdt": "2022-01-15T04:08:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000029",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 88,
+            "PitchCnt": 321,
+            "StrikeCnt": 191,
+            "BallCnt": 130,
+            "HittingCnt": 21,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 27,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2658,
+            "Whip": null,
+            "Goao": 1.1739
+          },
+          {
+            "SId": {
+              "Value": "0M015149390152415352"
+            },
+            "Cdt": "2022-01-15T04:08:58",
+            "Mdt": "2022-01-15T04:08:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000029",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 32,
+            "PitchCnt": 141,
+            "StrikeCnt": 82,
+            "BallCnt": 59,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 8,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3103,
+            "Whip": null,
+            "Goao": 1.6
+          }
+        ]
+      }
+    }
+  }
+}

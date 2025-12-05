@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003561",
+  "collectedAt": "2025-11-12 08:21:59",
+  "profile": {
+    "playerID": "0000003561",
+    "name": "TSAI Sheng Feng",
+    "nameFirst": "Sheng Feng",
+    "nameLast": "TSAI",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "88",
+    "born": "1988-03-20",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "TSAI Sheng Feng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "TSAI Sheng Feng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640361964877195"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003561",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 59,
+        "PlateAppearances": 233,
+        "HitCnt": 212,
+        "RunBattedINCnt": 24,
+        "ScoreCnt": 23,
+        "HittingCnt": 56,
+        "OneBaseHitCnt": 38,
+        "TwoBaseHitCnt": 13,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 3,
+        "TotalBases": 82,
+        "StrikeOutCnt": 27,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.3261,
+        "Slg": 0.3867,
+        "Avg": 0.2641,
+        "DoublePlayBatCnt": 8,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 8,
+        "StealBaseFailCnt": 4,
+        "GroundOut": 58,
+        "FlyOut": 72,
+        "Goao": 0.8055,
+        "Ops": 0.713,
+        "SB": 0.5,
+        "TA": 0.6309,
+        "Ssa": 526.15,
+        "Xbh": 18,
+        "Bbk": 0.74
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "TSAI Sheng Feng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641360626822919"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003561",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 57,
+        "DefendStationName": "OF",
+        "DefendCnt": 108,
+        "PutoutCnt": 92,
+        "AssistCnt": 7,
+        "ErrorCnt": 9,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9166,
+        "TotalYearGames": 57
+      }
+    ]
+  },
+  "splits": {}
+}

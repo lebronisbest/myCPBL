@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000561",
+  "collectedAt": "2025-11-12 08:33:22",
+  "profile": {
+    "playerID": "0000000561",
+    "name": "Franc Campos",
+    "nameFirst": "Franc",
+    "nameLast": "Campos",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "88",
+    "born": "1968-05-11",
+    "debut": "1995-05-07",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Franc Campos",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Franc Campos",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449628032135317"
+        },
+        "Cdt": "2021-08-02T12:29:22",
+        "Mdt": "2021-08-02T12:29:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000561",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 1,
+        "PitchStarting": 0,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 0.2,
+        "Whip": 5.999,
+        "Era": 0.0,
+        "PlateAppearances": 6,
+        "PitchCnt": 25,
+        "HittingCnt": 0,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 1,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.0,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 53.999,
+        "H9": 0.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Franc Campos",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446064880851555"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000561",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1995": [
+          {
+            "SId": {
+              "Value": "0M015214135611989826"
+            },
+            "Cdt": "2022-01-15T05:56:52",
+            "Mdt": "2022-01-15T05:56:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000561",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 5,
+            "PitchCnt": 20,
+            "StrikeCnt": 6,
+            "BallCnt": 14,
+            "HittingCnt": 0,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.0,
+            "Whip": null,
+            "Goao": 1.0
+          },
+          {
+            "SId": {
+              "Value": "0M015214131983373330"
+            },
+            "Cdt": "2022-01-15T05:56:52",
+            "Mdt": "2022-01-15T05:56:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000561",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 1,
+            "PitchCnt": 5,
+            "StrikeCnt": 1,
+            "BallCnt": 4,
+            "HittingCnt": 0,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.0,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

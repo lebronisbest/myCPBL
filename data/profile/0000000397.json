@@ -1,0 +1,87 @@
+{
+  "playerID": "0000000397",
+  "collectedAt": "2025-11-14 09:32:14",
+  "profile": {
+    "playerID": "0000000397",
+    "name": "Jose Gonzales",
+    "nameFirst": "Jose",
+    "nameLast": "Gonzales",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "96",
+    "born": "1964-11-23",
+    "debut": "1995-03-16",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Jose Gonzales",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Jose Gonzales",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214435234099246436"
+        },
+        "Cdt": "2021-08-02T12:05:23",
+        "Mdt": "2021-08-02T12:05:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000397",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PlateAppearances": 10,
+        "HitCnt": 10,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 2,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2,
+        "Slg": 0.3,
+        "Avg": 0.2,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 1,
+        "Goao": 2.0,
+        "Ops": 0.5,
+        "SB": 1.0,
+        "TA": 0.5,
+        "Ssa": 213.0,
+        "Xbh": 1,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

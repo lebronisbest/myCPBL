@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003922",
+  "collectedAt": "2025-11-14 09:19:42",
+  "profile": {
+    "playerID": "0000003922",
+    "name": "Ernesto Barraze",
+    "nameFirst": "Ernesto",
+    "nameLast": "Barraze",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "184",
+    "weight": "80",
+    "born": "1967-05-18",
+    "debut": "1998-05-02",
+    "nationality": "Mexico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ernesto Barraze",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ernesto Barraze",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832341508570347"
+        },
+        "Cdt": "2024-09-06T23:07:14",
+        "Mdt": "2024-09-06T23:07:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003922",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 17,
+        "PitchStarting": 5,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 5,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.0,
+        "Whip": 1.705,
+        "Era": 5.029,
+        "PlateAppearances": 158,
+        "PitchCnt": 599,
+        "HittingCnt": 35,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 29,
+        "EarnedRunCnt": 19,
+        "GroundOut": 70,
+        "FlyOut": 17,
+        "Goao": 4.1176,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2671,
+        "Bbk": 2.0,
+        "K9": 3.176,
+        "B9": 6.088,
+        "H9": 9.264
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Ernesto Barraze",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832351505518389"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003922",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 2,
+        "AssistCnt": 8,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {}
+}

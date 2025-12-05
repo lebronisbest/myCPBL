@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003984",
+  "collectedAt": "2025-11-12 08:24:05",
+  "profile": {
+    "playerID": "0000003984",
+    "name": "Harry Berrios",
+    "nameFirst": "Harry",
+    "nameLast": "Berrios",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "110",
+    "born": "1971-12-02",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

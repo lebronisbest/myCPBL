@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000603",
+  "collectedAt": "2025-11-14 01:10:00",
+  "profile": {
+    "playerID": "0000000603",
+    "name": "Robert Wishnevski",
+    "nameFirst": "Robert",
+    "nameLast": "Wishnevski",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "0",
+    "weight": "0",
+    "born": "1967-01-02",
+    "debut": "1996-03-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robert Wishnevski",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781952970429315/S0000000603.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Robert Wishnevski",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449422724907379"
+        },
+        "Cdt": "2021-08-02T12:29:02",
+        "Mdt": "2021-08-02T12:29:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000000603",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 56,
+        "PitchStarting": 0,
+        "PitchCloser": 56,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 8,
+        "Loses": 2,
+        "SaveOK": 26,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 118.1,
+        "Whip": 1.166,
+        "Era": 1.673,
+        "PlateAppearances": 487,
+        "PitchCnt": 1847,
+        "HittingCnt": 101,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 37,
+        "IntentionalBasesONBallsCnt": 5,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 118,
+        "WildPitchCnt": 12,
+        "BalkCnt": 0,
+        "RunCnt": 27,
+        "EarnedRunCnt": 22,
+        "GroundOut": 138,
+        "FlyOut": 88,
+        "Goao": 1.5681,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2305,
+        "Bbk": 0.355,
+        "K9": 8.974,
+        "B9": 2.814,
+        "H9": 7.681
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Robert Wishnevski",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446372231466435"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000000603",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 56,
+        "DefendStationName": "P",
+        "DefendCnt": 19,
+        "PutoutCnt": 2,
+        "AssistCnt": 17,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 56
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000093",
+  "collectedAt": "2025-11-12 08:11:56",
+  "profile": {
+    "playerID": "0000000093",
+    "name": "Brenton Metheny",
+    "nameFirst": "Brenton",
+    "nameLast": "Metheny",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "53",
+    "height": "182",
+    "weight": "96",
+    "born": "1980-10-03",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

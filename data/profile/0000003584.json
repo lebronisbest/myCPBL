@@ -1,0 +1,132 @@
+{
+  "playerID": "0000003584",
+  "collectedAt": "2025-11-14 09:19:17",
+  "profile": {
+    "playerID": "0000003584",
+    "name": "HUANG Ssu Han",
+    "nameFirst": "Ssu Han",
+    "nameLast": "HUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "70",
+    "born": "1990-01-21",
+    "debut": "2015-05-02",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782154649447941/S0000003584.jpg",
+    "imagePath": "photos\\0000003584.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "HUANG Ssu Han",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/files/atts/0L087782154649447941/S0000003584.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HUANG Ssu Han",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640340201844813"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000003584",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "PitchStarting": 0,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 6.1,
+        "Whip": 2.21,
+        "Era": 11.368,
+        "PlateAppearances": 32,
+        "PitchCnt": 114,
+        "HittingCnt": 12,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 8,
+        "GroundOut": 8,
+        "FlyOut": 9,
+        "Goao": 0.8888,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4,
+        "Bbk": 2.0,
+        "K9": 1.421,
+        "B9": 2.842,
+        "H9": 17.052
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "HUANG Ssu Han",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640821972152950"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000003584",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

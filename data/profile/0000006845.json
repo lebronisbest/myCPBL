@@ -1,0 +1,250 @@
+{
+  "playerID": "0000006845",
+  "collectedAt": "2025-11-12 08:24:48",
+  "profile": {
+    "playerID": "0000006845",
+    "name": "Rainel Rosario",
+    "nameFirst": "Rainel",
+    "nameLast": "Rosario",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "54",
+    "height": "188",
+    "weight": "100",
+    "born": "1989-03-29",
+    "debut": "2022-09-06",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0M257686070410155988/羅薩.jpg",
+    "imagePath": "photos\\0000006845.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Rainel Rosario",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0M257686070410155988/羅薩.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Rainel Rosario",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396954293334047"
+        },
+        "Cdt": "2025-01-03T11:01:34",
+        "Mdt": "2025-01-03T11:01:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006845",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 35,
+        "PlateAppearances": 152,
+        "HitCnt": 138,
+        "RunBattedINCnt": 21,
+        "ScoreCnt": 12,
+        "HittingCnt": 32,
+        "OneBaseHitCnt": 21,
+        "TwoBaseHitCnt": 7,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 51,
+        "StrikeOutCnt": 31,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.296,
+        "Slg": 0.3695,
+        "Avg": 0.2318,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 25,
+        "FlyOut": 51,
+        "Goao": 0.4901,
+        "Ops": 0.666,
+        "SB": 0.6666,
+        "TA": 0.6111,
+        "Ssa": 467.884,
+        "Xbh": 11,
+        "Bbk": 0.419
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Rainel Rosario",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397853374000672"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006845",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "DefendStationName": "OF",
+        "DefendCnt": 31,
+        "PutoutCnt": 29,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9677,
+        "TotalYearGames": 25
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Rainel Rosario",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397301407699575"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006845",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 11,
+        "DefendStationName": "1B",
+        "DefendCnt": 84,
+        "PutoutCnt": 73,
+        "AssistCnt": 8,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 9,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9642,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2022": [
+        {
+          "SId": {
+            "Value": "0P003437502065036519"
+          },
+          "Cdt": "2025-01-03T12:09:10",
+          "Mdt": "2025-01-03T12:09:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2022",
+          "KindCode": "A",
+          "HitterAcnt": "0000006845",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 129,
+          "HitCnt": 117,
+          "RunBattedINCnt": 15,
+          "HittingCnt": 24,
+          "OneBaseHitCnt": 18,
+          "TwoBaseHitCnt": 4,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 34,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 9,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 22,
+          "GroundOuts": 23,
+          "FlyOuts": 49,
+          "Slg": 0.2905,
+          "Obp": 0.2713,
+          "Avg": 0.2051,
+          "Ops": 0.562,
+          "Goao": 0.4693
+        },
+        {
+          "SId": {
+            "Value": "0P003437508237411032"
+          },
+          "Cdt": "2025-01-03T12:09:10",
+          "Mdt": "2025-01-03T12:09:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2022",
+          "KindCode": "A",
+          "HitterAcnt": "0000006845",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 23,
+          "HitCnt": 21,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 8,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 17,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 9,
+          "GroundOuts": 2,
+          "FlyOuts": 2,
+          "Slg": 0.8095,
+          "Obp": 0.4347,
+          "Avg": 0.3809,
+          "Ops": 1.245,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

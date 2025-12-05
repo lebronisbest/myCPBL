@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000756",
+  "collectedAt": "2025-11-14 09:18:05",
+  "profile": {
+    "playerID": "0000000756",
+    "name": "Bobby Blevins",
+    "nameFirst": "Bobby",
+    "nameLast": "Blevins",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "92",
+    "born": "1985-01-16",
+    "debut": "2015-03-27",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781988278455068/S0000000756.jpg",
+    "imagePath": "photos\\0000000756.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Bobby Blevins",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781988278455068/S0000000756.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Bobby Blevins",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640419807656995"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000756",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PitchStarting": 9,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 55.2,
+        "Whip": 1.67,
+        "Era": 6.467,
+        "PlateAppearances": 255,
+        "PitchCnt": 889,
+        "HittingCnt": 79,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 23,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 43,
+        "EarnedRunCnt": 40,
+        "GroundOut": 73,
+        "FlyOut": 63,
+        "Goao": 1.1587,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.339,
+        "Bbk": 0.739,
+        "K9": 3.718,
+        "B9": 2.263,
+        "H9": 12.772
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Bobby Blevins",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641033250295777"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000756",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 3,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

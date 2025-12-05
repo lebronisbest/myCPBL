@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003914",
+  "collectedAt": "2025-11-12 08:23:47",
+  "profile": {
+    "playerID": "0000003914",
+    "name": "Udo Katsuya",
+    "nameFirst": "Udo",
+    "nameLast": "Katsuya",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "89",
+    "born": "1969-09-24",
+    "debut": "2000-03-11",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Udo Katsuya",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782191836635134/S0000003914.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Udo Katsuya",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449614142944973"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2000",
+        "Acnt": "0000003914",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "PitchStarting": 14,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 7,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 83.2,
+        "Whip": 1.302,
+        "Era": 2.258,
+        "PlateAppearances": 359,
+        "PitchCnt": 1230,
+        "HittingCnt": 92,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 36,
+        "EarnedRunCnt": 21,
+        "GroundOut": 131,
+        "FlyOut": 88,
+        "Goao": 1.4886,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2779,
+        "Bbk": 0.777,
+        "K9": 2.904,
+        "B9": 1.828,
+        "H9": 9.896
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Udo Katsuya",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446439980704632"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2000",
+        "Acnt": "0000003914",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "DefendStationName": "P",
+        "DefendCnt": 27,
+        "PutoutCnt": 6,
+        "AssistCnt": 19,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9259,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2000": [
+          {
+            "SId": {
+              "Value": "0M015166827672475539"
+            },
+            "Cdt": "2022-01-15T04:38:01",
+            "Mdt": "2022-01-15T04:38:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2000",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003914",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 285,
+            "PitchCnt": 963,
+            "StrikeCnt": 609,
+            "BallCnt": 354,
+            "HittingCnt": 72,
+            "HomeRunCnt": 4,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 21,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 103,
+            "FlyOuts": 72,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2727,
+            "Whip": null,
+            "Goao": 1.4305
+          },
+          {
+            "SId": {
+              "Value": "0M015166822944860052"
+            },
+            "Cdt": "2022-01-15T04:38:01",
+            "Mdt": "2022-01-15T04:38:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2000",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003914",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 74,
+            "PitchCnt": 255,
+            "StrikeCnt": 160,
+            "BallCnt": 95,
+            "HittingCnt": 20,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 28,
+            "FlyOuts": 16,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2985,
+            "Whip": null,
+            "Goao": 1.75
+          }
+        ]
+      }
+    }
+  }
+}

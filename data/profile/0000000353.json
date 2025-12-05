@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000353",
+  "collectedAt": "2025-11-14 09:17:22",
+  "profile": {
+    "playerID": "0000000353",
+    "name": "Charles Joseph Fick JR",
+    "nameFirst": "Charles",
+    "nameLast": "Joseph Fick JR",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "192",
+    "weight": "95",
+    "born": "1985-11-20",
+    "debut": "2015-05-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Charles Joseph Fick JR",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Charles Joseph Fick JR",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640414535262481"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000353",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.2,
+        "Whip": 1.636,
+        "Era": 6.749,
+        "PlateAppearances": 66,
+        "PitchCnt": 258,
+        "HittingCnt": 19,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 14,
+        "EarnedRunCnt": 11,
+        "GroundOut": 24,
+        "FlyOut": 11,
+        "Goao": 2.1818,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.322,
+        "Bbk": 0.714,
+        "K9": 4.295,
+        "B9": 3.068,
+        "H9": 11.659
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "Charles Joseph Fick JR",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325641061983586247"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000353",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

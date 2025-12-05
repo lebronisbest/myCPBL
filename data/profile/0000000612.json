@@ -1,0 +1,250 @@
+{
+  "playerID": "0000000612",
+  "collectedAt": "2025-11-12 08:33:35",
+  "profile": {
+    "playerID": "0000000612",
+    "name": "Joel Chimelis",
+    "nameFirst": "Joel",
+    "nameLast": "Chimelis",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "86",
+    "born": "1967-07-27",
+    "debut": "1997-03-04",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781954237025415/S0000000612.jpg",
+    "imagePath": "photos\\0000000612.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Joel Chimelis",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781954237025415/S0000000612.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Joel Chimelis",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435405964615547"
+        },
+        "Cdt": "2021-08-02T12:05:40",
+        "Mdt": "2021-08-02T12:05:40",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000612",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 91,
+        "PlateAppearances": 396,
+        "HitCnt": 341,
+        "RunBattedINCnt": 42,
+        "ScoreCnt": 59,
+        "HittingCnt": 114,
+        "OneBaseHitCnt": 86,
+        "TwoBaseHitCnt": 21,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 7,
+        "TotalBases": 156,
+        "StrikeOutCnt": 43,
+        "StealBaseOKCnt": 7,
+        "Obp": 0.4093,
+        "Slg": 0.4574,
+        "Avg": 0.3343,
+        "DoublePlayBatCnt": 6,
+        "SacrificeHitCnt": 10,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 36,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 8,
+        "StealBaseFailCnt": 6,
+        "GroundOut": 85,
+        "FlyOut": 108,
+        "Goao": 0.787,
+        "Ops": 0.866,
+        "SB": 0.5384,
+        "TA": 0.8702,
+        "Ssa": 840.31,
+        "Xbh": 28,
+        "Bbk": 1.023
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Joel Chimelis",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446016948068324"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000612",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 69,
+        "DefendStationName": "SS",
+        "DefendCnt": 319,
+        "PutoutCnt": 90,
+        "AssistCnt": 206,
+        "ErrorCnt": 23,
+        "JoinDoublePlayCnt": 45,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9278,
+        "TotalYearGames": 91
+      },
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Joel Chimelis",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446530835424428"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000612",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 28,
+        "DefendStationName": "2B",
+        "DefendCnt": 124,
+        "PutoutCnt": 47,
+        "AssistCnt": 72,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9596,
+        "TotalYearGames": 91
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015194381117133404"
+          },
+          "Cdt": "2022-01-15T05:23:57",
+          "Mdt": "2022-01-15T05:23:57",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000612",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 380,
+          "HitCnt": 326,
+          "RunBattedINCnt": 41,
+          "HittingCnt": 107,
+          "OneBaseHitCnt": 80,
+          "TwoBaseHitCnt": 20,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 7,
+          "TotalBases": 148,
+          "SacrificeHitCnt": 10,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 35,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 8,
+          "StrikeOutCnt": 39,
+          "GroundOuts": 82,
+          "FlyOuts": 107,
+          "Slg": 0.4539,
+          "Obp": 0.4054,
+          "Avg": 0.3282,
+          "Ops": 0.859,
+          "Goao": 0.7663
+        },
+        {
+          "SId": {
+            "Value": "0M015194387489628918"
+          },
+          "Cdt": "2022-01-15T05:23:57",
+          "Mdt": "2022-01-15T05:23:57",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000612",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 16,
+          "HitCnt": 15,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 7,
+          "OneBaseHitCnt": 6,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 8,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 3,
+          "FlyOuts": 1,
+          "Slg": 0.5333,
+          "Obp": 0.5,
+          "Avg": 0.4666,
+          "Ops": 1.033,
+          "Goao": 3.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000272",
+  "collectedAt": "2025-11-14 09:17:15",
+  "profile": {
+    "playerID": "0000000272",
+    "name": "Gustavo Lopez",
+    "nameFirst": "Gustavo",
+    "nameLast": "Lopez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "90",
+    "born": "1975-08-12",
+    "debut": "2004-04-09",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gustavo Lopez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gustavo Lopez",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449651295813800"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000272",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.2,
+        "Whip": 2.25,
+        "Era": 10.125,
+        "PlateAppearances": 14,
+        "PitchCnt": 51,
+        "HittingCnt": 5,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 3,
+        "GroundOut": 5,
+        "FlyOut": 3,
+        "Goao": 1.6666,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3846,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 3.375,
+        "H9": 16.875
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Gustavo Lopez",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446218328292546"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000272",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

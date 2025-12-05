@@ -1,0 +1,123 @@
+{
+  "playerID": "0000007595",
+  "collectedAt": "2025-11-12 08:25:41",
+  "profile": {
+    "playerID": "0000007595",
+    "name": "WANG Chun Yu",
+    "nameFirst": "Chun Yu",
+    "nameLast": "WANG",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "84",
+    "height": "180",
+    "weight": "85",
+    "born": "2004-04-25",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "WANG Chun Yu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WANG Chun Yu",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702316082638133"
+        },
+        "Cdt": "2025-09-27T19:30:31",
+        "Mdt": "2025-09-27T19:30:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007595",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 5,
+        "PlateAppearances": 15,
+        "HitCnt": 13,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 2,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 5,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 5,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4,
+        "Slg": 0.3846,
+        "Avg": 0.3846,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 5,
+        "Goao": 0.4,
+        "Ops": 0.785,
+        "SB": 0.0,
+        "TA": 0.75,
+        "Ssa": 409.615,
+        "Xbh": 0,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "WANG Chun Yu",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702331942147334"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007595",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 10,
+        "PutoutCnt": 10,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

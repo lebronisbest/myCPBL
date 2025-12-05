@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000878",
+  "collectedAt": "2025-11-12 08:34:34",
+  "profile": {
+    "playerID": "0000000878",
+    "name": "Kim Dae-woo",
+    "nameFirst": "Kim",
+    "nameLast": "Dae-woo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "36",
+    "height": "190",
+    "weight": "90",
+    "born": "1984-07-26",
+    "debut": "",
+    "nationality": "South Korea",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

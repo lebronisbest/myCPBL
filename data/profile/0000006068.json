@@ -1,0 +1,131 @@
+{
+  "playerID": "0000006068",
+  "collectedAt": "2025-11-12 08:24:14",
+  "profile": {
+    "playerID": "0000006068",
+    "name": "Luis ESCOBAR",
+    "nameFirst": "Luis",
+    "nameLast": "ESCOBAR",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "96",
+    "height": "185",
+    "weight": "92",
+    "born": "1996-05-30",
+    "debut": "",
+    "nationality": "Colombia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Luis ESCOBAR",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0M087577091143070262/艾思凱.png",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Luis ESCOBAR",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396674961576341"
+        },
+        "Cdt": "2025-01-03T11:01:07",
+        "Mdt": "2025-01-03T11:01:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006068",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 67,
+        "TotalGames": 5,
+        "PitchStarting": 3,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 13.2,
+        "Whip": 1.682,
+        "Era": 5.926,
+        "PlateAppearances": 62,
+        "PitchCnt": 226,
+        "HittingCnt": 11,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 9,
+        "GroundOut": 17,
+        "FlyOut": 15,
+        "Goao": 1.1333,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.234,
+        "Bbk": 2.166,
+        "K9": 3.951,
+        "B9": 7.902,
+        "H9": 7.243
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Luis ESCOBAR",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397319642434100"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006068",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 67,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 3,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

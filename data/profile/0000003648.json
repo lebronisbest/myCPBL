@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003648",
+  "collectedAt": "2025-11-12 08:43:13",
+  "profile": {
+    "playerID": "0000003648",
+    "name": "PAN Wei Cheng",
+    "nameFirst": "Wei Cheng",
+    "nameLast": "PAN",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "186",
+    "weight": "100",
+    "born": "1994-05-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

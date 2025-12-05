@@ -1,0 +1,217 @@
+{
+  "playerID": "0000003845",
+  "collectedAt": "2025-11-12 08:23:29",
+  "profile": {
+    "playerID": "0000003845",
+    "name": "PAN Chung Hsun",
+    "nameFirst": "Chung Hsun",
+    "nameLast": "PAN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1973-10-14",
+    "debut": "1999-08-04",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782171952798081/S0000003845.jpg",
+    "imagePath": "photos\\0000003845.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "PAN Chung Hsun",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782171952798081/S0000003845.jpg",
+        "IsAvgQualify": null,
+        "Engname": "PAN Chung Hsun",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435237650742348"
+        },
+        "Cdt": "2021-08-02T12:05:22",
+        "Mdt": "2021-08-02T12:05:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003845",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 12,
+        "PlateAppearances": 24,
+        "HitCnt": 21,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 1,
+        "HittingCnt": 6,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 9,
+        "StrikeOutCnt": 4,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3478,
+        "Slg": 0.4285,
+        "Avg": 0.2857,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 8,
+        "FlyOut": 4,
+        "Goao": 2.0,
+        "Ops": 0.777,
+        "SB": 1.0,
+        "TA": 0.75,
+        "Ssa": 304.714,
+        "Xbh": 3,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "PAN Chung Hsun",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446996851986824"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003845",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 8,
+        "DefendStationName": "3B",
+        "DefendCnt": 8,
+        "PutoutCnt": 4,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015171174097439279"
+          },
+          "Cdt": "2022-01-15T04:45:17",
+          "Mdt": "2022-01-15T04:45:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003845",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 16,
+          "HitCnt": 15,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 7,
+          "FlyOuts": 3,
+          "Slg": 0.2666,
+          "Obp": 0.25,
+          "Avg": 0.2,
+          "Ops": 0.517,
+          "Goao": 2.3333
+        },
+        {
+          "SId": {
+            "Value": "0M015171179369923783"
+          },
+          "Cdt": "2022-01-15T04:45:17",
+          "Mdt": "2022-01-15T04:45:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003845",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 8,
+          "HitCnt": 6,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 1,
+          "FlyOuts": 1,
+          "Slg": 0.8333,
+          "Obp": 0.5714,
+          "Avg": 0.5,
+          "Ops": 1.404,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

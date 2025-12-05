@@ -1,0 +1,123 @@
+{
+  "playerID": "0000002612",
+  "collectedAt": "2025-11-14 09:18:42",
+  "profile": {
+    "playerID": "0000002612",
+    "name": "Israel Alcantara",
+    "nameFirst": "Israel",
+    "nameLast": "Alcantara",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "89",
+    "born": "1971-05-06",
+    "debut": "2005-03-13",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Israel Alcantara",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Israel Alcantara",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640269123874600"
+        },
+        "Cdt": "2024-11-20T17:47:06",
+        "Mdt": "2024-11-20T17:47:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000002612",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 44,
+        "PlateAppearances": 186,
+        "HitCnt": 146,
+        "RunBattedINCnt": 38,
+        "ScoreCnt": 27,
+        "HittingCnt": 47,
+        "OneBaseHitCnt": 24,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 15,
+        "TotalBases": 100,
+        "StrikeOutCnt": 30,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.4569,
+        "Slg": 0.6849,
+        "Avg": 0.3219,
+        "DoublePlayBatCnt": 5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 34,
+        "IntentionalBasesONBallsCnt": 5,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 37,
+        "FlyOut": 34,
+        "Goao": 1.0882,
+        "Ops": 1.142,
+        "SB": 0.5,
+        "TA": 1.3679,
+        "Ssa": 911.917,
+        "Xbh": 23,
+        "Bbk": 1.266
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Israel Alcantara",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641100948099629"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000002612",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "OF",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

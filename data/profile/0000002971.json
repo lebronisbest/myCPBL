@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002971",
+  "collectedAt": "2025-11-12 08:18:52",
+  "profile": {
+    "playerID": "0000002971",
+    "name": "HUANG Kuo Ching",
+    "nameFirst": "Kuo Ching",
+    "nameLast": "HUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "87",
+    "born": "1981-09-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

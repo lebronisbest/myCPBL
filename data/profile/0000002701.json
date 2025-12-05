@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002701",
+  "collectedAt": "2025-11-14 01:10:51",
+  "profile": {
+    "playerID": "0000002701",
+    "name": "Jair Jurrjens",
+    "nameFirst": "Jair",
+    "nameLast": "Jurrjens",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "91",
+    "born": "1986-01-29",
+    "debut": "2016-03-20",
+    "nationality": "Netherlands",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jair Jurrjens",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782089798637016/S0000002701.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jair Jurrjens",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640552082483982"
+        },
+        "Cdt": "2024-11-20T17:47:34",
+        "Mdt": "2024-11-20T17:47:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000002701",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 17,
+        "PitchStarting": 16,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 6,
+        "Loses": 7,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 90.1,
+        "Whip": 1.583,
+        "Era": 5.38,
+        "PlateAppearances": 412,
+        "PitchCnt": 1526,
+        "HittingCnt": 115,
+        "HomeRunCnt": 13,
+        "BasesONBallsCnt": 28,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 67,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 66,
+        "EarnedRunCnt": 54,
+        "GroundOut": 118,
+        "FlyOut": 83,
+        "Goao": 1.4216,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.3108,
+        "Bbk": 0.432,
+        "K9": 6.675,
+        "B9": 2.789,
+        "H9": 11.457
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Jair Jurrjens",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640867615349546"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000002701",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 27,
+        "PutoutCnt": 10,
+        "AssistCnt": 13,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8518,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {}
+}

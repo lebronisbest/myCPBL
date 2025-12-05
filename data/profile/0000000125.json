@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000125",
+  "collectedAt": "2025-11-14 01:09:16",
+  "profile": {
+    "playerID": "0000000125",
+    "name": "Kawamoto Robert",
+    "nameFirst": "Kawamoto",
+    "nameLast": "Robert",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "100",
+    "born": "1986-01-30",
+    "debut": "2013-04-21",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kawamoto Robert",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kawamoto Robert",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640546892201902"
+        },
+        "Cdt": "2024-11-20T17:47:33",
+        "Mdt": "2024-11-20T17:47:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000125",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "PitchStarting": 0,
+        "PitchCloser": 14,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 5,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 17.0,
+        "Whip": 1.47,
+        "Era": 3.705,
+        "PlateAppearances": 78,
+        "PitchCnt": 298,
+        "HittingCnt": 14,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 7,
+        "GroundOut": 17,
+        "FlyOut": 19,
+        "Goao": 0.8947,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2456,
+        "Bbk": 1.333,
+        "K9": 6.352,
+        "B9": 5.823,
+        "H9": 7.411
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Kawamoto Robert",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641095396723422"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000000125",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 0,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

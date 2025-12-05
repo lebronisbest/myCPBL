@@ -1,0 +1,87 @@
+{
+  "playerID": "0000003578",
+  "collectedAt": "2025-11-12 08:22:04",
+  "profile": {
+    "playerID": "0000003578",
+    "name": "FU Ta Hsin",
+    "nameFirst": "Ta Hsin",
+    "nameLast": "FU",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "167",
+    "weight": "62",
+    "born": "1989-10-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "FU Ta Hsin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "FU Ta Hsin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640345219676682"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003578",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 1,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 1,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

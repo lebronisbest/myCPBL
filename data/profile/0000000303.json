@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000303",
+  "collectedAt": "2025-11-14 09:17:20",
+  "profile": {
+    "playerID": "0000000303",
+    "name": "Yorkin Ferreras",
+    "nameFirst": "Yorkin",
+    "nameLast": "Ferreras",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "85",
+    "born": "1981-01-28",
+    "debut": "2007-07-01",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yorkin Ferreras",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Yorkin Ferreras",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640239580430162"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000303",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 2,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 8.0,
+        "Whip": 2.25,
+        "Era": 11.25,
+        "PlateAppearances": 46,
+        "PitchCnt": 149,
+        "HittingCnt": 13,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 10,
+        "GroundOut": 13,
+        "FlyOut": 13,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3333,
+        "Bbk": 6.0,
+        "K9": 1.125,
+        "B9": 5.625,
+        "H9": 14.625
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Yorkin Ferreras",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325641183755495162"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000303",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000005315",
+  "collectedAt": "2025-11-12 08:23:44",
+  "profile": {
+    "playerID": "0000005315",
+    "name": "KAO Wei Chiang",
+    "nameFirst": "Wei Chiang",
+    "nameLast": "KAO",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "129",
+    "height": "178",
+    "weight": "86",
+    "born": "1999-09-18",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

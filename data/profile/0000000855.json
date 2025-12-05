@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000855",
+  "collectedAt": "2025-11-12 08:34:28",
+  "profile": {
+    "playerID": "0000000855",
+    "name": "Kevin Pickford",
+    "nameFirst": "Kevin",
+    "nameLast": "Pickford",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "190",
+    "weight": "90",
+    "born": "1975-03-12",
+    "debut": "2005-09-13",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kevin Pickford",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Kevin Pickford",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640245758987021"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000855",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.1,
+        "Whip": 2.454,
+        "Era": 11.045,
+        "PlateAppearances": 39,
+        "PitchCnt": 132,
+        "HittingCnt": 11,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 9,
+        "GroundOut": 10,
+        "FlyOut": 6,
+        "Goao": 1.6666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3793,
+        "Bbk": 3.0,
+        "K9": 3.681,
+        "B9": 8.59,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Kevin Pickford",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640975993089933"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000855",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325778214617541834"
+            },
+            "Cdt": "2024-11-20T21:37:00",
+            "Mdt": "2024-11-20T21:37:00",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000855",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 32,
+            "PitchCnt": 106,
+            "StrikeCnt": 54,
+            "BallCnt": 52,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 9,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.375,
+            "Whip": null,
+            "Goao": 1.8
+          },
+          {
+            "SId": {
+              "Value": "0O325778219989935348"
+            },
+            "Cdt": "2024-11-20T21:37:00",
+            "Mdt": "2024-11-20T21:37:00",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000855",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 7,
+            "PitchCnt": 25,
+            "StrikeCnt": 11,
+            "BallCnt": 14,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

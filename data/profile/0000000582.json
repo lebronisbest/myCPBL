@@ -1,0 +1,249 @@
+{
+  "playerID": "0000000582",
+  "collectedAt": "2025-11-12 08:33:28",
+  "profile": {
+    "playerID": "0000000582",
+    "name": "YAO Pai Chuan",
+    "nameFirst": "Pai Chuan",
+    "nameLast": "YAO",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "85",
+    "born": "1964-08-09",
+    "debut": "1990-03-17",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "YAO Pai Chuan",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YAO Pai Chuan",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435430917402179"
+        },
+        "Cdt": "2021-08-02T12:05:43",
+        "Mdt": "2021-08-02T12:05:43",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000582",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 56,
+        "PlateAppearances": 176,
+        "HitCnt": 158,
+        "RunBattedINCnt": 11,
+        "ScoreCnt": 11,
+        "HittingCnt": 25,
+        "OneBaseHitCnt": 24,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 26,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2254,
+        "Slg": 0.1645,
+        "Avg": 0.1582,
+        "DoublePlayBatCnt": 4,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 3,
+        "GroundOut": 85,
+        "FlyOut": 38,
+        "Goao": 2.2368,
+        "Ops": 0.39,
+        "SB": 0.0,
+        "TA": 0.2857,
+        "Ssa": 239.227,
+        "Xbh": 1,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "YAO Pai Chuan",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446751447275622"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000582",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 31,
+        "DefendStationName": "2B",
+        "DefendCnt": 144,
+        "PutoutCnt": 67,
+        "AssistCnt": 68,
+        "ErrorCnt": 9,
+        "JoinDoublePlayCnt": 17,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9375,
+        "TotalYearGames": 54
+      },
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "YAO Pai Chuan",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446041761877792"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000582",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 24,
+        "DefendStationName": "SS",
+        "DefendCnt": 121,
+        "PutoutCnt": 34,
+        "AssistCnt": 73,
+        "ErrorCnt": 14,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8842,
+        "TotalYearGames": 54
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1990": [
+        {
+          "SId": {
+            "Value": "0M015243089279077648"
+          },
+          "Cdt": "2022-01-15T06:45:07",
+          "Mdt": "2022-01-15T06:45:07",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000000582",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 149,
+          "HitCnt": 135,
+          "RunBattedINCnt": 8,
+          "HittingCnt": 22,
+          "OneBaseHitCnt": 21,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 23,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 10,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 10,
+          "GroundOuts": 73,
+          "FlyOuts": 33,
+          "Slg": 0.1703,
+          "Obp": 0.226,
+          "Avg": 0.1629,
+          "Ops": 0.396,
+          "Goao": 2.2121
+        },
+        {
+          "SId": {
+            "Value": "0M015243084541551261"
+          },
+          "Cdt": "2022-01-15T06:45:07",
+          "Mdt": "2022-01-15T06:45:07",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000000582",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 27,
+          "HitCnt": 23,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 3,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 12,
+          "FlyOuts": 5,
+          "Slg": 0.1304,
+          "Obp": 0.2222,
+          "Avg": 0.1304,
+          "Ops": 0.352,
+          "Goao": 2.4
+        }
+      ]
+    }
+  }
+}

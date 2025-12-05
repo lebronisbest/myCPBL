@@ -1,0 +1,132 @@
+{
+  "playerID": "0000003765",
+  "collectedAt": "2025-11-14 09:19:23",
+  "profile": {
+    "playerID": "0000003765",
+    "name": "LI Tu Hung",
+    "nameFirst": "Tu Hung",
+    "nameLast": "LI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "73",
+    "born": "1959-11-14",
+    "debut": "1990-04-21",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782160518406579/S0000003765.jpg",
+    "imagePath": "photos\\0000003765.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "LI Tu Hung",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782160518406579/S0000003765.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "LI Tu Hung",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449645204536520"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000003765",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "PitchStarting": 1,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.1,
+        "Whip": 1.153,
+        "Era": 2.076,
+        "PlateAppearances": 71,
+        "PitchCnt": 263,
+        "HittingCnt": 15,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 4,
+        "GroundOut": 32,
+        "FlyOut": 14,
+        "Goao": 2.2857,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2307,
+        "Bbk": 1.0,
+        "K9": 2.596,
+        "B9": 2.596,
+        "H9": 7.788
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "LI Tu Hung",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446059835116414"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000003765",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 2,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

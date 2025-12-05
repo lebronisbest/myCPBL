@@ -1,0 +1,124 @@
+{
+  "playerID": "0000002565",
+  "collectedAt": "2025-11-14 09:18:38",
+  "profile": {
+    "playerID": "0000002565",
+    "name": "Daniel Held",
+    "nameFirst": "Daniel",
+    "nameLast": "Held",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "100",
+    "born": "1970-10-07",
+    "debut": "1999-06-23",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782059115487489/S0000002565.jpg",
+    "imagePath": "photos\\0000002565.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Daniel Held",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782059115487489/S0000002565.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Daniel Held",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435166295735715"
+        },
+        "Cdt": "2021-08-02T12:05:16",
+        "Mdt": "2021-08-02T12:05:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000002565",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 5,
+        "PlateAppearances": 10,
+        "HitCnt": 10,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 4,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1,
+        "Slg": 0.1,
+        "Avg": 0.1,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 3,
+        "Goao": 0.6666,
+        "Ops": 0.2,
+        "SB": 0.0,
+        "TA": 0.1111,
+        "Ssa": 101.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Daniel Held",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446345616893759"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002565",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 4,
+        "DefendStationName": "1B",
+        "DefendCnt": 32,
+        "PutoutCnt": 32,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

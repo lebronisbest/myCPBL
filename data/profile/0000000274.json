@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000274",
+  "collectedAt": "2025-11-14 09:17:15",
+  "profile": {
+    "playerID": "0000000274",
+    "name": "Timothy Young",
+    "nameFirst": "Timothy",
+    "nameLast": "Young",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1973-10-15",
+    "debut": "2004-05-23",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Timothy Young",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Timothy Young",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449500932297414"
+        },
+        "Cdt": "2021-08-02T12:29:10",
+        "Mdt": "2021-08-02T12:29:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000274",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 0,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.2,
+        "Whip": 1.704,
+        "Era": 3.068,
+        "PlateAppearances": 70,
+        "PitchCnt": 278,
+        "HittingCnt": 16,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 5,
+        "GroundOut": 14,
+        "FlyOut": 11,
+        "Goao": 1.2727,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2711,
+        "Bbk": 0.526,
+        "K9": 11.659,
+        "B9": 5.522,
+        "H9": 9.818
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Timothy Young",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446378960167667"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000274",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

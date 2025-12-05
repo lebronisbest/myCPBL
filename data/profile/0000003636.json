@@ -1,0 +1,87 @@
+{
+  "playerID": "0000003636",
+  "collectedAt": "2025-11-12 08:22:19",
+  "profile": {
+    "playerID": "0000003636",
+    "name": "CHIEN Yu",
+    "nameFirst": "Yu",
+    "nameLast": "CHIEN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "82",
+    "born": "1995-04-03",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHIEN Yu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHIEN Yu",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640387074629342"
+        },
+        "Cdt": "2024-11-20T17:47:18",
+        "Mdt": "2024-11-20T17:47:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000003636",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 58,
+        "TotalGames": 2,
+        "PlateAppearances": 2,
+        "HitCnt": 2,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

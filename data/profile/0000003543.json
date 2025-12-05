@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003543",
+  "collectedAt": "2025-11-12 08:21:54",
+  "profile": {
+    "playerID": "0000003543",
+    "name": "LU Chi Yuan",
+    "nameFirst": "Chi Yuan",
+    "nameLast": "LU",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "90",
+    "born": "1985-11-02",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

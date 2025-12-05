@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001294",
+  "collectedAt": "2025-11-12 08:34:55",
+  "profile": {
+    "playerID": "0000001294",
+    "name": "WANG Yu Wen",
+    "nameFirst": "Yu Wen",
+    "nameLast": "WANG",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "44",
+    "height": "175",
+    "weight": "85",
+    "born": "1990-11-28",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

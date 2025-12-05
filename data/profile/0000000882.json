@@ -1,0 +1,173 @@
+{
+  "playerID": "0000000882",
+  "collectedAt": "2025-11-12 08:34:35",
+  "profile": {
+    "playerID": "0000000882",
+    "name": "Alex Nunez",
+    "nameFirst": "Alex",
+    "nameLast": "Nunez",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "4",
+    "height": "175",
+    "weight": "85",
+    "born": "1981-04-30",
+    "debut": "2008-03-28",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000882.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Alex Nunez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "dmedia T-REX",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Alex Nunez",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325640321669508560"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000882",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 2,
+        "PlateAppearances": 6,
+        "HitCnt": 6,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1666,
+        "Slg": 0.1666,
+        "Avg": 0.1666,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 4,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.334,
+        "SB": 0.0,
+        "TA": 0.2,
+        "Ssa": 167.666,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "dmedia T-REX",
+        "Engname": "Alex Nunez",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325641220050136702"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000882",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 2,
+        "DefendStationName": "2B",
+        "DefendCnt": 10,
+        "PutoutCnt": 5,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2008": [
+        {
+          "SId": {
+            "Value": "0O325757681469284390"
+          },
+          "Cdt": "2024-11-20T21:02:48",
+          "Mdt": "2024-11-20T21:02:48",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2008",
+          "KindCode": "A",
+          "HitterAcnt": "0000000882",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 6,
+          "HitCnt": 6,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 4,
+          "FlyOuts": 0,
+          "Slg": 0.1666,
+          "Obp": 0.1666,
+          "Avg": 0.1666,
+          "Ops": 0.334,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

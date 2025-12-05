@@ -1,0 +1,246 @@
+{
+  "playerID": "0000006423",
+  "collectedAt": "2025-11-12 08:24:27",
+  "profile": {
+    "playerID": "0000006423",
+    "name": "TAZAWA Junichi",
+    "nameFirst": "Junichi",
+    "nameLast": "TAZAWA",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "95",
+    "height": "180",
+    "weight": "82",
+    "born": "1986-06-06",
+    "debut": "2021-03-17",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "TAZAWA Junichi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L088844780486526285/田澤純一.JPG",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "TAZAWA Junichi",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397263392024165"
+        },
+        "Cdt": "2025-01-03T11:02:06",
+        "Mdt": "2025-01-03T11:02:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2021",
+        "Acnt": "0000006423",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 58,
+        "PitchStarting": 0,
+        "PitchCloser": 58,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 4,
+        "SaveOK": 30,
+        "SaveFail": 2,
+        "ReliefPointCnt": 7,
+        "InningPitched": 60.2,
+        "Whip": 1.335,
+        "Era": 3.56,
+        "PlateAppearances": 256,
+        "PitchCnt": 936,
+        "HittingCnt": 67,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 36,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 26,
+        "EarnedRunCnt": 24,
+        "GroundOut": 63,
+        "FlyOut": 65,
+        "Goao": 0.9692,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2913,
+        "Bbk": 0.472,
+        "K9": 5.34,
+        "B9": 2.076,
+        "H9": 9.939
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "TAZAWA Junichi",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397671560042858"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2021",
+        "Acnt": "0000006423",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 58,
+        "DefendStationName": "P",
+        "DefendCnt": 20,
+        "PutoutCnt": 7,
+        "AssistCnt": 13,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 58
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2021": [
+          {
+            "SId": {
+              "Value": "0P003447636777064119"
+            },
+            "Cdt": "2025-01-03T12:26:02",
+            "Mdt": "2025-01-03T12:26:02",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2021",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006423",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 130,
+            "PitchCnt": 492,
+            "StrikeCnt": 314,
+            "BallCnt": 178,
+            "HittingCnt": 29,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 5,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 19,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 39,
+            "FlyOuts": 35,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.25,
+            "Whip": null,
+            "Goao": 1.1142
+          },
+          {
+            "SId": {
+              "Value": "0P003447632049559633"
+            },
+            "Cdt": "2025-01-03T12:26:02",
+            "Mdt": "2025-01-03T12:26:02",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2021",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006423",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 126,
+            "PitchCnt": 438,
+            "StrikeCnt": 285,
+            "BallCnt": 153,
+            "HittingCnt": 38,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 3,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 17,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 32,
+            "FlyOuts": 30,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 1.0666
+          }
+        ]
+      }
+    }
+  }
+}

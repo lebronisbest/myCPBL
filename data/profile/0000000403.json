@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000403",
+  "collectedAt": "2025-11-14 09:17:29",
+  "profile": {
+    "playerID": "0000000403",
+    "name": "Ken Kawashima",
+    "nameFirst": "Ken",
+    "nameLast": "Kawashima",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "81",
+    "born": "1969-07-20",
+    "debut": "1995-03-19",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ken Kawashima",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ken Kawashima",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449672928800015"
+        },
+        "Cdt": "2021-08-02T12:29:26",
+        "Mdt": "2021-08-02T12:29:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000403",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "PitchStarting": 3,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 26.0,
+        "Whip": 2.076,
+        "Era": 6.23,
+        "PlateAppearances": 129,
+        "PitchCnt": 508,
+        "HittingCnt": 41,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 18,
+        "GroundOut": 22,
+        "FlyOut": 40,
+        "Goao": 0.55,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3596,
+        "Bbk": 1.0,
+        "K9": 4.5,
+        "B9": 4.5,
+        "H9": 14.192
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Ken Kawashima",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446017809787725"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000403",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 4,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8571,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

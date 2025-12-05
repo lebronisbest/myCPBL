@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003942",
+  "collectedAt": "2025-11-12 08:23:54",
+  "profile": {
+    "playerID": "0000003942",
+    "name": "Dan Serafini",
+    "nameFirst": "Dan",
+    "nameLast": "Serafini",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "88",
+    "born": "1974-01-25",
+    "debut": "2002-08-21",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Dan Serafini",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Dan Serafini",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449636268189226"
+        },
+        "Cdt": "2021-08-02T12:29:23",
+        "Mdt": "2021-08-02T12:29:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2002",
+        "Acnt": "0000003942",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.2,
+        "Whip": 3.214,
+        "Era": 13.5,
+        "PlateAppearances": 31,
+        "PitchCnt": 114,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 7,
+        "GroundOut": 8,
+        "FlyOut": 6,
+        "Goao": 1.3333,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.5,
+        "Bbk": 6.0,
+        "K9": 1.928,
+        "B9": 9.642,
+        "H9": 19.285
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Dan Serafini",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446414646330685"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2002",
+        "Acnt": "0000003942",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2002": [
+          {
+            "SId": {
+              "Value": "0M015155365638035386"
+            },
+            "Cdt": "2022-01-15T04:18:56",
+            "Mdt": "2022-01-15T04:18:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2002",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003942",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 25,
+            "PitchCnt": 91,
+            "StrikeCnt": 52,
+            "BallCnt": 39,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 8,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.5294,
+            "Whip": null,
+            "Goao": 1.6
+          },
+          {
+            "SId": {
+              "Value": "0M015155360900520800"
+            },
+            "Cdt": "2022-01-15T04:18:56",
+            "Mdt": "2022-01-15T04:18:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2002",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003942",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 6,
+            "PitchCnt": 23,
+            "StrikeCnt": 7,
+            "BallCnt": 16,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

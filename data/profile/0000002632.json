@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002632",
+  "collectedAt": "2025-11-12 08:16:20",
+  "profile": {
+    "playerID": "0000002632",
+    "name": "Brett Laxton",
+    "nameFirst": "Brett",
+    "nameLast": "Laxton",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "98",
+    "born": "1973-10-05",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Brett Laxton",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Brett Laxton",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640361625912419"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002632",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.0,
+        "Whip": 0.705,
+        "Era": 2.117,
+        "PlateAppearances": 65,
+        "PitchCnt": 241,
+        "HittingCnt": 9,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 4,
+        "GroundOut": 29,
+        "FlyOut": 10,
+        "Goao": 2.9,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.1551,
+        "Bbk": 0.307,
+        "K9": 6.882,
+        "B9": 1.588,
+        "H9": 4.764
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Brett Laxton",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641154010201481"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002632",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

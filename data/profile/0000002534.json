@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002534",
+  "collectedAt": "2025-11-12 08:15:54",
+  "profile": {
+    "playerID": "0000002534",
+    "name": "Yukio Matsunaga",
+    "nameFirst": "Yukio",
+    "nameLast": "Matsunaga",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "184",
+    "weight": "86",
+    "born": "1965-07-15",
+    "debut": "1997-05-07",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yukio Matsunaga",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782059940943922/S0000002534.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Yukio Matsunaga",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449403640279375"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000002534",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 17,
+        "PitchStarting": 2,
+        "PitchCloser": 15,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.2,
+        "Whip": 1.253,
+        "Era": 3.425,
+        "PlateAppearances": 184,
+        "PitchCnt": 724,
+        "HittingCnt": 39,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 35,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 17,
+        "GroundOut": 48,
+        "FlyOut": 45,
+        "Goao": 1.0666,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2407,
+        "Bbk": 0.485,
+        "K9": 7.052,
+        "B9": 3.425,
+        "H9": 7.858
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Yukio Matsunaga",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445982706153605"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002534",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 14,
+        "PutoutCnt": 1,
+        "AssistCnt": 11,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8571,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015196393653534590"
+            },
+            "Cdt": "2022-01-15T05:27:19",
+            "Mdt": "2022-01-15T05:27:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002534",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 149,
+            "PitchCnt": 587,
+            "StrikeCnt": 377,
+            "BallCnt": 210,
+            "HittingCnt": 28,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 32,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 39,
+            "FlyOuts": 37,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2137,
+            "Whip": null,
+            "Goao": 1.054
+          },
+          {
+            "SId": {
+              "Value": "0M015196398925029004"
+            },
+            "Cdt": "2022-01-15T05:27:19",
+            "Mdt": "2022-01-15T05:27:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002534",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 35,
+            "PitchCnt": 138,
+            "StrikeCnt": 83,
+            "BallCnt": 55,
+            "HittingCnt": 11,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 9,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3548,
+            "Whip": null,
+            "Goao": 1.125
+          }
+        ]
+      }
+    }
+  }
+}

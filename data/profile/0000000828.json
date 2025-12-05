@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000828",
+  "collectedAt": "2025-11-14 09:18:09",
+  "profile": {
+    "playerID": "0000000828",
+    "name": "Delvis Pacheco",
+    "nameFirst": "Delvis",
+    "nameLast": "Pacheco",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "88",
+    "born": "1978-06-25",
+    "debut": "2004-04-30",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Delvis Pacheco",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Delvis Pacheco",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449557962752954"
+        },
+        "Cdt": "2021-08-02T12:29:14",
+        "Mdt": "2021-08-02T12:29:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000828",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.2,
+        "Whip": 1.565,
+        "Era": 7.043,
+        "PlateAppearances": 34,
+        "PitchCnt": 124,
+        "HittingCnt": 9,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 6,
+        "GroundOut": 8,
+        "FlyOut": 10,
+        "Goao": 0.8,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3103,
+        "Bbk": 1.333,
+        "K9": 3.521,
+        "B9": 3.521,
+        "H9": 10.565
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Delvis Pacheco",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446386526179591"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000828",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

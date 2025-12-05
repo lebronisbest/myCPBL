@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003934",
+  "collectedAt": "2025-11-12 08:23:51",
+  "profile": {
+    "playerID": "0000003934",
+    "name": "Domingo Guzman",
+    "nameFirst": "Domingo",
+    "nameLast": "Guzman",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "92",
+    "born": "1975-04-05",
+    "debut": "2001-05-27",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Domingo Guzman",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782198643473692/S0000003934.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Domingo Guzman",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449615509640972"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000003934",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 25,
+        "PitchStarting": 9,
+        "PitchCloser": 16,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 8,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 93.0,
+        "Whip": 1.258,
+        "Era": 3.387,
+        "PlateAppearances": 387,
+        "PitchCnt": 1418,
+        "HittingCnt": 87,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 30,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 8,
+        "StrikeOutCnt": 58,
+        "WildPitchCnt": 6,
+        "BalkCnt": 0,
+        "RunCnt": 45,
+        "EarnedRunCnt": 35,
+        "GroundOut": 139,
+        "FlyOut": 65,
+        "Goao": 2.1384,
+        "SacrificeHitCnt": 12,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2604,
+        "Bbk": 0.655,
+        "K9": 5.612,
+        "B9": 2.903,
+        "H9": 8.419
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Domingo Guzman",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446455719785006"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000003934",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 28,
+        "PutoutCnt": 5,
+        "AssistCnt": 21,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9285,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2001": [
+          {
+            "SId": {
+              "Value": "0M015161150105769769"
+            },
+            "Cdt": "2022-01-15T04:28:35",
+            "Mdt": "2022-01-15T04:28:35",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003934",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 296,
+            "PitchCnt": 1022,
+            "StrikeCnt": 654,
+            "BallCnt": 368,
+            "HittingCnt": 65,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 12,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 16,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 6,
+            "StrikeOutCnt": 43,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 115,
+            "FlyOuts": 51,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.25,
+            "Whip": null,
+            "Goao": 2.2549
+          },
+          {
+            "SId": {
+              "Value": "0M015161155477154273"
+            },
+            "Cdt": "2022-01-15T04:28:35",
+            "Mdt": "2022-01-15T04:28:35",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003934",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 91,
+            "PitchCnt": 395,
+            "StrikeCnt": 236,
+            "BallCnt": 159,
+            "HittingCnt": 22,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2972,
+            "Whip": null,
+            "Goao": 1.7142
+          }
+        ]
+      }
+    }
+  }
+}

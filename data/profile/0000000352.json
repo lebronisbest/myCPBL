@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000352",
+  "collectedAt": "2025-11-14 09:17:22",
+  "profile": {
+    "playerID": "0000000352",
+    "name": "Gabriel Hernandez",
+    "nameFirst": "Gabriel",
+    "nameLast": "Hernandez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "98",
+    "born": "1986-05-21",
+    "debut": "2015-05-20",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gabriel Hernandez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gabriel Hernandez",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640327459706704"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000352",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "PitchStarting": 13,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 4,
+        "SaveOK": 3,
+        "SaveFail": 1,
+        "ReliefPointCnt": 2,
+        "InningPitched": 88.2,
+        "Whip": 1.477,
+        "Era": 4.669,
+        "PlateAppearances": 396,
+        "PitchCnt": 1436,
+        "HittingCnt": 109,
+        "HomeRunCnt": 11,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 7,
+        "StrikeOutCnt": 62,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 57,
+        "EarnedRunCnt": 46,
+        "GroundOut": 95,
+        "FlyOut": 101,
+        "Goao": 0.9405,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3011,
+        "Bbk": 0.467,
+        "K9": 6.293,
+        "B9": 2.233,
+        "H9": 11.063
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "Gabriel Hernandez",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325641072011105183"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000352",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 25,
+        "PutoutCnt": 8,
+        "AssistCnt": 16,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.96,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003539",
+  "collectedAt": "2025-11-12 08:21:53",
+  "profile": {
+    "playerID": "0000003539",
+    "name": "YANG Lung Hua",
+    "nameFirst": "Lung Hua",
+    "nameLast": "YANG",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "74",
+    "born": "1988-07-31",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YANG Lung Hua",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YANG Lung Hua",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640505917090559"
+        },
+        "Cdt": "2024-11-20T17:47:29",
+        "Mdt": "2024-11-20T17:47:29",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003539",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 56,
+        "PlateAppearances": 201,
+        "HitCnt": 172,
+        "RunBattedINCnt": 24,
+        "ScoreCnt": 23,
+        "HittingCnt": 42,
+        "OneBaseHitCnt": 33,
+        "TwoBaseHitCnt": 7,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 1,
+        "TotalBases": 54,
+        "StrikeOutCnt": 34,
+        "StealBaseOKCnt": 6,
+        "Obp": 0.3316,
+        "Slg": 0.3139,
+        "Avg": 0.2441,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 19,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 3,
+        "GroundOut": 56,
+        "FlyOut": 46,
+        "Goao": 1.2173,
+        "Ops": 0.646,
+        "SB": 0.6666,
+        "TA": 0.6102,
+        "Ssa": 438.186,
+        "Xbh": 9,
+        "Bbk": 0.676
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "YANG Lung Hua",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641190167233682"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003539",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 55,
+        "DefendStationName": "OF",
+        "DefendCnt": 128,
+        "PutoutCnt": 115,
+        "AssistCnt": 8,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9609,
+        "TotalYearGames": 55
+      }
+    ]
+  },
+  "splits": {}
+}

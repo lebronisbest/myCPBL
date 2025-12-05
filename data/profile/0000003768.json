@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003768",
+  "collectedAt": "2025-11-14 09:19:23",
+  "profile": {
+    "playerID": "0000003768",
+    "name": "Ervin Rivera",
+    "nameFirst": "Ervin",
+    "nameLast": "Rivera",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "82",
+    "born": "1966-11-22",
+    "debut": "1990-03-23",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ervin Rivera",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ervin Rivera",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449520587446584"
+        },
+        "Cdt": "2021-08-02T12:29:12",
+        "Mdt": "2021-08-02T12:29:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000003768",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 21,
+        "PitchStarting": 10,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 72.1,
+        "Whip": 1.548,
+        "Era": 3.608,
+        "PlateAppearances": 328,
+        "PitchCnt": 1140,
+        "HittingCnt": 88,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 51,
+        "EarnedRunCnt": 29,
+        "GroundOut": 126,
+        "FlyOut": 59,
+        "Goao": 2.1355,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2993,
+        "Bbk": 1.115,
+        "K9": 3.235,
+        "B9": 2.986,
+        "H9": 10.949
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Ervin Rivera",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446463554155703"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000003768",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.6666,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {}
+}

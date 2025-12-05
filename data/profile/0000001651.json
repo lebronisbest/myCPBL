@@ -1,0 +1,131 @@
+{
+  "playerID": "0000001651",
+  "collectedAt": "2025-11-14 01:10:35",
+  "profile": {
+    "playerID": "0000001651",
+    "name": "YU Chun Wei",
+    "nameFirst": "Chun Wei",
+    "nameLast": "YU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "86",
+    "born": "1992-03-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "YU Chun Wei",
+        "PersKindCode": "D",
+        "TeamAbbrName": "義大二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "YU Chun Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640343903820510"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000001651",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 65,
+        "TotalGames": 1,
+        "PitchStarting": 0,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.0,
+        "Whip": 1.5,
+        "Era": 0.0,
+        "PlateAppearances": 9,
+        "PitchCnt": 40,
+        "HittingCnt": 2,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 3,
+        "Goao": 0.3333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.5,
+        "K9": 9.0,
+        "B9": 4.5,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "義大二軍",
+        "Engname": "YU Chun Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641014309675633"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000001651",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 65,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

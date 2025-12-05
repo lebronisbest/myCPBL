@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003930",
+  "collectedAt": "2025-11-12 08:23:51",
+  "profile": {
+    "playerID": "0000003930",
+    "name": "CHUANG Min Che",
+    "nameFirst": "Min Che",
+    "nameLast": "CHUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "85",
+    "born": "1978-03-21",
+    "debut": "2001-05-27",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "CHUANG Min Che",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782198465625647/S0000003930.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHUANG Min Che",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449577795749069"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000003930",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 1.0,
+        "Whip": 5.0,
+        "Era": 18.0,
+        "PlateAppearances": 8,
+        "PitchCnt": 29,
+        "HittingCnt": 2,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 1,
+        "FlyOut": 2,
+        "Goao": 0.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 27.0,
+        "H9": 18.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "CHUANG Min Che",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446427790500709"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000003930",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2001": [
+          {
+            "SId": {
+              "Value": "0M015161019321433436"
+            },
+            "Cdt": "2022-01-15T04:28:21",
+            "Mdt": "2022-01-15T04:28:21",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003930",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 7,
+            "PitchCnt": 24,
+            "StrikeCnt": 7,
+            "BallCnt": 17,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.25,
+            "Whip": null,
+            "Goao": 0.5
+          },
+          {
+            "SId": {
+              "Value": "0M015161014693927959"
+            },
+            "Cdt": "2022-01-15T04:28:21",
+            "Mdt": "2022-01-15T04:28:21",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003930",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 1,
+            "PitchCnt": 6,
+            "StrikeCnt": 3,
+            "BallCnt": 3,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 1.0,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

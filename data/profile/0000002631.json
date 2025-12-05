@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002631",
+  "collectedAt": "2025-11-14 09:18:45",
+  "profile": {
+    "playerID": "0000002631",
+    "name": "Tinothy Kester",
+    "nameFirst": "Tinothy",
+    "nameLast": "Kester",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "90",
+    "born": "1971-12-01",
+    "debut": "2006-04-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Tinothy Kester",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Tinothy Kester",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640239349793674"
+        },
+        "Cdt": "2024-11-20T17:47:02",
+        "Mdt": "2024-11-20T17:47:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002631",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.2,
+        "Whip": 1.584,
+        "Era": 6.113,
+        "PlateAppearances": 80,
+        "PitchCnt": 261,
+        "HittingCnt": 24,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 27,
+        "FlyOut": 15,
+        "Goao": 1.8,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3287,
+        "Bbk": 0.4,
+        "K9": 5.094,
+        "B9": 2.037,
+        "H9": 12.226
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Tinothy Kester",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641415939332406"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002631",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

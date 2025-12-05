@@ -1,0 +1,132 @@
+{
+  "playerID": "0000005600",
+  "collectedAt": "2025-11-14 09:20:03",
+  "profile": {
+    "playerID": "0000005600",
+    "name": "Ricardo Pinto",
+    "nameFirst": "Ricardo",
+    "nameLast": "Pinto",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "88",
+    "born": "1994-01-20",
+    "debut": "2022-09-14",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0M256657767900252440/必贏多.jpg",
+    "imagePath": "photos\\0000005600.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ricardo Pinto",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0M256657767900252440/必贏多.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ricardo Pinto",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003396962326443640"
+        },
+        "Cdt": "2025-01-03T11:01:36",
+        "Mdt": "2025-01-03T11:01:36",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000005600",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 16.1,
+        "Whip": 1.959,
+        "Era": 6.061,
+        "PlateAppearances": 85,
+        "PitchCnt": 308,
+        "HittingCnt": 24,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 15,
+        "EarnedRunCnt": 11,
+        "GroundOut": 30,
+        "FlyOut": 10,
+        "Goao": 3.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.338,
+        "Bbk": 1.333,
+        "K9": 4.959,
+        "B9": 4.408,
+        "H9": 13.224
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Ricardo Pinto",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397140481115264"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000005600",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 5,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002520",
+  "collectedAt": "2025-11-12 08:15:50",
+  "profile": {
+    "playerID": "0000002520",
+    "name": "Jesus Hernandez",
+    "nameFirst": "Jesus",
+    "nameLast": "Hernandez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "86",
+    "born": "1971-05-26",
+    "debut": "1996-03-23",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jesus Hernandez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782042776984381/S0000002520.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jesus Hernandez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449462377788111"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000002520",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "PitchStarting": 7,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 49.0,
+        "Whip": 1.591,
+        "Era": 4.04,
+        "PlateAppearances": 224,
+        "PitchCnt": 873,
+        "HittingCnt": 54,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 34,
+        "WildPitchCnt": 3,
+        "BalkCnt": 2,
+        "RunCnt": 31,
+        "EarnedRunCnt": 22,
+        "GroundOut": 56,
+        "FlyOut": 53,
+        "Goao": 1.0566,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2812,
+        "Bbk": 0.794,
+        "K9": 6.244,
+        "B9": 4.408,
+        "H9": 9.918
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Jesus Hernandez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446108729713881"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000002520",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 3,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1996": [
+          {
+            "SId": {
+              "Value": "0M015208089794048248"
+            },
+            "Cdt": "2022-01-15T05:46:47",
+            "Mdt": "2022-01-15T05:46:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1996",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002520",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 172,
+            "PitchCnt": 679,
+            "StrikeCnt": 406,
+            "BallCnt": 273,
+            "HittingCnt": 40,
+            "HomeRunCnt": 4,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 18,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 27,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 42,
+            "FlyOuts": 42,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2721,
+            "Whip": null,
+            "Goao": 1.0
+          },
+          {
+            "SId": {
+              "Value": "0M015208084066422752"
+            },
+            "Cdt": "2022-01-15T05:46:47",
+            "Mdt": "2022-01-15T05:46:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1996",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002520",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 52,
+            "PitchCnt": 191,
+            "StrikeCnt": 117,
+            "BallCnt": 74,
+            "HittingCnt": 14,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 11,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3111,
+            "Whip": null,
+            "Goao": 1.2727
+          }
+        ]
+      }
+    }
+  }
+}

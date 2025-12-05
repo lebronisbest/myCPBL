@@ -1,0 +1,230 @@
+{
+  "playerID": "0000000463",
+  "collectedAt": "2025-11-12 08:29:55",
+  "profile": {},
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Brandley Arnsberg",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Brandley Arnsberg",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449414715193114"
+        },
+        "Cdt": "2021-08-02T12:29:01",
+        "Mdt": "2021-08-02T12:29:01",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000463",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 9,
+        "PitchStarting": 6,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 3,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.0,
+        "Whip": 1.34,
+        "Era": 2.659,
+        "PlateAppearances": 188,
+        "PitchCnt": 631,
+        "HittingCnt": 41,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 3,
+        "BalkCnt": 1,
+        "RunCnt": 21,
+        "EarnedRunCnt": 13,
+        "GroundOut": 69,
+        "FlyOut": 47,
+        "Goao": 1.468,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2484,
+        "Bbk": 1.583,
+        "K9": 2.454,
+        "B9": 3.681,
+        "H9": 8.386
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Brandley Arnsberg",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446027492326533"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000463",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 14,
+        "PutoutCnt": 3,
+        "AssistCnt": 9,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8571,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1994": [
+          {
+            "SId": {
+              "Value": "0M015218654210631378"
+            },
+            "Cdt": "2022-01-15T06:04:24",
+            "Mdt": "2022-01-15T06:04:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000463",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 132,
+            "PitchCnt": 434,
+            "StrikeCnt": 255,
+            "BallCnt": 179,
+            "HittingCnt": 25,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 51,
+            "FlyOuts": 35,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2173,
+            "Whip": null,
+            "Goao": 1.4571
+          },
+          {
+            "SId": {
+              "Value": "0M015218659582025882"
+            },
+            "Cdt": "2022-01-15T06:04:24",
+            "Mdt": "2022-01-15T06:04:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000463",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 56,
+            "PitchCnt": 193,
+            "StrikeCnt": 114,
+            "BallCnt": 79,
+            "HittingCnt": 16,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 18,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.32,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002538",
+  "collectedAt": "2025-11-12 08:15:54",
+  "profile": {
+    "playerID": "0000002538",
+    "name": "Ramon Manon",
+    "nameFirst": "Ramon",
+    "nameLast": "Manon",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "82",
+    "born": "1968-01-20",
+    "debut": "1994-03-20",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramon Manon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ramon Manon",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449555832285509"
+        },
+        "Cdt": "2021-08-02T12:29:15",
+        "Mdt": "2021-08-02T12:29:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000002538",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "PitchStarting": 0,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 9.0,
+        "Whip": 1.777,
+        "Era": 5.0,
+        "PlateAppearances": 44,
+        "PitchCnt": 148,
+        "HittingCnt": 12,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 5,
+        "GroundOut": 9,
+        "FlyOut": 14,
+        "Goao": 0.6428,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3243,
+        "Bbk": 0.8,
+        "K9": 5.0,
+        "B9": 4.0,
+        "H9": 12.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Ramon Manon",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446426977873737"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000002538",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1994": [
+          {
+            "SId": {
+              "Value": "0M015221590701621297"
+            },
+            "Cdt": "2022-01-15T06:09:18",
+            "Mdt": "2022-01-15T06:09:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002538",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 32,
+            "PitchCnt": 104,
+            "StrikeCnt": 62,
+            "BallCnt": 42,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 10,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3461,
+            "Whip": null,
+            "Goao": 0.6
+          },
+          {
+            "SId": {
+              "Value": "0M015221595073015711"
+            },
+            "Cdt": "2022-01-15T06:09:18",
+            "Mdt": "2022-01-15T06:09:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1994",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002538",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 12,
+            "PitchCnt": 44,
+            "StrikeCnt": 28,
+            "BallCnt": 16,
+            "HittingCnt": 3,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2727,
+            "Whip": null,
+            "Goao": 0.75
+          }
+        ]
+      }
+    }
+  }
+}

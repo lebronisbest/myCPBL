@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000179",
+  "collectedAt": "2025-11-14 09:17:02",
+  "profile": {
+    "playerID": "0000000179",
+    "name": "Lester Strater",
+    "nameFirst": "Lester",
+    "nameLast": "Strater",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "98",
+    "born": "1959-10-10",
+    "debut": "1995-03-16",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Lester Strater",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Lester Strater",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214449603808762360"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000179",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "PitchStarting": 18,
+        "PitchCloser": 4,
+        "CompleteGames": 4,
+        "ShoutOut": 2,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 12,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 112.2,
+        "Whip": 1.571,
+        "Era": 5.192,
+        "PlateAppearances": 501,
+        "PitchCnt": 1782,
+        "HittingCnt": 135,
+        "HomeRunCnt": 14,
+        "BasesONBallsCnt": 42,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 55,
+        "WildPitchCnt": 9,
+        "BalkCnt": 0,
+        "RunCnt": 77,
+        "EarnedRunCnt": 65,
+        "GroundOut": 178,
+        "FlyOut": 90,
+        "Goao": 1.9777,
+        "SacrificeHitCnt": 12,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3047,
+        "Bbk": 0.781,
+        "K9": 4.393,
+        "B9": 3.355,
+        "H9": 10.784
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Lester Strater",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214445940871701512"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000179",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 23,
+        "PutoutCnt": 4,
+        "AssistCnt": 18,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9565,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007299",
+  "collectedAt": "2025-11-12 08:25:31",
+  "profile": {
+    "playerID": "0000007299",
+    "name": "CHEN Ping Hong",
+    "nameFirst": "Ping Hong",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "00",
+    "height": "183",
+    "weight": "78",
+    "born": "2005-01-13",
+    "debut": "2024-10-08",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "CHEN Ping Hong",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0O282694019737772611/00陳品宏.png",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "CHEN Ping Hong",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397459250036043"
+        },
+        "Cdt": "2025-01-03T11:02:24",
+        "Mdt": "2025-01-03T11:02:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007299",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "PitchStarting": 0,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 0.2,
+        "Whip": 2.999,
+        "Era": 0.0,
+        "PlateAppearances": 5,
+        "PitchCnt": 22,
+        "HittingCnt": 1,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 1,
+        "Goao": 0.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3333,
+        "Bbk": 2.0,
+        "K9": 13.499,
+        "B9": 13.499,
+        "H9": 13.499
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "CHEN Ping Hong",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397162955120458"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007299",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2024": [
+          {
+            "SId": {
+              "Value": "0P003403073222445241"
+            },
+            "Cdt": "2025-01-03T11:11:47",
+            "Mdt": "2025-01-03T11:11:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007299",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 2,
+            "PitchCnt": 12,
+            "StrikeCnt": 8,
+            "BallCnt": 4,
+            "HittingCnt": 0,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.0,
+            "Whip": null,
+            "Goao": 0.0
+          },
+          {
+            "SId": {
+              "Value": "0P003403079128808782"
+            },
+            "Cdt": "2025-01-03T11:11:47",
+            "Mdt": "2025-01-03T11:11:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007299",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 3,
+            "PitchCnt": 10,
+            "StrikeCnt": 3,
+            "BallCnt": 7,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 0,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 1.0,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

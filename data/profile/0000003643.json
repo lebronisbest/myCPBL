@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003643",
+  "collectedAt": "2025-11-12 08:22:21",
+  "profile": {
+    "playerID": "0000003643",
+    "name": "HSU Tsai Chuan",
+    "nameFirst": "Tsai Chuan",
+    "nameLast": "HSU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "79",
+    "born": "1993-10-31",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "HSU Tsai Chuan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HSU Tsai Chuan",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640381704717506"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000003643",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 66,
+        "TotalGames": 8,
+        "PitchStarting": 0,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.0,
+        "Whip": 2.0,
+        "Era": 0.9,
+        "PlateAppearances": 49,
+        "PitchCnt": 212,
+        "HittingCnt": 11,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 1,
+        "EarnedRunCnt": 1,
+        "GroundOut": 9,
+        "FlyOut": 10,
+        "Goao": 0.9,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2972,
+        "Bbk": 1.375,
+        "K9": 7.2,
+        "B9": 8.1,
+        "H9": 9.9
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "HSU Tsai Chuan",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641130431019463"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000003643",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 66,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

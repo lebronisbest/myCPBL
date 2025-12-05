@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000108",
+  "collectedAt": "2025-11-12 08:31:36",
+  "profile": {
+    "playerID": "0000000108",
+    "name": "Humberto Sanchez",
+    "nameFirst": "Humberto",
+    "nameLast": "Sanchez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "200",
+    "weight": "122",
+    "born": "1983-05-28",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Humberto Sanchez",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/files/atts/0P114643983924741856/勝騎士.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Humberto Sanchez",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640293316454752"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000000108",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.0,
+        "Whip": 1.142,
+        "Era": 2.571,
+        "PlateAppearances": 58,
+        "PitchCnt": 209,
+        "HittingCnt": 11,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 4,
+        "GroundOut": 19,
+        "FlyOut": 11,
+        "Goao": 1.7272,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.22,
+        "Bbk": 0.7,
+        "K9": 6.428,
+        "B9": 3.214,
+        "H9": 7.071
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Humberto Sanchez",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641243712729193"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000000108",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

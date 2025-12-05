@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000194",
+  "collectedAt": "2025-11-12 08:31:56",
+  "profile": {
+    "playerID": "0000000194",
+    "name": "Byeong Sun Ryu",
+    "nameFirst": "Byeong",
+    "nameLast": "Sun Ryu",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "177",
+    "weight": "75",
+    "born": "1963-12-05",
+    "debut": "1995-04-01",
+    "nationality": "South Korea",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Byeong Sun Ryu",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Byeong Sun Ryu",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214434942252981132"
+        },
+        "Cdt": "2021-08-02T12:04:54",
+        "Mdt": "2021-08-02T12:04:54",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000194",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PlateAppearances": 20,
+        "HitCnt": 18,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 2,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 5,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1,
+        "Slg": 0.2777,
+        "Avg": 0.1111,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 7,
+        "Goao": 0.8571,
+        "Ops": 0.378,
+        "SB": 0.0,
+        "TA": 0.2777,
+        "Ssa": 151.111,
+        "Xbh": 1,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Byeong Sun Ryu",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446846852041132"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000194",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "C",
+        "DefendCnt": 32,
+        "PutoutCnt": 29,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 2,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 2,
+        "CSPct": 0.0,
+        "Fpct": 0.9687,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1995": [
+        {
+          "SId": {
+            "Value": "0M015216303008984958"
+          },
+          "Cdt": "2022-01-15T06:00:30",
+          "Mdt": "2022-01-15T06:00:30",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000194",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 15,
+          "HitCnt": 13,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 4,
+          "FlyOuts": 6,
+          "Slg": 0.3846,
+          "Obp": 0.1333,
+          "Avg": 0.1538,
+          "Ops": 0.518,
+          "Goao": 0.6666
+        },
+        {
+          "SId": {
+            "Value": "0M015216309370469472"
+          },
+          "Cdt": "2022-01-15T06:00:30",
+          "Mdt": "2022-01-15T06:00:30",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000194",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 2,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "playerID": "0000000812",
+  "collectedAt": "2025-11-12 08:36:39",
+  "profile": {
+    "playerID": "0000000812",
+    "name": "Osmani Estrada",
+    "nameFirst": "Osmani",
+    "nameLast": "Estrada",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "174",
+    "weight": "105",
+    "born": "1969-01-23",
+    "debut": "2003-06-08",
+    "nationality": "Cuba",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Osmani Estrada",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Osmani Estrada",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435044755906882"
+        },
+        "Cdt": "2021-08-02T12:05:04",
+        "Mdt": "2021-08-02T12:05:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000812",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 26,
+        "PlateAppearances": 99,
+        "HitCnt": 95,
+        "RunBattedINCnt": 8,
+        "ScoreCnt": 6,
+        "HittingCnt": 19,
+        "OneBaseHitCnt": 15,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 25,
+        "StrikeOutCnt": 13,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2323,
+        "Slg": 0.2631,
+        "Avg": 0.2,
+        "DoublePlayBatCnt": 7,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 44,
+        "FlyOut": 19,
+        "Goao": 2.3157,
+        "Ops": 0.495,
+        "SB": 1.0,
+        "TA": 0.3614,
+        "Ssa": 285.0,
+        "Xbh": 4,
+        "Bbk": 0.307
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Osmani Estrada",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446940724389993"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000812",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "DefendStationName": "3B",
+        "DefendCnt": 20,
+        "PutoutCnt": 5,
+        "AssistCnt": 15,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 24
+      },
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Osmani Estrada",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446104471642855"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000812",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "DefendStationName": "SS",
+        "DefendCnt": 44,
+        "PutoutCnt": 10,
+        "AssistCnt": 30,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 7,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 24
+      },
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Osmani Estrada",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446677689122300"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000812",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "2B",
+        "DefendCnt": 35,
+        "PutoutCnt": 10,
+        "AssistCnt": 22,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 7,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9142,
+        "TotalYearGames": 24
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2003": [
+        {
+          "SId": {
+            "Value": "0M015148189161372475"
+          },
+          "Cdt": "2022-01-15T04:06:57",
+          "Mdt": "2022-01-15T04:06:57",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000812",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 80,
+          "HitCnt": 77,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 15,
+          "OneBaseHitCnt": 12,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 18,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 11,
+          "GroundOuts": 35,
+          "FlyOuts": 16,
+          "Slg": 0.2337,
+          "Obp": 0.225,
+          "Avg": 0.1948,
+          "Ops": 0.459,
+          "Goao": 2.1875
+        },
+        {
+          "SId": {
+            "Value": "0M015148185433856989"
+          },
+          "Cdt": "2022-01-15T04:06:57",
+          "Mdt": "2022-01-15T04:06:57",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000812",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 19,
+          "HitCnt": 18,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 7,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 9,
+          "FlyOuts": 3,
+          "Slg": 0.3888,
+          "Obp": 0.2631,
+          "Avg": 0.2222,
+          "Ops": 0.652,
+          "Goao": 3.0
+        }
+      ]
+    }
+  }
+}

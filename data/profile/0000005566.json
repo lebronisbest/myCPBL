@@ -1,0 +1,25 @@
+{
+  "playerID": "0000005566",
+  "collectedAt": "2025-11-12 08:24:06",
+  "profile": {
+    "playerID": "0000005566",
+    "name": "HUANG Hung Yi",
+    "nameFirst": "Hung Yi",
+    "nameLast": "HUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "84",
+    "height": "183",
+    "weight": "80",
+    "born": "2001-04-06",
+    "debut": "2023-05-31",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

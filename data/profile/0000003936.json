@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003936",
+  "collectedAt": "2025-11-12 08:23:53",
+  "profile": {
+    "playerID": "0000003936",
+    "name": "Kohiyama Masahito",
+    "nameFirst": "Kohiyama",
+    "nameLast": "Masahito",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "85",
+    "born": "1969-05-07",
+    "debut": "2002-03-09",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kohiyama Masahito",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kohiyama Masahito",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449438589031701"
+        },
+        "Cdt": "2021-08-02T12:29:03",
+        "Mdt": "2021-08-02T12:29:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2002",
+        "Acnt": "0000003936",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 20,
+        "PitchStarting": 15,
+        "PitchCloser": 5,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 7,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 105.0,
+        "Whip": 1.295,
+        "Era": 3.771,
+        "PlateAppearances": 442,
+        "PitchCnt": 1649,
+        "HittingCnt": 92,
+        "HomeRunCnt": 11,
+        "BasesONBallsCnt": 44,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 102,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 51,
+        "EarnedRunCnt": 44,
+        "GroundOut": 91,
+        "FlyOut": 111,
+        "Goao": 0.8198,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2358,
+        "Bbk": 0.45,
+        "K9": 8.742,
+        "B9": 3.771,
+        "H9": 7.885
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Kohiyama Masahito",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446205921740920"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2002",
+        "Acnt": "0000003936",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 90,
+        "TotalGames": 20,
+        "DefendStationName": "P",
+        "DefendCnt": 19,
+        "PutoutCnt": 7,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 20
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2002": [
+          {
+            "SId": {
+              "Value": "0M015155199546872319"
+            },
+            "Cdt": "2022-01-15T04:18:38",
+            "Mdt": "2022-01-15T04:18:38",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2002",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003936",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 348,
+            "PitchCnt": 1265,
+            "StrikeCnt": 762,
+            "BallCnt": 503,
+            "HittingCnt": 66,
+            "HomeRunCnt": 8,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 36,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 83,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 67,
+            "FlyOuts": 95,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2156,
+            "Whip": null,
+            "Goao": 0.7052
+          },
+          {
+            "SId": {
+              "Value": "0M015155194818267823"
+            },
+            "Cdt": "2022-01-15T04:18:38",
+            "Mdt": "2022-01-15T04:18:38",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2002",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003936",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 94,
+            "PitchCnt": 377,
+            "StrikeCnt": 221,
+            "BallCnt": 156,
+            "HittingCnt": 26,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 19,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 16,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3095,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

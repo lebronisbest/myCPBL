@@ -1,0 +1,249 @@
+{
+  "playerID": "0000002485",
+  "collectedAt": "2025-11-12 08:15:41",
+  "profile": {
+    "playerID": "0000002485",
+    "name": "Andres Santana",
+    "nameFirst": "Andres",
+    "nameLast": "Santana",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "88",
+    "born": "1968-05-02",
+    "debut": "1994-05-07",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Andres Santana",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Andres Santana",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435590683274910"
+        },
+        "Cdt": "2021-08-02T12:05:58",
+        "Mdt": "2021-08-02T12:05:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000002485",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "PlateAppearances": 54,
+        "HitCnt": 49,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 9,
+        "HittingCnt": 15,
+        "OneBaseHitCnt": 15,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 15,
+        "StrikeOutCnt": 4,
+        "StealBaseOKCnt": 3,
+        "Obp": 0.3461,
+        "Slg": 0.3061,
+        "Avg": 0.3061,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 28,
+        "FlyOut": 4,
+        "Goao": 7.0,
+        "Ops": 0.652,
+        "SB": 0.6,
+        "TA": 0.5526,
+        "Ssa": 331.122,
+        "Xbh": 0,
+        "Bbk": 0.75
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Andres Santana",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446673612648799"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000002485",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 14,
+        "DefendStationName": "2B",
+        "DefendCnt": 63,
+        "PutoutCnt": 25,
+        "AssistCnt": 31,
+        "ErrorCnt": 7,
+        "JoinDoublePlayCnt": 5,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 15
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Andres Santana",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446007708711028"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000002485",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 1,
+        "DefendStationName": "SS",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1994": [
+        {
+          "SId": {
+            "Value": "0M015221240246092855"
+          },
+          "Cdt": "2022-01-15T06:08:43",
+          "Mdt": "2022-01-15T06:08:43",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000002485",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 47,
+          "HitCnt": 42,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 13,
+          "OneBaseHitCnt": 13,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 13,
+          "SacrificeHitCnt": 2,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 25,
+          "FlyOuts": 4,
+          "Slg": 0.3095,
+          "Obp": 0.3555,
+          "Avg": 0.3095,
+          "Ops": 0.666,
+          "Goao": 6.25
+        },
+        {
+          "SId": {
+            "Value": "0M015221245518487369"
+          },
+          "Cdt": "2022-01-15T06:08:43",
+          "Mdt": "2022-01-15T06:08:43",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000002485",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 7,
+          "HitCnt": 7,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 3,
+          "FlyOuts": 0,
+          "Slg": 0.2857,
+          "Obp": 0.2857,
+          "Avg": 0.2857,
+          "Ops": 0.572,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

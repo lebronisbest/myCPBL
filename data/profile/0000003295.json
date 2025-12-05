@@ -1,0 +1,313 @@
+{
+  "playerID": "0000003295",
+  "collectedAt": "2025-11-12 08:21:01",
+  "profile": {
+    "playerID": "0000003295",
+    "name": "TSAI Sen Fu",
+    "nameFirst": "Sen Fu",
+    "nameLast": "TSAI",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "25",
+    "height": "190",
+    "weight": "100",
+    "born": "1987-08-27",
+    "debut": "2013-03-24",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782120242995225/S0000003295.jpg",
+    "imagePath": "photos\\0000003295.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "TSAI Sen Fu",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/files/atts/0L087782120242995225/S0000003295.jpg",
+        "IsAvgQualify": null,
+        "Engname": "TSAI Sen Fu",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640369010104440"
+        },
+        "Cdt": "2024-11-20T17:47:16",
+        "Mdt": "2024-11-20T17:47:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000003295",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "PlateAppearances": 49,
+        "HitCnt": 45,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 5,
+        "HittingCnt": 8,
+        "OneBaseHitCnt": 5,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 11,
+        "StrikeOutCnt": 10,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2244,
+        "Slg": 0.2444,
+        "Avg": 0.1777,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 11,
+        "FlyOut": 17,
+        "Goao": 0.647,
+        "Ops": 0.468,
+        "SB": 0.0,
+        "TA": 0.3684,
+        "Ssa": 208.777,
+        "Xbh": 3,
+        "Bbk": 0.3
+      }
+    ],
+    "D": [
+      {
+        "Name": "TSAI Sen Fu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "義大二軍",
+        "AcntImgPath": "/files/atts/0L087782120242995225/S0000003295.jpg",
+        "IsAvgQualify": null,
+        "Engname": "TSAI Sen Fu",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640384983547956"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000003295",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 60,
+        "TotalGames": 36,
+        "PlateAppearances": 126,
+        "HitCnt": 109,
+        "RunBattedINCnt": 18,
+        "ScoreCnt": 25,
+        "HittingCnt": 40,
+        "OneBaseHitCnt": 28,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 2,
+        "TotalBases": 58,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.4365,
+        "Slg": 0.5321,
+        "Avg": 0.3669,
+        "DoublePlayBatCnt": 5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 28,
+        "FlyOut": 29,
+        "Goao": 0.9655,
+        "Ops": 0.969,
+        "SB": 0.5,
+        "TA": 0.9866,
+        "Ssa": 554.972,
+        "Xbh": 12,
+        "Bbk": 1.071
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "TSAI Sen Fu",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640870099620661"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000003295",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 11,
+        "DefendStationName": "1B",
+        "DefendCnt": 59,
+        "PutoutCnt": 56,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.983,
+        "TotalYearGames": 11
+      }
+    ],
+    "D": [
+      {
+        "TeamAbbrName": "義大二軍",
+        "Engname": "TSAI Sen Fu",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641357990725269"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000003295",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 60,
+        "TotalGames": 13,
+        "DefendStationName": "1B",
+        "DefendCnt": 92,
+        "PutoutCnt": 83,
+        "AssistCnt": 9,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 15,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2013": [
+        {
+          "SId": {
+            "Value": "0O325732019613259368"
+          },
+          "Cdt": "2024-11-20T20:20:00",
+          "Mdt": "2024-11-20T20:20:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2013",
+          "KindCode": "A",
+          "HitterAcnt": "0000003295",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 39,
+          "HitCnt": 36,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 7,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 9,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 7,
+          "GroundOuts": 10,
+          "FlyOuts": 13,
+          "Slg": 0.25,
+          "Obp": 0.2307,
+          "Avg": 0.1944,
+          "Ops": 0.481,
+          "Goao": 0.7692
+        },
+        {
+          "SId": {
+            "Value": "0O325732019257128385"
+          },
+          "Cdt": "2024-11-20T20:20:00",
+          "Mdt": "2024-11-20T20:20:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2013",
+          "KindCode": "A",
+          "HitterAcnt": "0000003295",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 10,
+          "HitCnt": 9,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 1,
+          "FlyOuts": 4,
+          "Slg": 0.2222,
+          "Obp": 0.2,
+          "Avg": 0.1111,
+          "Ops": 0.422,
+          "Goao": 0.25
+        }
+      ]
+    }
+  }
+}

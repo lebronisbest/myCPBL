@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007563",
+  "collectedAt": "2025-11-12 08:25:37",
+  "profile": {
+    "playerID": "0000007563",
+    "name": "NINOMIYA Isaki",
+    "nameFirst": "Isaki",
+    "nameLast": "NINOMIYA",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "37",
+    "height": "186",
+    "weight": "90",
+    "born": "1998-10-20",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "NINOMIYA Isaki",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0P114639875527955981/二宮衣沙貴.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "NINOMIYA Isaki",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702321605740096"
+        },
+        "Cdt": "2025-09-27T19:30:32",
+        "Mdt": "2025-09-27T19:30:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007563",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 9,
+        "PitchStarting": 8,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 31.2,
+        "Whip": 1.768,
+        "Era": 5.684,
+        "PlateAppearances": 150,
+        "PitchCnt": 606,
+        "HittingCnt": 40,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 22,
+        "EarnedRunCnt": 20,
+        "GroundOut": 32,
+        "FlyOut": 34,
+        "Goao": 0.9411,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3076,
+        "Bbk": 0.571,
+        "K9": 7.957,
+        "B9": 4.547,
+        "H9": 11.368
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "NINOMIYA Isaki",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702337419532850"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007563",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 2,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

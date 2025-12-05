@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003975",
+  "collectedAt": "2025-11-14 09:19:50",
+  "profile": {
+    "playerID": "0000003975",
+    "name": "Bradley Purcell",
+    "nameFirst": "Bradley",
+    "nameLast": "Purcell",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "102",
+    "born": "1980-05-13",
+    "debut": "2005-05-03",
+    "nationality": "Australia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Bradley Purcell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Bradley Purcell",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640410618425368"
+        },
+        "Cdt": "2024-11-20T17:47:21",
+        "Mdt": "2024-11-20T17:47:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003975",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PitchStarting": 6,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 27.2,
+        "Whip": 1.518,
+        "Era": 3.903,
+        "PlateAppearances": 123,
+        "PitchCnt": 441,
+        "HittingCnt": 28,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 31,
+        "FlyOut": 36,
+        "Goao": 0.8611,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2745,
+        "Bbk": 1.153,
+        "K9": 4.228,
+        "B9": 4.554,
+        "H9": 9.108
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Bradley Purcell",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641418091966012"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003975",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 0,
+        "AssistCnt": 6,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8571,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

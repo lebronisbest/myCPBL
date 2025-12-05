@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003816",
+  "collectedAt": "2025-11-12 08:23:22",
+  "profile": {
+    "playerID": "0000003816",
+    "name": "Dario Torres",
+    "nameFirst": "Dario",
+    "nameLast": "Torres",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "105",
+    "born": "1970-05-31",
+    "debut": "1998-02-28",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Dario Torres",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Dario Torres",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449600706111647"
+        },
+        "Cdt": "2021-08-02T12:29:19",
+        "Mdt": "2021-08-02T12:29:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003816",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 3.0,
+        "Whip": 4.0,
+        "Era": 21.0,
+        "PlateAppearances": 21,
+        "PitchCnt": 88,
+        "HittingCnt": 8,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 7,
+        "GroundOut": 6,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.5,
+        "Bbk": 1.333,
+        "K9": 9.0,
+        "B9": 12.0,
+        "H9": 24.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Dario Torres",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214445984138673344"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003816",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.6666,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015182218735434656"
+            },
+            "Cdt": "2022-01-15T05:03:41",
+            "Mdt": "2022-01-15T05:03:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003816",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 15,
+            "PitchCnt": 60,
+            "StrikeCnt": 31,
+            "BallCnt": 29,
+            "HittingCnt": 5,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4545,
+            "Whip": null,
+            "Goao": 0.0
+          },
+          {
+            "SId": {
+              "Value": "0M015182213007928160"
+            },
+            "Cdt": "2022-01-15T05:03:41",
+            "Mdt": "2022-01-15T05:03:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003816",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 6,
+            "PitchCnt": 28,
+            "StrikeCnt": 16,
+            "BallCnt": 12,
+            "HittingCnt": 3,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.6,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002628",
+  "collectedAt": "2025-11-12 08:16:19",
+  "profile": {
+    "playerID": "0000002628",
+    "name": "Arismendy Cuello",
+    "nameFirst": "Arismendy",
+    "nameLast": "Cuello",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "84",
+    "born": "1976-12-22",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

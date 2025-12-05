@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000537",
+  "collectedAt": "2025-11-14 09:17:40",
+  "profile": {
+    "playerID": "0000000537",
+    "name": "Baltazar Mesa",
+    "nameFirst": "Baltazar",
+    "nameLast": "Mesa",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "194",
+    "weight": "102",
+    "born": "1972-11-09",
+    "debut": "1999-05-30",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781943184439318/S0000000537.jpg",
+    "imagePath": "photos\\0000000537.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Baltazar Mesa",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781943184439318/S0000000537.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Baltazar Mesa",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449463455536166"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000537",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 8,
+        "PitchStarting": 0,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.1,
+        "Whip": 2.032,
+        "Era": 5.225,
+        "PlateAppearances": 51,
+        "PitchCnt": 166,
+        "HittingCnt": 14,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 8,
+        "FlyOut": 13,
+        "Goao": 0.6153,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3333,
+        "Bbk": 1.0,
+        "K9": 6.967,
+        "B9": 6.096,
+        "H9": 12.193
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Baltazar Mesa",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446401808934247"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000537",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

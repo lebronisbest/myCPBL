@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000174",
+  "collectedAt": "2025-11-12 08:29:52",
+  "profile": {
+    "playerID": "0000000174",
+    "name": "Katsuhiro Kaneko",
+    "nameFirst": "Katsuhiro",
+    "nameLast": "Kaneko",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "80",
+    "born": "1971-08-04",
+    "debut": "1995-03-19",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000174.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Katsuhiro Kaneko",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Katsuhiro Kaneko",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214435432225626578"
+        },
+        "Cdt": "2021-08-02T12:05:42",
+        "Mdt": "2021-08-02T12:05:42",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000174",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PlateAppearances": 4,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 4,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Katsuhiro Kaneko",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446480863548334"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000174",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "OF",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1995": [
+        {
+          "SId": {
+            "Value": "0M015215863441990638"
+          },
+          "Cdt": "2022-01-15T05:59:45",
+          "Mdt": "2022-01-15T05:59:45",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000174",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 3,
+          "HitCnt": 3,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 3,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        },
+        {
+          "SId": {
+            "Value": "0M015215868713374142"
+          },
+          "Cdt": "2022-01-15T05:59:45",
+          "Mdt": "2022-01-15T05:59:45",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000000174",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

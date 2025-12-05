@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003568",
+  "collectedAt": "2025-11-12 08:22:01",
+  "profile": {
+    "playerID": "0000003568",
+    "name": "CHEN Cheng Lung",
+    "nameFirst": "Cheng Lung",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "171",
+    "weight": "80",
+    "born": "1988-10-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003773",
+  "collectedAt": "2025-11-12 08:23:11",
+  "profile": {
+    "playerID": "0000003773",
+    "name": "Terry Rosenkranz",
+    "nameFirst": "Terry",
+    "nameLast": "Rosenkranz",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1970-11-05",
+    "debut": "1999-03-30",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Terry Rosenkranz",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782166425869010/S0000003773.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Terry Rosenkranz",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449567768207930"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003773",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.0,
+        "Whip": 2.333,
+        "Era": 5.25,
+        "PlateAppearances": 66,
+        "PitchCnt": 267,
+        "HittingCnt": 20,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 7,
+        "GroundOut": 16,
+        "FlyOut": 13,
+        "Goao": 1.2307,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3571,
+        "Bbk": 0.888,
+        "K9": 6.75,
+        "B9": 6.0,
+        "H9": 15.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Terry Rosenkranz",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446024011417046"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003773",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015170549705897072"
+            },
+            "Cdt": "2022-01-15T04:44:14",
+            "Mdt": "2022-01-15T04:44:14",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003773",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 55,
+            "PitchCnt": 220,
+            "StrikeCnt": 122,
+            "BallCnt": 98,
+            "HittingCnt": 16,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3478,
+            "Whip": null,
+            "Goao": 1.0
+          },
+          {
+            "SId": {
+              "Value": "0M015170544077272586"
+            },
+            "Cdt": "2022-01-15T04:44:14",
+            "Mdt": "2022-01-15T04:44:14",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003773",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 11,
+            "PitchCnt": 44,
+            "StrikeCnt": 27,
+            "BallCnt": 17,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 0,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4,
+            "Whip": null,
+            "Goao": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

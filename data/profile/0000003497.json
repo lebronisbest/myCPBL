@@ -1,0 +1,87 @@
+{
+  "playerID": "0000003497",
+  "collectedAt": "2025-11-12 08:21:42",
+  "profile": {
+    "playerID": "0000003497",
+    "name": "CHANG Shuo",
+    "nameFirst": "Shuo",
+    "nameLast": "CHANG",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "70",
+    "born": "1990-04-13",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHANG Shuo",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHANG Shuo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640344898512722"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003497",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 54,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 1,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

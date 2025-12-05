@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002606",
+  "collectedAt": "2025-11-12 08:16:13",
+  "profile": {
+    "playerID": "0000002606",
+    "name": "Benjamin Sampson",
+    "nameFirst": "Benjamin",
+    "nameLast": "Sampson",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "90",
+    "born": "1976-04-27",
+    "debut": "2004-05-14",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Benjamin Sampson",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Benjamin Sampson",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449349551950743"
+        },
+        "Cdt": "2021-08-02T12:28:53",
+        "Mdt": "2021-08-02T12:28:53",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000002606",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 21.0,
+        "Whip": 1.19,
+        "Era": 1.285,
+        "PlateAppearances": 83,
+        "PitchCnt": 335,
+        "HittingCnt": 18,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 3,
+        "GroundOut": 24,
+        "FlyOut": 18,
+        "Goao": 1.3333,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.533,
+        "K9": 6.428,
+        "B9": 3.0,
+        "H9": 7.714
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Benjamin Sampson",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446090048037271"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000002606",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 1,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2004": [
+          {
+            "SId": {
+              "Value": "0M015136130993992220"
+            },
+            "Cdt": "2022-01-15T03:46:52",
+            "Mdt": "2022-01-15T03:46:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002606",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 72,
+            "PitchCnt": 285,
+            "StrikeCnt": 166,
+            "BallCnt": 119,
+            "HittingCnt": 17,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 21,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2741,
+            "Whip": null,
+            "Goao": 1.4
+          },
+          {
+            "SId": {
+              "Value": "0M015136135266387734"
+            },
+            "Cdt": "2022-01-15T03:46:52",
+            "Mdt": "2022-01-15T03:46:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002606",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 11,
+            "PitchCnt": 44,
+            "StrikeCnt": 27,
+            "BallCnt": 17,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

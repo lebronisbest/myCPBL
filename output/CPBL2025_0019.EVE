@@ -1,0 +1,134 @@
+id,WCH202501010
+version,2
+info,visteam,FGU
+info,hometeam,WCH
+info,site,TPE01
+info,date,2025/01/01
+info,number,0
+info,gametype,regular
+info,starttime,6:35PM
+info,daynight,night
+info,innings,9
+info,tiebreaker,0
+info,usedh,true
+info,umphome,(none)
+info,ump1b,(none)
+info,ump2b,(none)
+info,ump3b,(none)
+info,howscored,unknown
+info,pitches,pitches
+info,temp,0
+info,winddir,unknown
+info,windspeed,-1
+info,fieldcond,unknown
+info,precip,unknown
+info,sky,unknown
+info,timeofgame,0
+info,attendance,0
+start,chiuc531,"CHIU Chih Cheng",0,1,8
+start,suxxc474,"SU Chih Chieh",0,2,3
+start,chenc804,"CHEN Chieh Hsien",0,3,10
+start,linxa275,"LIN An Ko",0,4,9
+start,panxc707,"PAN Chieh Kai",0,5,5
+start,chens268,"CHEN Sheng Ping ",0,6,6
+start,linxd606,"LIN Dai An",0,7,2
+start,chenc289,"CHEN Chung Ting",0,8,4
+start,chuxc522,"Chu Chia En",0,9,7
+start,linxs848,"Lin Shao En",0,0,1
+start,chanc183,"CHANG Chih Hao",1,1,9
+start,sungc225,"SUNG Cheng Jui",1,2,8
+start,wangw929,"WANG Wei Chen",1,3,10
+start,hsuxc119,"HSU Chi Hung",1,4,3
+start,wangc307,"WANG Cheng Shun",1,5,5
+start,chiak636,"CHIANG Kun Yu",1,6,6
+start,chant297,"CHAN Tzu Hsien",1,7,7
+start,yueht291,"YUEH Tung Hua",1,8,4
+start,kaoxy285,"KAO Yu Chieh",1,9,2
+start,luxxm874,"LU Meng Yang",1,0,1
+play,1,0,chiuc531,12,BCCS,K
+play,1,0,suxxc474,32,BCBBFC,7/F
+play,1,0,chenc804,42,CFBBBB,W
+play,1,0,linxa275,02,CFS,K
+play,1,1,chanc183,12,CFBC,9/F
+play,1,1,sungc225,12,CBC,S
+play,1,1,wangw929,12,BCSFC,FC/G.1X2
+play,1,1,hsuxc119,02,CCC,8/F
+play,2,0,panxc707,32,BCFBBC,43/G
+play,2,0,chens268,21,BBC,S6
+play,2,0,linxd606,32,BBBCC,43/G
+play,2,0,chenc289,22,BCCFFBC,S8.2-H;1-2
+play,2,0,chuxc522,,CS,K
+play,2,0,chuxc522,22,CSBBC,D8.2-H
+play,2,0,chiuc531,02,CSFS,K
+play,2,1,wangc307,42,BBCCFBFB,W
+play,2,1,chant297,02,CCC,S8.2-H;1-2
+play,2,1,yueht291,01,F,8/F
+play,2,1,kaoxy285,22,BBCC,S8.1-2;2-3
+play,2,1,chanc183,02,SC,D9.1-H;3-H;2-H
+play,2,1,sungc225,42,BFBBFB,W
+play,2,1,wangw929,11,BC,8/F
+play,3,0,suxxc474,12,CFBF,5/P
+play,3,0,chenc804,11,BC,8/F
+play,3,0,linxa275,02,CC,HR
+play,3,0,panxc707,01,C,3/G
+play,3,1,hsuxc119,32,CFFBBFBFS,K
+play,3,1,wangc307,42,BBCBSB,W
+play,3,1,chiak636,01,C,FC/G.1X2
+play,4,0,chens268,42,BBFBFB,W
+play,4,0,chenc289,11,BC,7/F
+play,4,0,chuxc522,11,BC,8/F
+sub,yaoxc282,"YAO Chieh Hung",0,0,1
+play,4,1,chant297,01,C,6/P
+play,4,1,yueht291,21,BBC,7/F
+play,4,1,kaoxy285,22,FSFBBFC,9/F
+play,5,0,chiuc531,22,CCBBC,T8
+play,5,0,suxxc474,02,FSC,5/P
+play,5,0,chenc804,02,CC,13/G
+play,5,0,linxa275,40,BBBB,W
+play,5,0,panxc707,12,CBC,53/G
+play,5,1,chanc183,12,CSFBFS,K
+play,5,1,sungc225,02,CFS,K
+play,5,1,wangw929,32,BCBBFC,D9
+play,5,1,hsuxc119,11,BC,D9.2-H
+play,5,1,wangc307,12,CBSC,S8.1-H;2-H
+play,5,1,chiak636,22,FFBBC,S7.1-H;2-H
+sub,chenh771,"CHEN Hu",1,0,1
+play,6,0,chens268,12,CBF,2/P
+play,6,0,linxd606,11,BC,53/G
+play,6,0,chenc289,32,BCCBBFS,K
+sub,liuxh637,"LIU Hsuan Ta",0,0,1
+play,6,1,chant297,12,SCBC,9/F
+play,6,1,yueht291,21,BBC,9/F
+play,6,1,kaoxy285,02,CC,53/G
+sub,tsaic778,"TSAI Chi Che",1,0,1
+play,7,0,chuxc522,42,BFBSBB,W
+play,7,0,chiuc531,11,BC,8/F
+play,7,0,suxxc474,12,BFC,S9.1-2
+play,7,0,chenc804,02,CC,7/F
+play,7,0,linxa275,32,BCBBC,S.1-3;2-3
+play,7,0,panxc707,01,C,53/G
+sub,linxt695,"LIN Tzu Wei",0,0,1
+play,7,1,chanc183,22,CCBBFC,8/F
+play,7,1,sungc225,12,FSBS,K
+play,7,1,wangw929,22,CBCBC,FC/G.1X2
+sub,leexc331,"LEE Chen Chang",1,0,1
+play,8,0,chens268,40,BBBB,W
+play,8,0,linxd606,32,BBBCCC,S7.1-3;2-3
+sub,linxt223,"LIN Tzu Hao",0,8,11
+play,8,0,linxt223,22,SBFFBC,HR.3-H;1-H
+play,8,0,chuxc522,02,CFFS,K
+play,8,0,chiuc531,12,CFBS,K
+play,8,0,suxxc474,12,CFBS,K
+sub,linxt339,"LIN Tzu Chieh",0,2,4
+sub,linxt223,"LIN Tzu Hao",0,8,3
+sub,huanc303,"HUANG Chun Yen",0,0,1
+play,8,1,hsuxc119,02,CCC,43/G
+play,8,1,wangc307,41,BBBCB,W
+play,8,1,chiak636,21,BBC,43/G
+play,8,1,chant297,02,CC,S9.1-H;2-H
+play,8,1,yueht291,22,CBBSC,K
+sub,wuxxl276,"WU Li Chen",1,0,1
+play,9,0,chenc804,40,BBBB,W
+play,9,0,linxa275,22,FBFBFS,K
+play,9,0,panxc707,01,C,6/F
+play,9,0,chens268,22,BBSC,43/G

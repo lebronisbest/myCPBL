@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000393",
+  "collectedAt": "2025-11-14 09:17:27",
+  "profile": {
+    "playerID": "0000000393",
+    "name": "Francisco Rosa",
+    "nameFirst": "Francisco",
+    "nameLast": "Rosa",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "179",
+    "weight": "84",
+    "born": "1966-03-03",
+    "debut": "1994-03-20",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Francisco Rosa",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Francisco Rosa",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449714838576039"
+        },
+        "Cdt": "2021-08-02T12:29:31",
+        "Mdt": "2021-08-02T12:29:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000393",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "PitchStarting": 7,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 42.1,
+        "Whip": 1.44,
+        "Era": 3.826,
+        "PlateAppearances": 182,
+        "PitchCnt": 709,
+        "HittingCnt": 37,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 18,
+        "GroundOut": 40,
+        "FlyOut": 53,
+        "Goao": 0.7547,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2402,
+        "Bbk": 0.925,
+        "K9": 5.74,
+        "B9": 5.102,
+        "H9": 7.866
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Francisco Rosa",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446087084488975"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000393",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

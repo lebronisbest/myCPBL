@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003534",
+  "collectedAt": "2025-11-12 08:21:53",
+  "profile": {
+    "playerID": "0000003534",
+    "name": "CHEN Ching Wei",
+    "nameFirst": "Ching Wei",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "80",
+    "born": "1988-10-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

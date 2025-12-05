@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003987",
+  "collectedAt": "2025-11-12 08:24:05",
+  "profile": {
+    "playerID": "0000003987",
+    "name": "Demond Smith",
+    "nameFirst": "Demond",
+    "nameLast": "Smith",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "75",
+    "born": "1972-07-11",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

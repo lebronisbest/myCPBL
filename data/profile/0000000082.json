@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000082",
+  "collectedAt": "2025-11-12 08:11:54",
+  "profile": {
+    "playerID": "0000000082",
+    "name": "LIN Che Hsiung",
+    "nameFirst": "Che Hsiung",
+    "nameLast": "LIN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "99",
+    "height": "172",
+    "weight": "78",
+    "born": "1982-10-08",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

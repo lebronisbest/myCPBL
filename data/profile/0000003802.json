@@ -1,0 +1,283 @@
+{
+  "playerID": "0000003802",
+  "collectedAt": "2025-11-12 08:23:18",
+  "profile": {
+    "playerID": "0000003802",
+    "name": "Emison Soto",
+    "nameFirst": "Emison",
+    "nameLast": "Soto",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1971-08-03",
+    "debut": "1997-03-05",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003802.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Emison Soto",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Emison Soto",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435583546467338"
+        },
+        "Cdt": "2021-08-02T12:05:58",
+        "Mdt": "2021-08-02T12:05:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003802",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 59,
+        "PlateAppearances": 190,
+        "HitCnt": 155,
+        "RunBattedINCnt": 23,
+        "ScoreCnt": 30,
+        "HittingCnt": 49,
+        "OneBaseHitCnt": 25,
+        "TwoBaseHitCnt": 17,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 7,
+        "TotalBases": 87,
+        "StrikeOutCnt": 37,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.413,
+        "Slg": 0.5612,
+        "Avg": 0.3161,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 5,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 33,
+        "FlyOut": 44,
+        "Goao": 0.75,
+        "Ops": 0.974,
+        "SB": 0.3333,
+        "TA": 1.0636,
+        "Ssa": 658.129,
+        "Xbh": 24,
+        "Bbk": 0.729
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Emison Soto",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446736560301830"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003802",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 50,
+        "DefendStationName": "OF",
+        "DefendCnt": 49,
+        "PutoutCnt": 39,
+        "AssistCnt": 6,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9183,
+        "TotalYearGames": 56
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Emison Soto",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446797302295605"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003802",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 7,
+        "DefendStationName": "C",
+        "DefendCnt": 32,
+        "PutoutCnt": 27,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 1,
+        "CaughtStealingCnt": 2,
+        "StealCnt": 1,
+        "CSPct": 0.6666,
+        "Fpct": 1.0,
+        "TotalYearGames": 56
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Emison Soto",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214445896515691444"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003802",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 5,
+        "DefendStationName": "1B",
+        "DefendCnt": 61,
+        "PutoutCnt": 61,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 56
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015193298348710049"
+          },
+          "Cdt": "2022-01-15T05:22:08",
+          "Mdt": "2022-01-15T05:22:08",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003802",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 178,
+          "HitCnt": 146,
+          "RunBattedINCnt": 22,
+          "HittingCnt": 47,
+          "OneBaseHitCnt": 24,
+          "TwoBaseHitCnt": 16,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 7,
+          "TotalBases": 84,
+          "SacrificeHitCnt": 5,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 21,
+          "IntentionalBasesONBallsCnt": 2,
+          "HitBYPitchCnt": 5,
+          "StrikeOutCnt": 34,
+          "GroundOuts": 30,
+          "FlyOuts": 41,
+          "Slg": 0.5753,
+          "Obp": 0.4219,
+          "Avg": 0.3219,
+          "Ops": 0.997,
+          "Goao": 0.7317
+        },
+        {
+          "SId": {
+            "Value": "0M015193294610205552"
+          },
+          "Cdt": "2022-01-15T05:22:08",
+          "Mdt": "2022-01-15T05:22:08",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003802",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 12,
+          "HitCnt": 9,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 3,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 3,
+          "FlyOuts": 3,
+          "Slg": 0.3333,
+          "Obp": 0.2727,
+          "Avg": 0.2222,
+          "Ops": 0.606,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

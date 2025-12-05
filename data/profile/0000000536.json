@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000536",
+  "collectedAt": "2025-11-14 01:09:55",
+  "profile": {
+    "playerID": "0000000536",
+    "name": "Rafael Rivera",
+    "nameFirst": "Rafael",
+    "nameLast": "Rivera",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "88",
+    "born": "1975-12-13",
+    "debut": "1999-03-28",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Rafael Rivera",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781948812945804/S0000000536.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Rafael Rivera",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449441243094581"
+        },
+        "Cdt": "2021-08-02T12:29:04",
+        "Mdt": "2021-08-02T12:29:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000536",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.1,
+        "Whip": 1.615,
+        "Era": 10.384,
+        "PlateAppearances": 18,
+        "PitchCnt": 58,
+        "HittingCnt": 7,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 5,
+        "GroundOut": 5,
+        "FlyOut": 1,
+        "Goao": 5.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3888,
+        "Bbk": 0.0,
+        "K9": 10.384,
+        "B9": 0.0,
+        "H9": 14.538
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Rafael Rivera",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446409868078511"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000536",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

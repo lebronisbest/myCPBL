@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000056",
+  "collectedAt": "2025-11-14 09:16:43",
+  "profile": {
+    "playerID": "0000000056",
+    "name": "Wade Travis",
+    "nameFirst": "Wade",
+    "nameLast": "Travis",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "195",
+    "weight": "98",
+    "born": "1975-07-08",
+    "debut": "2005-04-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Wade Travis",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Wade Travis",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640262027207136"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000056",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "PitchStarting": 8,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 3,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 51.2,
+        "Whip": 1.432,
+        "Era": 3.483,
+        "PlateAppearances": 231,
+        "PitchCnt": 779,
+        "HittingCnt": 58,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 25,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 28,
+        "EarnedRunCnt": 20,
+        "GroundOut": 93,
+        "FlyOut": 33,
+        "Goao": 2.8181,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2843,
+        "Bbk": 0.88,
+        "K9": 4.354,
+        "B9": 2.787,
+        "H9": 10.103
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Wade Travis",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640984104370365"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000056",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 17,
+        "PutoutCnt": 4,
+        "AssistCnt": 12,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9411,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

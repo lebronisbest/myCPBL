@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000255",
+  "collectedAt": "2025-11-12 08:32:10",
+  "profile": {
+    "playerID": "0000000255",
+    "name": "WAN Chien Jung",
+    "nameFirst": "Chien Jung",
+    "nameLast": "WAN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "90",
+    "born": "1976-10-10",
+    "debut": "2001-05-09",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "WAN Chien Jung",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/files/atts/0L087781899369161622/S0000000255.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "WAN Chien Jung",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449488333888230"
+        },
+        "Cdt": "2021-08-02T12:29:08",
+        "Mdt": "2021-08-02T12:29:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000000255",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 5.1,
+        "Whip": 1.5,
+        "Era": 10.125,
+        "PlateAppearances": 23,
+        "PitchCnt": 50,
+        "HittingCnt": 7,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 9,
+        "FlyOut": 6,
+        "Goao": 1.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3181,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 1.687,
+        "H9": 11.812
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "WAN Chien Jung",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446194920385042"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000000255",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2001": [
+          {
+            "SId": {
+              "Value": "0M015159829913640286"
+            },
+            "Cdt": "2022-01-15T04:26:21",
+            "Mdt": "2022-01-15T04:26:21",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000255",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 15,
+            "PitchCnt": 31,
+            "StrikeCnt": 23,
+            "BallCnt": 8,
+            "HittingCnt": 4,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2666,
+            "Whip": null,
+            "Goao": 1.75
+          },
+          {
+            "SId": {
+              "Value": "0M015159824285034799"
+            },
+            "Cdt": "2022-01-15T04:26:21",
+            "Mdt": "2022-01-15T04:26:21",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000255",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 8,
+            "PitchCnt": 19,
+            "StrikeCnt": 10,
+            "BallCnt": 9,
+            "HittingCnt": 3,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 2,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4285,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001122",
+  "collectedAt": "2025-11-12 08:34:46",
+  "profile": {
+    "playerID": "0000001122",
+    "name": "CHEN Shun Sung",
+    "nameFirst": "Shun Sung",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "65",
+    "born": "1990-10-25",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

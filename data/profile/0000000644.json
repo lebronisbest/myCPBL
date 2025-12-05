@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000644",
+  "collectedAt": "2025-11-12 08:33:42",
+  "profile": {
+    "playerID": "0000000644",
+    "name": "Guillermo Mercedes",
+    "nameFirst": "Guillermo",
+    "nameLast": "Mercedes",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "181",
+    "weight": "85",
+    "born": "1974-01-17",
+    "debut": "1999-03-19",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000644.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Guillermo Mercedes",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Guillermo Mercedes",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435012921814932"
+        },
+        "Cdt": "2021-08-02T12:05:01",
+        "Mdt": "2021-08-02T12:05:01",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000644",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 81,
+        "PlateAppearances": 366,
+        "HitCnt": 331,
+        "RunBattedINCnt": 30,
+        "ScoreCnt": 41,
+        "HittingCnt": 92,
+        "OneBaseHitCnt": 77,
+        "TwoBaseHitCnt": 12,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 2,
+        "TotalBases": 112,
+        "StrikeOutCnt": 51,
+        "StealBaseOKCnt": 13,
+        "Obp": 0.3296,
+        "Slg": 0.3383,
+        "Avg": 0.2779,
+        "DoublePlayBatCnt": 6,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 20,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 6,
+        "StealBaseFailCnt": 5,
+        "GroundOut": 126,
+        "FlyOut": 71,
+        "Goao": 1.7746,
+        "Ops": 0.668,
+        "SB": 0.7222,
+        "TA": 0.608,
+        "Ssa": 579.945,
+        "Xbh": 15,
+        "Bbk": 0.509
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Guillermo Mercedes",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446066781435572"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000644",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 81,
+        "DefendStationName": "SS",
+        "DefendCnt": 455,
+        "PutoutCnt": 139,
+        "AssistCnt": 306,
+        "ErrorCnt": 10,
+        "JoinDoublePlayCnt": 57,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.978,
+        "TotalYearGames": 81
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015171971669394419"
+          },
+          "Cdt": "2022-01-15T04:46:36",
+          "Mdt": "2022-01-15T04:46:36",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000644",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 302,
+          "HitCnt": 275,
+          "RunBattedINCnt": 29,
+          "HittingCnt": 82,
+          "OneBaseHitCnt": 69,
+          "TwoBaseHitCnt": 10,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 2,
+          "TotalBases": 100,
+          "SacrificeHitCnt": 5,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 15,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 6,
+          "StrikeOutCnt": 34,
+          "GroundOuts": 102,
+          "FlyOuts": 63,
+          "Slg": 0.3636,
+          "Obp": 0.3468,
+          "Avg": 0.2981,
+          "Ops": 0.711,
+          "Goao": 1.619
+        },
+        {
+          "SId": {
+            "Value": "0M015171976931888923"
+          },
+          "Cdt": "2022-01-15T04:46:36",
+          "Mdt": "2022-01-15T04:46:36",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000644",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 64,
+          "HitCnt": 56,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 10,
+          "OneBaseHitCnt": 8,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 12,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 5,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 17,
+          "GroundOuts": 24,
+          "FlyOuts": 8,
+          "Slg": 0.2142,
+          "Obp": 0.2459,
+          "Avg": 0.1785,
+          "Ops": 0.46,
+          "Goao": 3.0
+        }
+      ]
+    }
+  }
+}

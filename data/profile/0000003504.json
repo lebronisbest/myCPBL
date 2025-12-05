@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003504",
+  "collectedAt": "2025-11-12 08:21:44",
+  "profile": {
+    "playerID": "0000003504",
+    "name": "CHIU Wen Yu",
+    "nameFirst": "Wen Yu",
+    "nameLast": "CHIU",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "68",
+    "born": "1989-10-05",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHIU Wen Yu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHIU Wen Yu",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640387887070582"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003504",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 1,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "CHIU Wen Yu",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640854301554432"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003504",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "DefendStationName": "2B",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

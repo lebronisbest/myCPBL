@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000314",
+  "collectedAt": "2025-11-14 09:17:20",
+  "profile": {
+    "playerID": "0000000314",
+    "name": "Pedro Liriano",
+    "nameFirst": "Pedro",
+    "nameLast": "Liriano",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "77",
+    "born": "1980-10-23",
+    "debut": "2009-04-15",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Pedro Liriano",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Pedro Liriano",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640251662289503"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000000314",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "PitchStarting": 8,
+        "PitchCloser": 17,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 4,
+        "SaveFail": 2,
+        "ReliefPointCnt": 1,
+        "InningPitched": 61.1,
+        "Whip": 1.548,
+        "Era": 5.282,
+        "PlateAppearances": 280,
+        "PitchCnt": 1062,
+        "HittingCnt": 70,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 32,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 42,
+        "EarnedRunCnt": 36,
+        "GroundOut": 87,
+        "FlyOut": 61,
+        "Goao": 1.4262,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2904,
+        "Bbk": 0.937,
+        "K9": 4.695,
+        "B9": 3.668,
+        "H9": 10.271
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Pedro Liriano",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325641092370664875"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000000314",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 6,
+        "AssistCnt": 9,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9375,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

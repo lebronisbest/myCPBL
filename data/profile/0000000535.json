@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000535",
+  "collectedAt": "2025-11-12 08:33:16",
+  "profile": {
+    "playerID": "0000000535",
+    "name": "Roberto Ramir",
+    "nameFirst": "Roberto",
+    "nameLast": "Ramir",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "189",
+    "weight": "93",
+    "born": "1970-03-18",
+    "debut": "1999-03-14",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Roberto Ramir",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781943540551391/S0000000535.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Roberto Ramir",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214435063791353186"
+        },
+        "Cdt": "2021-08-02T12:05:05",
+        "Mdt": "2021-08-02T12:05:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000535",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 5,
+        "PlateAppearances": 14,
+        "HitCnt": 13,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 1,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 2,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2142,
+        "Slg": 0.1538,
+        "Avg": 0.1538,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 1,
+        "Goao": 1.0,
+        "Ops": 0.368,
+        "SB": 0.0,
+        "TA": 0.2727,
+        "Ssa": 155.846,
+        "Xbh": 0,
+        "Bbk": 0.111
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Roberto Ramir",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446641942629263"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000535",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 5,
+        "PutoutCnt": 4,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015169787389264498"
+          },
+          "Cdt": "2022-01-15T04:42:58",
+          "Mdt": "2022-01-15T04:42:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000535",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 10,
+          "HitCnt": 9,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.2222,
+          "Obp": 0.3,
+          "Avg": 0.2222,
+          "Ops": 0.522,
+          "Goao": 0.0
+        },
+        {
+          "SId": {
+            "Value": "0M015169782651658902"
+          },
+          "Cdt": "2022-01-15T04:42:58",
+          "Mdt": "2022-01-15T04:42:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000535",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 4,
+          "HitCnt": 4,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000835",
+  "collectedAt": "2025-11-14 09:18:10",
+  "profile": {
+    "playerID": "0000000835",
+    "name": "Omar Garcia",
+    "nameFirst": "Omar",
+    "nameLast": "Garcia",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "110",
+    "born": "1971-11-16",
+    "debut": "2004-07-03",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Omar Garcia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Omar Garcia",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214434917448196928"
+        },
+        "Cdt": "2021-08-02T12:04:51",
+        "Mdt": "2021-08-02T12:04:51",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000835",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PlateAppearances": 32,
+        "HitCnt": 29,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 7,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 9,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.25,
+        "Slg": 0.3103,
+        "Avg": 0.1724,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 10,
+        "FlyOut": 9,
+        "Goao": 1.1111,
+        "Ops": 0.56,
+        "SB": 0.0,
+        "TA": 0.5416,
+        "Ssa": 191.413,
+        "Xbh": 4,
+        "Bbk": 0.6
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Omar Garcia",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446997955810030"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000835",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "3B",
+        "DefendCnt": 19,
+        "PutoutCnt": 3,
+        "AssistCnt": 12,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.7894,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000851",
+  "collectedAt": "2025-11-14 09:18:12",
+  "profile": {
+    "playerID": "0000000851",
+    "name": "Rene Miniel",
+    "nameFirst": "Rene",
+    "nameLast": "Miniel",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "95",
+    "born": "1979-04-26",
+    "debut": "2005-05-06",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Rene Miniel",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Rene Miniel",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640231176733144"
+        },
+        "Cdt": "2024-11-20T17:47:02",
+        "Mdt": "2024-11-20T17:47:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000851",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 26,
+        "PitchStarting": 1,
+        "PitchCloser": 25,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 11,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 32.0,
+        "Whip": 1.437,
+        "Era": 4.5,
+        "PlateAppearances": 148,
+        "PitchCnt": 568,
+        "HittingCnt": 34,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 18,
+        "EarnedRunCnt": 16,
+        "GroundOut": 50,
+        "FlyOut": 24,
+        "Goao": 2.0833,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2575,
+        "Bbk": 0.538,
+        "K9": 7.312,
+        "B9": 3.375,
+        "H9": 9.562
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Rene Miniel",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641275020733878"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000851",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 26,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 3,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {}
+}

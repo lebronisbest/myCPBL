@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000089",
+  "collectedAt": "2025-11-14 09:16:48",
+  "profile": {
+    "playerID": "0000000089",
+    "name": "Kit Pellow",
+    "nameFirst": "Kit",
+    "nameLast": "Pellow",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "97",
+    "born": "1973-08-28",
+    "debut": "2007-09-19",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Kit Pellow",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Kit Pellow",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640285074467646"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000089",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PlateAppearances": 23,
+        "HitCnt": 21,
+        "RunBattedINCnt": 5,
+        "ScoreCnt": 3,
+        "HittingCnt": 6,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 10,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2608,
+        "Slg": 0.4761,
+        "Avg": 0.2857,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 7,
+        "Goao": 0.7142,
+        "Ops": 0.737,
+        "SB": 0.0,
+        "TA": 0.5882,
+        "Ssa": 340.714,
+        "Xbh": 2,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Kit Pellow",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640986077843925"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000089",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "1B",
+        "DefendCnt": 50,
+        "PutoutCnt": 45,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

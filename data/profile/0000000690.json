@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000690",
+  "collectedAt": "2025-11-14 09:17:58",
+  "profile": {
+    "playerID": "0000000690",
+    "name": "Bronswell Patrick",
+    "nameFirst": "Bronswell",
+    "nameLast": "Patrick",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "105",
+    "born": "1970-09-16",
+    "debut": "2005-07-16",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Bronswell Patrick",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Bronswell Patrick",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640407964796433"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000690",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "PitchStarting": 10,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 57.1,
+        "Whip": 1.255,
+        "Era": 2.982,
+        "PlateAppearances": 242,
+        "PitchCnt": 885,
+        "HittingCnt": 63,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 38,
+        "WildPitchCnt": 3,
+        "BalkCnt": 1,
+        "RunCnt": 28,
+        "EarnedRunCnt": 19,
+        "GroundOut": 84,
+        "FlyOut": 47,
+        "Goao": 1.7872,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2751,
+        "Bbk": 0.263,
+        "K9": 5.965,
+        "B9": 1.412,
+        "H9": 9.889
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Bronswell Patrick",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641091879170293"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000690",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 6,
+        "AssistCnt": 10,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

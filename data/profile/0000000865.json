@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000865",
+  "collectedAt": "2025-11-12 08:34:31",
+  "profile": {
+    "playerID": "0000000865",
+    "name": "Felix Villegas",
+    "nameFirst": "Felix",
+    "nameLast": "Villegas",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "20",
+    "height": "183",
+    "weight": "95",
+    "born": "1978-08-08",
+    "debut": "2006-04-29",
+    "nationality": "Puerto Rico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Felix Villegas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Felix Villegas",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640295298762095"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000865",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 29,
+        "PitchStarting": 2,
+        "PitchCloser": 27,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 4,
+        "SaveOK": 6,
+        "SaveFail": 1,
+        "ReliefPointCnt": 4,
+        "InningPitched": 47.0,
+        "Whip": 1.808,
+        "Era": 5.744,
+        "PlateAppearances": 233,
+        "PitchCnt": 826,
+        "HittingCnt": 69,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 41,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 41,
+        "EarnedRunCnt": 30,
+        "GroundOut": 64,
+        "FlyOut": 39,
+        "Goao": 1.641,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 6,
+        "PK": 0.0,
+        "Avg": 0.3349,
+        "Bbk": 0.487,
+        "K9": 7.851,
+        "B9": 3.063,
+        "H9": 13.212
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Felix Villegas",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640930508601787"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000865",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 29,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 29
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2006": [
+          {
+            "SId": {
+              "Value": "0O325771803199307504"
+            },
+            "Cdt": "2024-11-20T21:26:20",
+            "Mdt": "2024-11-20T21:26:20",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000865",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 170,
+            "PitchCnt": 590,
+            "StrikeCnt": 364,
+            "BallCnt": 226,
+            "HittingCnt": 55,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 5,
+            "BasesONBallsCnt": 12,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 29,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 41,
+            "FlyOuts": 29,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3716,
+            "Whip": null,
+            "Goao": 1.4137
+          },
+          {
+            "SId": {
+              "Value": "0O325771808362792028"
+            },
+            "Cdt": "2024-11-20T21:26:20",
+            "Mdt": "2024-11-20T21:26:20",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000865",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 63,
+            "PitchCnt": 236,
+            "StrikeCnt": 161,
+            "BallCnt": 75,
+            "HittingCnt": 14,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 23,
+            "FlyOuts": 10,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2413,
+            "Whip": null,
+            "Goao": 2.3
+          }
+        ]
+      }
+    }
+  }
+}

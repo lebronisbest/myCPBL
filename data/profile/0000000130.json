@@ -1,0 +1,312 @@
+{
+  "playerID": "0000000130",
+  "collectedAt": "2025-11-12 08:31:41",
+  "profile": {
+    "playerID": "0000000130",
+    "name": "Sandy Madera",
+    "nameFirst": "Sandy",
+    "nameLast": "Madera",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "44",
+    "height": "187",
+    "weight": "90",
+    "born": "1980-08-11",
+    "debut": "2013-08-30",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Sandy Madera",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Sandy Madera",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640360341268200"
+        },
+        "Cdt": "2024-11-20T17:47:16",
+        "Mdt": "2024-11-20T17:47:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000130",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 28,
+        "PlateAppearances": 118,
+        "HitCnt": 107,
+        "RunBattedINCnt": 16,
+        "ScoreCnt": 18,
+        "HittingCnt": 38,
+        "OneBaseHitCnt": 23,
+        "TwoBaseHitCnt": 11,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 3,
+        "TotalBases": 60,
+        "StrikeOutCnt": 12,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4067,
+        "Slg": 0.5607,
+        "Avg": 0.3551,
+        "DoublePlayBatCnt": 4,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 31,
+        "FlyOut": 27,
+        "Goao": 1.1481,
+        "Ops": 0.968,
+        "SB": 0.0,
+        "TA": 0.9589,
+        "Ssa": 555.14,
+        "Xbh": 15,
+        "Bbk": 0.833
+      }
+    ],
+    "D": [
+      {
+        "Name": "Sandy Madera",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Sandy Madera",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640407852960412"
+        },
+        "Cdt": "2024-11-20T17:47:19",
+        "Mdt": "2024-11-20T17:47:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000130",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "PlateAppearances": 4,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 1,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.25,
+        "Slg": 0.25,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 1,
+        "Goao": 2.0,
+        "Ops": 0.5,
+        "SB": 0.0,
+        "TA": 0.25,
+        "Ssa": 251.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Sandy Madera",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640832553830800"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000000130",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 28,
+        "DefendStationName": "1B",
+        "DefendCnt": 256,
+        "PutoutCnt": 248,
+        "AssistCnt": 4,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 28,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9843,
+        "TotalYearGames": 28
+      }
+    ],
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Sandy Madera",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641130951204850"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000000130",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "DefendStationName": "1B",
+        "DefendCnt": 5,
+        "PutoutCnt": 5,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2013": [
+        {
+          "SId": {
+            "Value": "0O325732390245300214"
+          },
+          "Cdt": "2024-11-20T20:20:38",
+          "Mdt": "2024-11-20T20:20:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2013",
+          "KindCode": "A",
+          "HitterAcnt": "0000000130",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 107,
+          "HitCnt": 96,
+          "RunBattedINCnt": 11,
+          "HittingCnt": 35,
+          "OneBaseHitCnt": 22,
+          "TwoBaseHitCnt": 10,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 2,
+          "TotalBases": 53,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 8,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 11,
+          "GroundOuts": 26,
+          "FlyOuts": 25,
+          "Slg": 0.552,
+          "Obp": 0.4205,
+          "Avg": 0.3645,
+          "Ops": 0.973,
+          "Goao": 1.04
+        },
+        {
+          "SId": {
+            "Value": "0O325732396517794727"
+          },
+          "Cdt": "2024-11-20T20:20:38",
+          "Mdt": "2024-11-20T20:20:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2013",
+          "KindCode": "A",
+          "HitterAcnt": "0000000130",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 11,
+          "HitCnt": 11,
+          "RunBattedINCnt": 5,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 7,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 5,
+          "FlyOuts": 2,
+          "Slg": 0.6363,
+          "Obp": 0.2727,
+          "Avg": 0.2727,
+          "Ops": 0.909,
+          "Goao": 2.5
+        }
+      ]
+    }
+  }
+}

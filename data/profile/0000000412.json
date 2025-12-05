@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000412",
+  "collectedAt": "2025-11-14 09:17:30",
+  "profile": {
+    "playerID": "0000000412",
+    "name": "Robinson Checo",
+    "nameFirst": "Robinson",
+    "nameLast": "Checo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "179",
+    "weight": "79",
+    "born": "1971-09-09",
+    "debut": "1994-03-18",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robinson Checo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Robinson Checo",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449505139768189"
+        },
+        "Cdt": "2021-08-02T12:29:09",
+        "Mdt": "2021-08-02T12:29:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000412",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 24,
+        "PitchStarting": 23,
+        "PitchCloser": 1,
+        "CompleteGames": 6,
+        "ShoutOut": 2,
+        "NoBaseBalled": 1,
+        "Wins": 7,
+        "Loses": 11,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 144.0,
+        "Whip": 1.125,
+        "Era": 2.875,
+        "PlateAppearances": 584,
+        "PitchCnt": 2196,
+        "HittingCnt": 104,
+        "HomeRunCnt": 11,
+        "BasesONBallsCnt": 58,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 122,
+        "WildPitchCnt": 10,
+        "BalkCnt": 3,
+        "RunCnt": 49,
+        "EarnedRunCnt": 46,
+        "GroundOut": 156,
+        "FlyOut": 144,
+        "Goao": 1.0833,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2027,
+        "Bbk": 0.475,
+        "K9": 7.625,
+        "B9": 3.625,
+        "H9": 6.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Robinson Checo",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446409059665036"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000412",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 24,
+        "DefendStationName": "P",
+        "DefendCnt": 26,
+        "PutoutCnt": 4,
+        "AssistCnt": 18,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8461,
+        "TotalYearGames": 24
+      }
+    ]
+  },
+  "splits": {}
+}

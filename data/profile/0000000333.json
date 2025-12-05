@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000333",
+  "collectedAt": "2025-11-12 08:32:27",
+  "profile": {
+    "playerID": "0000000333",
+    "name": "Zachary Hammes",
+    "nameFirst": "Zachary",
+    "nameLast": "Hammes",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "49",
+    "height": "200",
+    "weight": "109",
+    "born": "1984-05-15",
+    "debut": "2013-03-27",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Zachary Hammes",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Zachary Hammes",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640312553665364"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000333",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 31,
+        "PitchStarting": 0,
+        "PitchCloser": 31,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 12,
+        "SaveFail": 2,
+        "ReliefPointCnt": 2,
+        "InningPitched": 36.1,
+        "Whip": 1.211,
+        "Era": 2.724,
+        "PlateAppearances": 150,
+        "PitchCnt": 547,
+        "HittingCnt": 37,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 11,
+        "GroundOut": 54,
+        "FlyOut": 24,
+        "Goao": 2.25,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2642,
+        "Bbk": 0.296,
+        "K9": 6.688,
+        "B9": 1.733,
+        "H9": 9.165
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "Zachary Hammes",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325641160993023179"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000000333",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 31,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 0,
+        "AssistCnt": 12,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.923,
+        "TotalYearGames": 31
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2013": [
+          {
+            "SId": {
+              "Value": "0O325731740028061912"
+            },
+            "Cdt": "2024-11-20T20:19:34",
+            "Mdt": "2024-11-20T20:19:34",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2013",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000333",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 102,
+            "PitchCnt": 384,
+            "StrikeCnt": 241,
+            "BallCnt": 143,
+            "HittingCnt": 24,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 20,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 37,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2553,
+            "Whip": null,
+            "Goao": 2.4666
+          },
+          {
+            "SId": {
+              "Value": "0O325731740663940949"
+            },
+            "Cdt": "2024-11-20T20:19:34",
+            "Mdt": "2024-11-20T20:19:34",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2013",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000333",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 48,
+            "PitchCnt": 163,
+            "StrikeCnt": 114,
+            "BallCnt": 49,
+            "HittingCnt": 13,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2826,
+            "Whip": null,
+            "Goao": 1.8888
+          }
+        ]
+      }
+    }
+  }
+}

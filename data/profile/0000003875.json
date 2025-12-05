@@ -1,0 +1,250 @@
+{
+  "playerID": "0000003875",
+  "collectedAt": "2025-11-12 08:23:37",
+  "profile": {
+    "playerID": "0000003875",
+    "name": "Roberto Guerra",
+    "nameFirst": "Roberto",
+    "nameLast": "Guerra",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "91",
+    "born": "1967-04-23",
+    "debut": "1997-02-25",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782180948474594/S0000003875.jpg",
+    "imagePath": "photos\\0000003875.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Roberto Guerra",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782180948474594/S0000003875.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Roberto Guerra",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214435300332516034"
+        },
+        "Cdt": "2021-08-02T12:05:30",
+        "Mdt": "2021-08-02T12:05:30",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003875",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 34,
+        "PlateAppearances": 133,
+        "HitCnt": 111,
+        "RunBattedINCnt": 33,
+        "ScoreCnt": 17,
+        "HittingCnt": 35,
+        "OneBaseHitCnt": 16,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 11,
+        "TotalBases": 76,
+        "StrikeOutCnt": 30,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4285,
+        "Slg": 0.6846,
+        "Avg": 0.3153,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 5,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 22,
+        "FlyOut": 24,
+        "Goao": 0.9166,
+        "Ops": 1.114,
+        "SB": 0.0,
+        "TA": 1.3116,
+        "Ssa": 776.315,
+        "Xbh": 19,
+        "Bbk": 0.733
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Roberto Guerra",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214445911785517620"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003875",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 24,
+        "DefendStationName": "1B",
+        "DefendCnt": 212,
+        "PutoutCnt": 198,
+        "AssistCnt": 10,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 16,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9811,
+        "TotalYearGames": 31
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Roberto Guerra",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446561225528212"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003875",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 12,
+        "DefendStationName": "OF",
+        "DefendCnt": 31,
+        "PutoutCnt": 28,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9677,
+        "TotalYearGames": 31
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015200848619026534"
+          },
+          "Cdt": "2022-01-15T05:34:44",
+          "Mdt": "2022-01-15T05:34:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003875",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 118,
+          "HitCnt": 100,
+          "RunBattedINCnt": 28,
+          "HittingCnt": 30,
+          "OneBaseHitCnt": 13,
+          "TwoBaseHitCnt": 7,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 10,
+          "TotalBases": 67,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 13,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 5,
+          "StrikeOutCnt": 26,
+          "GroundOuts": 21,
+          "FlyOuts": 23,
+          "Slg": 0.67,
+          "Obp": 0.4067,
+          "Avg": 0.3,
+          "Ops": 1.077,
+          "Goao": 0.913
+        },
+        {
+          "SId": {
+            "Value": "0M015200843981410048"
+          },
+          "Cdt": "2022-01-15T05:34:44",
+          "Mdt": "2022-01-15T05:34:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003875",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 15,
+          "HitCnt": 11,
+          "RunBattedINCnt": 5,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 9,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 4,
+          "IntentionalBasesONBallsCnt": 2,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 1,
+          "FlyOuts": 1,
+          "Slg": 0.8181,
+          "Obp": 0.6,
+          "Avg": 0.4545,
+          "Ops": 1.418,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

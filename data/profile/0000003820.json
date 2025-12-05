@@ -1,0 +1,217 @@
+{
+  "playerID": "0000003820",
+  "collectedAt": "2025-11-12 08:43:56",
+  "profile": {
+    "playerID": "0000003820",
+    "name": "Luis Baven",
+    "nameFirst": "Luis",
+    "nameLast": "Baven",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "192",
+    "weight": "110",
+    "born": "1968-11-19",
+    "debut": "1998-02-28",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003820.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Luis Baven",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Luis Baven",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214434808681600028"
+        },
+        "Cdt": "2021-08-02T12:04:40",
+        "Mdt": "2021-08-02T12:04:40",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003820",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 35,
+        "PlateAppearances": 109,
+        "HitCnt": 101,
+        "RunBattedINCnt": 14,
+        "ScoreCnt": 9,
+        "HittingCnt": 29,
+        "OneBaseHitCnt": 22,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 44,
+        "StrikeOutCnt": 25,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.3302,
+        "Slg": 0.4356,
+        "Avg": 0.2871,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 4,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 32,
+        "FlyOut": 16,
+        "Goao": 2.0,
+        "Ops": 0.766,
+        "SB": 0.6666,
+        "TA": 0.75,
+        "Ssa": 481.128,
+        "Xbh": 7,
+        "Bbk": 0.28
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Luis Baven",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446306280252571"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003820",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 32,
+        "DefendStationName": "1B",
+        "DefendCnt": 269,
+        "PutoutCnt": 256,
+        "AssistCnt": 10,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 20,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9888,
+        "TotalYearGames": 32
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015182321092419837"
+          },
+          "Cdt": "2022-01-15T05:03:52",
+          "Mdt": "2022-01-15T05:03:52",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003820",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 99,
+          "HitCnt": 92,
+          "RunBattedINCnt": 13,
+          "HittingCnt": 25,
+          "OneBaseHitCnt": 19,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 3,
+          "TotalBases": 37,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 4,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 23,
+          "GroundOuts": 30,
+          "FlyOuts": 15,
+          "Slg": 0.4021,
+          "Obp": 0.3131,
+          "Avg": 0.2717,
+          "Ops": 0.715,
+          "Goao": 2.0
+        },
+        {
+          "SId": {
+            "Value": "0M015182326264903341"
+          },
+          "Cdt": "2022-01-15T05:03:52",
+          "Mdt": "2022-01-15T05:03:52",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003820",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 10,
+          "HitCnt": 9,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 7,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 2,
+          "FlyOuts": 1,
+          "Slg": 0.7777,
+          "Obp": 0.5,
+          "Avg": 0.4444,
+          "Ops": 1.278,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

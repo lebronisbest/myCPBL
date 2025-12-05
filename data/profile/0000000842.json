@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000842",
+  "collectedAt": "2025-11-14 09:18:10",
+  "profile": {
+    "playerID": "0000000842",
+    "name": "Tiago Silva",
+    "nameFirst": "Tiago",
+    "nameLast": "Silva",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "75",
+    "born": "1985-03-28",
+    "debut": "2004-10-03",
+    "nationality": "Brazil",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Tiago Silva",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Tiago Silva",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449472086091796"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000842",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.2,
+        "Whip": 4.285,
+        "Era": 23.142,
+        "PlateAppearances": 35,
+        "PitchCnt": 124,
+        "HittingCnt": 14,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 12,
+        "GroundOut": 9,
+        "FlyOut": 2,
+        "Goao": 4.5,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.5384,
+        "Bbk": 2.333,
+        "K9": 5.785,
+        "B9": 11.571,
+        "H9": 27.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Tiago Silva",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446235651803829"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000842",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000097",
+  "collectedAt": "2025-11-14 01:09:14",
+  "profile": {
+    "playerID": "0000000097",
+    "name": "Takeoka Kazuhiro",
+    "nameFirst": "Takeoka",
+    "nameLast": "Kazuhiro",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "86",
+    "born": "1975-01-25",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Takeoka Kazuhiro",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Takeoka Kazuhiro",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640252358853628"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000000097",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "PitchStarting": 1,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.0,
+        "Whip": 1.0,
+        "Era": 2.571,
+        "PlateAppearances": 29,
+        "PitchCnt": 93,
+        "HittingCnt": 4,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 14,
+        "FlyOut": 3,
+        "Goao": 4.6666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.1739,
+        "Bbk": 1.666,
+        "K9": 3.857,
+        "B9": 3.857,
+        "H9": 5.142
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Takeoka Kazuhiro",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641307979867070"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000000097",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

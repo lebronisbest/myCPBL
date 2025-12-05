@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000636",
+  "collectedAt": "2025-11-12 08:33:40",
+  "profile": {
+    "playerID": "0000000636",
+    "name": "Clingon Brown",
+    "nameFirst": "Clingon",
+    "nameLast": "Brown",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "196",
+    "weight": "94",
+    "born": "1969-12-19",
+    "debut": "1998-07-26",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Clingon Brown",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781968139174469/S0000000636.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Clingon Brown",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449536948068324"
+        },
+        "Cdt": "2021-08-02T12:29:13",
+        "Mdt": "2021-08-02T12:29:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000636",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "PitchStarting": 1,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 19.0,
+        "Whip": 2.052,
+        "Era": 8.526,
+        "PlateAppearances": 97,
+        "PitchCnt": 359,
+        "HittingCnt": 22,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 18,
+        "GroundOut": 25,
+        "FlyOut": 26,
+        "Goao": 0.9615,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2972,
+        "Bbk": 3.0,
+        "K9": 2.842,
+        "B9": 8.052,
+        "H9": 10.421
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Clingon Brown",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446465581783688"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000636",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015183876140643695"
+            },
+            "Cdt": "2022-01-15T05:06:27",
+            "Mdt": "2022-01-15T05:06:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000636",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 66,
+            "PitchCnt": 239,
+            "StrikeCnt": 131,
+            "BallCnt": 108,
+            "HittingCnt": 16,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 20,
+            "FlyOuts": 18,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3137,
+            "Whip": null,
+            "Goao": 1.1111
+          },
+          {
+            "SId": {
+              "Value": "0M015183871412038108"
+            },
+            "Cdt": "2022-01-15T05:06:27",
+            "Mdt": "2022-01-15T05:06:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000636",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 31,
+            "PitchCnt": 119,
+            "StrikeCnt": 59,
+            "BallCnt": 60,
+            "HittingCnt": 6,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2608,
+            "Whip": null,
+            "Goao": 0.625
+          }
+        ]
+      }
+    }
+  }
+}

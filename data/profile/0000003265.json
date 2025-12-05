@@ -1,0 +1,193 @@
+{
+  "playerID": "0000003265",
+  "collectedAt": "2025-11-12 08:20:56",
+  "profile": {
+    "playerID": "0000003265",
+    "name": "HO Chia Jung",
+    "nameFirst": "Chia Jung",
+    "nameLast": "HO",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "35",
+    "height": "173",
+    "weight": "93",
+    "born": "1988-11-18",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HO Chia Jung",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HO Chia Jung",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640384516050096"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003265",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 0,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 1.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 1.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {
+    "D": [
+      {
+        "Name": "HO Chia Jung",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HO Chia Jung",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640513208255824"
+        },
+        "Cdt": "2024-11-20T17:47:31",
+        "Mdt": "2024-11-20T17:47:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003265",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 28,
+        "PitchStarting": 13,
+        "PitchCloser": 15,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 6,
+        "Loses": 5,
+        "SaveOK": 2,
+        "SaveFail": 1,
+        "ReliefPointCnt": 2,
+        "InningPitched": 95.0,
+        "Whip": 1.357,
+        "Era": 2.842,
+        "PlateAppearances": 416,
+        "PitchCnt": 1621,
+        "HittingCnt": 90,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 39,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 7,
+        "StrikeOutCnt": 69,
+        "WildPitchCnt": 14,
+        "BalkCnt": 1,
+        "RunCnt": 42,
+        "EarnedRunCnt": 30,
+        "GroundOut": 124,
+        "FlyOut": 87,
+        "Goao": 1.4252,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2479,
+        "Bbk": 0.666,
+        "K9": 6.536,
+        "B9": 3.694,
+        "H9": 8.526
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "HO Chia Jung",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641191847432250"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003265",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 20,
+        "PutoutCnt": 5,
+        "AssistCnt": 15,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {}
+}

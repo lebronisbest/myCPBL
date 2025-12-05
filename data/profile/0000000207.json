@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000207",
+  "collectedAt": "2025-11-14 09:17:06",
+  "profile": {
+    "playerID": "0000000207",
+    "name": "Chris Nyguard",
+    "nameFirst": "Chris",
+    "nameLast": "Nyguard",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "100",
+    "born": "1972-04-29",
+    "debut": "1996-05-05",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Chris Nyguard",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Chris Nyguard",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449602811501831"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000000207",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 36,
+        "PitchStarting": 1,
+        "PitchCloser": 35,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 4,
+        "SaveOK": 4,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 77.0,
+        "Whip": 1.61,
+        "Era": 3.857,
+        "PlateAppearances": 352,
+        "PitchCnt": 1186,
+        "HittingCnt": 101,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 38,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 43,
+        "EarnedRunCnt": 33,
+        "GroundOut": 115,
+        "FlyOut": 74,
+        "Goao": 1.554,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3166,
+        "Bbk": 0.631,
+        "K9": 4.441,
+        "B9": 2.688,
+        "H9": 11.805
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Chris Nyguard",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446345807480274"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000000207",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 36,
+        "DefendStationName": "P",
+        "DefendCnt": 17,
+        "PutoutCnt": 3,
+        "AssistCnt": 12,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8823,
+        "TotalYearGames": 36
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000004630",
+  "collectedAt": "2025-11-12 08:23:25",
+  "profile": {
+    "playerID": "0000004630",
+    "name": "Bennett Parry",
+    "nameFirst": "Bennett",
+    "nameLast": "Parry",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "38",
+    "height": "198",
+    "weight": "110",
+    "born": "1991-08-07",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Bennett Parry",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Bennett Parry",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397281333211326"
+        },
+        "Cdt": "2025-01-03T11:02:07",
+        "Mdt": "2025-01-03T11:02:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2018",
+        "Acnt": "0000004630",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 62,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.0,
+        "Whip": 1.928,
+        "Era": 6.428,
+        "PlateAppearances": 68,
+        "PitchCnt": 293,
+        "HittingCnt": 15,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 20,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 10,
+        "GroundOut": 8,
+        "FlyOut": 11,
+        "Goao": 0.7272,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.283,
+        "Bbk": 0.65,
+        "K9": 12.857,
+        "B9": 7.714,
+        "H9": 9.642
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Bennett Parry",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397864067157860"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2018",
+        "Acnt": "0000004630",
+        "KindCode": "D",
+        "TeamNo": "ACN022",
+        "TotalTeamGames": 62,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

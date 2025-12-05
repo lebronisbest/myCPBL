@@ -1,0 +1,230 @@
+{
+  "playerID": "0000002692",
+  "collectedAt": "2025-11-12 08:40:00",
+  "profile": {},
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "David Purcey",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782073713526520/S0000002692.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "David Purcey",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640319674319999"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000002692",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 20.1,
+        "Whip": 1.918,
+        "Era": 4.868,
+        "PlateAppearances": 98,
+        "PitchCnt": 418,
+        "HittingCnt": 18,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 11,
+        "EarnedRunCnt": 11,
+        "GroundOut": 18,
+        "FlyOut": 21,
+        "Goao": 0.8571,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2432,
+        "Bbk": 1.157,
+        "K9": 8.409,
+        "B9": 9.295,
+        "H9": 7.967
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "David Purcey",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641271361297824"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000002692",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2015": [
+          {
+            "SId": {
+              "Value": "0O325719007349230181"
+            },
+            "Cdt": "2024-11-20T19:58:19",
+            "Mdt": "2024-11-20T19:58:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2015",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002692",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 72,
+            "PitchCnt": 308,
+            "StrikeCnt": 180,
+            "BallCnt": 128,
+            "HittingCnt": 14,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 16,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 14,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2545,
+            "Whip": null,
+            "Goao": 0.8666
+          },
+          {
+            "SId": {
+              "Value": "0O325719002611715695"
+            },
+            "Cdt": "2024-11-20T19:58:19",
+            "Mdt": "2024-11-20T19:58:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2015",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002692",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 26,
+            "PitchCnt": 110,
+            "StrikeCnt": 57,
+            "BallCnt": 53,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2105,
+            "Whip": null,
+            "Goao": 0.8333
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003286",
+  "collectedAt": "2025-11-12 08:42:47",
+  "profile": {
+    "playerID": "0000003286",
+    "name": "CHAN Ching Chiao",
+    "nameFirst": "Ching Chiao",
+    "nameLast": "CHAN",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "52",
+    "height": "179",
+    "weight": "84",
+    "born": "1988-10-08",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

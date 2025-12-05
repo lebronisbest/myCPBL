@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002719",
+  "collectedAt": "2025-11-12 08:16:42",
+  "profile": {
+    "playerID": "0000002719",
+    "name": "Saiuchi, Hiroaki",
+    "nameFirst": "Saiuchi,",
+    "nameLast": "Hiroaki",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "184",
+    "weight": "89",
+    "born": "1993-07-19",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

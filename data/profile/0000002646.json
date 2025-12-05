@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002646",
+  "collectedAt": "2025-11-12 08:16:24",
+  "profile": {
+    "playerID": "0000002646",
+    "name": "Louis Pote",
+    "nameFirst": "Louis",
+    "nameLast": "Pote",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "93",
+    "born": "1971-08-21",
+    "debut": "2008-04-11",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Louis Pote",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782072904113046/S0000002646.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Louis Pote",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640241135761728"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000002646",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "PitchStarting": 21,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 13,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 127.2,
+        "Whip": 1.433,
+        "Era": 4.3,
+        "PlateAppearances": 568,
+        "PitchCnt": 2210,
+        "HittingCnt": 134,
+        "HomeRunCnt": 7,
+        "BasesONBallsCnt": 49,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 95,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 67,
+        "EarnedRunCnt": 61,
+        "GroundOut": 160,
+        "FlyOut": 126,
+        "Goao": 1.2698,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.2642,
+        "Bbk": 0.557,
+        "K9": 6.697,
+        "B9": 3.454,
+        "H9": 9.446
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Louis Pote",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640834716499254"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000002646",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 40,
+        "PutoutCnt": 20,
+        "AssistCnt": 17,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.925,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2008": [
+          {
+            "SId": {
+              "Value": "0O325755999322276535"
+            },
+            "Cdt": "2024-11-20T20:59:59",
+            "Mdt": "2024-11-20T20:59:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002646",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 396,
+            "PitchCnt": 1567,
+            "StrikeCnt": 989,
+            "BallCnt": 578,
+            "HittingCnt": 85,
+            "HomeRunCnt": 4,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 33,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 80,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 103,
+            "FlyOuts": 92,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.238,
+            "Whip": null,
+            "Goao": 1.1195
+          },
+          {
+            "SId": {
+              "Value": "0O325755994694661048"
+            },
+            "Cdt": "2024-11-20T20:59:59",
+            "Mdt": "2024-11-20T20:59:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002646",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 172,
+            "PitchCnt": 636,
+            "StrikeCnt": 410,
+            "BallCnt": 226,
+            "HittingCnt": 49,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 16,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 57,
+            "FlyOuts": 34,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3266,
+            "Whip": null,
+            "Goao": 1.6764
+          }
+        ]
+      }
+    }
+  }
+}

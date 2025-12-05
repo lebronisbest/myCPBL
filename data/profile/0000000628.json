@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000628",
+  "collectedAt": "2025-11-12 08:33:38",
+  "profile": {
+    "playerID": "0000000628",
+    "name": "Julian Zasquez",
+    "nameFirst": "Julian",
+    "nameLast": "Zasquez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "187",
+    "weight": "84",
+    "born": "1968-05-24",
+    "debut": "1998-04-03",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Julian Zasquez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781967772578469/S0000000628.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Julian Zasquez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449593166741952"
+        },
+        "Cdt": "2021-08-02T12:29:19",
+        "Mdt": "2021-08-02T12:29:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000628",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 11,
+        "PitchStarting": 1,
+        "PitchCloser": 10,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 29.0,
+        "Whip": 1.413,
+        "Era": 2.482,
+        "PlateAppearances": 129,
+        "PitchCnt": 451,
+        "HittingCnt": 34,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 29,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 8,
+        "GroundOut": 26,
+        "FlyOut": 31,
+        "Goao": 0.8387,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2905,
+        "Bbk": 0.31,
+        "K9": 9.0,
+        "B9": 2.172,
+        "H9": 10.551
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Julian Zasquez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446335415827052"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000628",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015183656205717019"
+            },
+            "Cdt": "2022-01-15T05:06:04",
+            "Mdt": "2022-01-15T05:06:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000628",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 99,
+            "PitchCnt": 334,
+            "StrikeCnt": 220,
+            "BallCnt": 114,
+            "HittingCnt": 24,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 20,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 19,
+            "FlyOuts": 29,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2666,
+            "Whip": null,
+            "Goao": 0.6551
+          },
+          {
+            "SId": {
+              "Value": "0M015183652577201523"
+            },
+            "Cdt": "2022-01-15T05:06:04",
+            "Mdt": "2022-01-15T05:06:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000628",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 30,
+            "PitchCnt": 116,
+            "StrikeCnt": 74,
+            "BallCnt": 42,
+            "HittingCnt": 10,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3703,
+            "Whip": null,
+            "Goao": 3.5
+          }
+        ]
+      }
+    }
+  }
+}

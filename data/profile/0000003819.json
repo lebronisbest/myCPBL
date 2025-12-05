@@ -1,0 +1,249 @@
+{
+  "playerID": "0000003819",
+  "collectedAt": "2025-11-12 08:43:56",
+  "profile": {
+    "playerID": "0000003819",
+    "name": "Melvin Mora",
+    "nameFirst": "Melvin",
+    "nameLast": "Mora",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "80",
+    "born": "1972-02-07",
+    "debut": "1998-02-28",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Melvin Mora",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Melvin Mora",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435685823619312"
+        },
+        "Cdt": "2021-08-02T12:06:08",
+        "Mdt": "2021-08-02T12:06:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003819",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 44,
+        "PlateAppearances": 191,
+        "HitCnt": 164,
+        "RunBattedINCnt": 11,
+        "ScoreCnt": 34,
+        "HittingCnt": 55,
+        "OneBaseHitCnt": 39,
+        "TwoBaseHitCnt": 11,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 3,
+        "TotalBases": 79,
+        "StrikeOutCnt": 26,
+        "StealBaseOKCnt": 37,
+        "Obp": 0.424,
+        "Slg": 0.4817,
+        "Avg": 0.3353,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 13,
+        "GroundOut": 46,
+        "FlyOut": 38,
+        "Goao": 1.2105,
+        "Ops": 0.906,
+        "SB": 0.74,
+        "TA": 1.1693,
+        "Ssa": 529.365,
+        "Xbh": 16,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Melvin Mora",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446086730196463"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003819",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 36,
+        "DefendStationName": "SS",
+        "DefendCnt": 177,
+        "PutoutCnt": 51,
+        "AssistCnt": 110,
+        "ErrorCnt": 16,
+        "JoinDoublePlayCnt": 19,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9096,
+        "TotalYearGames": 40
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Melvin Mora",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446776718190808"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003819",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "DefendStationName": "OF",
+        "DefendCnt": 12,
+        "PutoutCnt": 12,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 40
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015182294499582272"
+          },
+          "Cdt": "2022-01-15T05:03:48",
+          "Mdt": "2022-01-15T05:03:48",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003819",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 179,
+          "HitCnt": 154,
+          "RunBattedINCnt": 11,
+          "HittingCnt": 52,
+          "OneBaseHitCnt": 37,
+          "TwoBaseHitCnt": 10,
+          "ThreeBaseHitCnt": 2,
+          "HomeRunCnt": 3,
+          "TotalBases": 75,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 21,
+          "IntentionalBasesONBallsCnt": 3,
+          "HitBYPitchCnt": 3,
+          "StrikeOutCnt": 26,
+          "GroundOuts": 43,
+          "FlyOuts": 34,
+          "Slg": 0.487,
+          "Obp": 0.4245,
+          "Avg": 0.3376,
+          "Ops": 0.912,
+          "Goao": 1.2647
+        },
+        {
+          "SId": {
+            "Value": "0M015182299761076786"
+          },
+          "Cdt": "2022-01-15T05:03:48",
+          "Mdt": "2022-01-15T05:03:48",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003819",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 12,
+          "HitCnt": 10,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 3,
+          "FlyOuts": 4,
+          "Slg": 0.4,
+          "Obp": 0.4166,
+          "Avg": 0.3,
+          "Ops": 0.817,
+          "Goao": 0.75
+        }
+      ]
+    }
+  }
+}

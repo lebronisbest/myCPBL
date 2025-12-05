@@ -1,0 +1,249 @@
+{
+  "playerID": "0000003837",
+  "collectedAt": "2025-11-12 08:43:57",
+  "profile": {
+    "playerID": "0000003837",
+    "name": "Paul Torres",
+    "nameFirst": "Paul",
+    "nameLast": "Torres",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "193",
+    "weight": "102",
+    "born": "1969-10-19",
+    "debut": "1999-03-16",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Paul Torres",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782170317819064/S0000003837.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Paul Torres",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435025001147904"
+        },
+        "Cdt": "2021-08-02T12:05:01",
+        "Mdt": "2021-08-02T12:05:01",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003837",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 25,
+        "PlateAppearances": 79,
+        "HitCnt": 66,
+        "RunBattedINCnt": 8,
+        "ScoreCnt": 6,
+        "HittingCnt": 19,
+        "OneBaseHitCnt": 13,
+        "TwoBaseHitCnt": 5,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 27,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3924,
+        "Slg": 0.409,
+        "Avg": 0.2878,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 19,
+        "FlyOut": 15,
+        "Goao": 1.2666,
+        "Ops": 0.801,
+        "SB": 0.0,
+        "TA": 0.7647,
+        "Ssa": 374.878,
+        "Xbh": 6,
+        "Bbk": 0.857
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Paul Torres",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446343068600244"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003837",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 20,
+        "DefendStationName": "1B",
+        "DefendCnt": 182,
+        "PutoutCnt": 165,
+        "AssistCnt": 13,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 12,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.978,
+        "TotalYearGames": 21
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Paul Torres",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446933412048753"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003837",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 1,
+        "DefendStationName": "3B",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015170949335349163"
+          },
+          "Cdt": "2022-01-15T04:44:54",
+          "Mdt": "2022-01-15T04:44:54",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003837",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 61,
+          "HitCnt": 51,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 13,
+          "OneBaseHitCnt": 8,
+          "TwoBaseHitCnt": 4,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 20,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 8,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 11,
+          "GroundOuts": 17,
+          "FlyOuts": 10,
+          "Slg": 0.3921,
+          "Obp": 0.377,
+          "Avg": 0.2549,
+          "Ops": 0.769,
+          "Goao": 1.7
+        },
+        {
+          "SId": {
+            "Value": "0M015170944507724677"
+          },
+          "Cdt": "2022-01-15T04:44:54",
+          "Mdt": "2022-01-15T04:44:54",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003837",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 18,
+          "HitCnt": 15,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 6,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 7,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 2,
+          "FlyOuts": 5,
+          "Slg": 0.4666,
+          "Obp": 0.4444,
+          "Avg": 0.4,
+          "Ops": 0.911,
+          "Goao": 0.4
+        }
+      ]
+    }
+  }
+}

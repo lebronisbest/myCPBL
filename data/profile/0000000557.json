@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000557",
+  "collectedAt": "2025-11-14 09:17:42",
+  "profile": {
+    "playerID": "0000000557",
+    "name": "NIU Fu Hsing",
+    "nameFirst": "Fu Hsing",
+    "nameLast": "NIU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "81",
+    "born": "1962-12-25",
+    "debut": "1990-03-29",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "NIU Fu Hsing",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "NIU Fu Hsing",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449651687476012"
+        },
+        "Cdt": "2021-08-02T12:29:25",
+        "Mdt": "2021-08-02T12:29:25",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000557",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "PitchStarting": 2,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 25.2,
+        "Whip": 1.363,
+        "Era": 3.506,
+        "PlateAppearances": 111,
+        "PitchCnt": 422,
+        "HittingCnt": 22,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 10,
+        "GroundOut": 30,
+        "FlyOut": 35,
+        "Goao": 0.8571,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2315,
+        "Bbk": 1.4,
+        "K9": 3.506,
+        "B9": 4.558,
+        "H9": 7.714
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "NIU Fu Hsing",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446377969072911"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000557",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,132 @@
+{
+  "playerID": "0000007067",
+  "collectedAt": "2025-11-14 09:20:23",
+  "profile": {
+    "playerID": "0000007067",
+    "name": "TSENG I Hsiang",
+    "nameFirst": "I Hsiang",
+    "nameLast": "TSENG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "77",
+    "born": "2004-10-07",
+    "debut": "2025-05-23",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0N241576513330928824/54曾奕翔2025.jpg",
+    "imagePath": "photos\\0000007067.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "TSENG I Hsiang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/files/atts/0N241576513330928824/54曾奕翔2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "TSENG I Hsiang",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549945914077377"
+        },
+        "Cdt": "2025-10-08T15:16:33",
+        "Mdt": "2025-10-08T15:16:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007067",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 0,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 5.2,
+        "Whip": 1.941,
+        "Era": 7.941,
+        "PlateAppearances": 27,
+        "PitchCnt": 123,
+        "HittingCnt": 4,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 5,
+        "GroundOut": 3,
+        "FlyOut": 6,
+        "Goao": 0.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2105,
+        "Bbk": 1.333,
+        "K9": 9.529,
+        "B9": 11.117,
+        "H9": 6.352
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "TSENG I Hsiang",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549959042668509"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007067",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

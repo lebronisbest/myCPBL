@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002705",
+  "collectedAt": "2025-11-14 01:10:52",
+  "profile": {
+    "playerID": "0000002705",
+    "name": "Dustin Crenshaw",
+    "nameFirst": "Dustin",
+    "nameLast": "Crenshaw",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "195",
+    "weight": "117",
+    "born": "1988-09-08",
+    "debut": "2016-06-26",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Dustin Crenshaw",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Dustin Crenshaw",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640390102613105"
+        },
+        "Cdt": "2024-11-20T17:47:18",
+        "Mdt": "2024-11-20T17:47:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000002705",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "PitchStarting": 13,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 74.2,
+        "Whip": 1.714,
+        "Era": 6.388,
+        "PlateAppearances": 350,
+        "PitchCnt": 1288,
+        "HittingCnt": 106,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 48,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 64,
+        "EarnedRunCnt": 53,
+        "GroundOut": 94,
+        "FlyOut": 73,
+        "Goao": 1.2876,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.3354,
+        "Bbk": 0.583,
+        "K9": 5.785,
+        "B9": 2.651,
+        "H9": 12.776
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Dustin Crenshaw",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641177327944933"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000002705",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 18,
+        "PutoutCnt": 5,
+        "AssistCnt": 10,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

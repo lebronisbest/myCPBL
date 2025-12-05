@@ -1,0 +1,123 @@
+{
+  "playerID": "0000005293",
+  "collectedAt": "2025-11-14 01:12:00",
+  "profile": {
+    "playerID": "0000005293",
+    "name": "WU CHIA YANG",
+    "nameFirst": "CHIA YANG",
+    "nameLast": "WU",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "93",
+    "born": "2000-01-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "WU CHIA YANG",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0M068635746446839915/吳家洋.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WU CHIA YANG",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396945675627116"
+        },
+        "Cdt": "2025-01-03T11:01:33",
+        "Mdt": "2025-01-03T11:01:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2021",
+        "Acnt": "0000005293",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 68,
+        "TotalGames": 6,
+        "PlateAppearances": 7,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4285,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 3,
+        "Goao": 0.0,
+        "Ops": 0.429,
+        "SB": 0.0,
+        "TA": 0.75,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 3.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "WU CHIA YANG",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397748174224786"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2021",
+        "Acnt": "0000005293",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 68,
+        "TotalGames": 6,
+        "DefendStationName": "C",
+        "DefendCnt": 19,
+        "PutoutCnt": 17,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 1,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

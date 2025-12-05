@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003569",
+  "collectedAt": "2025-11-12 08:22:02",
+  "profile": {
+    "playerID": "0000003569",
+    "name": "YAO Yueh Feng",
+    "nameFirst": "Yueh Feng",
+    "nameLast": "YAO",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "94",
+    "born": "1990-04-01",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

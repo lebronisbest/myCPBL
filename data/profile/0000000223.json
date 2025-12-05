@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000223",
+  "collectedAt": "2025-11-12 08:32:04",
+  "profile": {
+    "playerID": "0000000223",
+    "name": "OU Chun Nan",
+    "nameFirst": "Chun Nan",
+    "nameLast": "OU",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "170",
+    "weight": "78",
+    "born": "1968-08-16",
+    "debut": "1998-03-08",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "OU Chun Nan",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "OU Chun Nan",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214435282853376458"
+        },
+        "Cdt": "2021-08-02T12:05:27",
+        "Mdt": "2021-08-02T12:05:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000223",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 105,
+        "TotalGames": 14,
+        "PlateAppearances": 14,
+        "HitCnt": 12,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 1,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0714,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 6,
+        "Goao": 1.0,
+        "Ops": 0.071,
+        "SB": 0.0,
+        "TA": 0.0833,
+        "Ssa": 5.0,
+        "Xbh": 0,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "OU Chun Nan",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446691480603026"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000223",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 105,
+        "TotalGames": 8,
+        "DefendStationName": "OF",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015185612257937425"
+          },
+          "Cdt": "2022-01-15T05:09:21",
+          "Mdt": "2022-01-15T05:09:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000000223",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 13,
+          "HitCnt": 11,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 6,
+          "FlyOuts": 6,
+          "Slg": 0.0,
+          "Obp": 0.0769,
+          "Avg": 0.0,
+          "Ops": 0.077,
+          "Goao": 1.0
+        },
+        {
+          "SId": {
+            "Value": "0M015185617529312938"
+          },
+          "Cdt": "2022-01-15T05:09:21",
+          "Mdt": "2022-01-15T05:09:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000000223",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

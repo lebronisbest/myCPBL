@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000632",
+  "collectedAt": "2025-11-14 09:17:53",
+  "profile": {
+    "playerID": "0000000632",
+    "name": "Craig Lewis",
+    "nameFirst": "Craig",
+    "nameLast": "Lewis",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "70",
+    "born": "1965-01-31",
+    "debut": "1998-06-14",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781967951326414/S0000000632.jpg",
+    "imagePath": "photos\\0000000632.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Craig Lewis",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781967951326414/S0000000632.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Craig Lewis",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449709139061019"
+        },
+        "Cdt": "2021-08-02T12:29:29",
+        "Mdt": "2021-08-02T12:29:29",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000632",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "PitchStarting": 2,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.1,
+        "Whip": 2.023,
+        "Era": 6.279,
+        "PlateAppearances": 71,
+        "PitchCnt": 262,
+        "HittingCnt": 19,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 10,
+        "GroundOut": 20,
+        "FlyOut": 15,
+        "Goao": 1.3333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3275,
+        "Bbk": 1.833,
+        "K9": 3.767,
+        "B9": 6.279,
+        "H9": 11.93
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Craig Lewis",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446211256219712"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000632",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

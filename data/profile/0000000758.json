@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000758",
+  "collectedAt": "2025-11-12 08:29:59",
+  "profile": {
+    "playerID": "0000000758",
+    "name": "Shaun Garceau",
+    "nameFirst": "Shaun",
+    "nameLast": "Garceau",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "28",
+    "height": "182",
+    "weight": "98",
+    "born": "1987-08-28",
+    "debut": "2015-06-12",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Shaun Garceau",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781988712334086/S0000000758.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Shaun Garceau",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640335667009299"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000758",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.1,
+        "Whip": 1.864,
+        "Era": 8.756,
+        "PlateAppearances": 59,
+        "PitchCnt": 197,
+        "HittingCnt": 19,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 12,
+        "GroundOut": 14,
+        "FlyOut": 15,
+        "Goao": 0.9333,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3518,
+        "Bbk": 0.571,
+        "K9": 5.108,
+        "B9": 2.918,
+        "H9": 13.864
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Shaun Garceau",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641235991520196"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000758",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2015": [
+          {
+            "SId": {
+              "Value": "0O325718243693791611"
+            },
+            "Cdt": "2024-11-20T19:57:03",
+            "Mdt": "2024-11-20T19:57:03",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2015",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000758",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 30,
+            "PitchCnt": 95,
+            "StrikeCnt": 60,
+            "BallCnt": 35,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 9,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3703,
+            "Whip": null,
+            "Goao": 1.5
+          },
+          {
+            "SId": {
+              "Value": "0O325718248965285125"
+            },
+            "Cdt": "2024-11-20T19:57:03",
+            "Mdt": "2024-11-20T19:57:03",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2015",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000758",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 29,
+            "PitchCnt": 102,
+            "StrikeCnt": 65,
+            "BallCnt": 37,
+            "HittingCnt": 9,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 0.5555
+          }
+        ]
+      }
+    }
+  }
+}

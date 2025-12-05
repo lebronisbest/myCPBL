@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003430",
+  "collectedAt": "2025-11-12 08:21:27",
+  "profile": {
+    "playerID": "0000003430",
+    "name": "CHANG Jung Sheng",
+    "nameFirst": "Jung Sheng",
+    "nameLast": "CHANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "37",
+    "height": "177",
+    "weight": "100",
+    "born": "1986-03-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHANG Jung Sheng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHANG Jung Sheng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640345028600985"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003430",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 23,
+        "PlateAppearances": 87,
+        "HitCnt": 80,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 9,
+        "HittingCnt": 20,
+        "OneBaseHitCnt": 15,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 26,
+        "StrikeOutCnt": 21,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3103,
+        "Slg": 0.325,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 23,
+        "FlyOut": 16,
+        "Goao": 1.4375,
+        "Ops": 0.635,
+        "SB": 0.0,
+        "TA": 0.5238,
+        "Ssa": 306.0,
+        "Xbh": 5,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "CHANG Jung Sheng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641286403549876"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003430",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 16,
+        "DefendStationName": "C",
+        "DefendCnt": 56,
+        "PutoutCnt": 48,
+        "AssistCnt": 6,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 4,
+        "StealCnt": 17,
+        "CSPct": 0.1904,
+        "Fpct": 0.9642,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,250 @@
+{
+  "playerID": "0000003974",
+  "collectedAt": "2025-11-12 08:24:02",
+  "profile": {
+    "playerID": "0000003974",
+    "name": "Nelson Castro",
+    "nameFirst": "Nelson",
+    "nameLast": "Castro",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "83",
+    "born": "1976-06-04",
+    "debut": "2005-03-15",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003974.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Nelson Castro",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Nelson Castro",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640282000031839"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000003974",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 30,
+        "PlateAppearances": 118,
+        "HitCnt": 108,
+        "RunBattedINCnt": 16,
+        "ScoreCnt": 13,
+        "HittingCnt": 27,
+        "OneBaseHitCnt": 16,
+        "TwoBaseHitCnt": 9,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 42,
+        "StrikeOutCnt": 21,
+        "StealBaseOKCnt": 6,
+        "Obp": 0.3135,
+        "Slg": 0.3888,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 6,
+        "GroundOut": 29,
+        "FlyOut": 31,
+        "Goao": 0.9354,
+        "Ops": 0.703,
+        "SB": 0.5,
+        "TA": 0.6704,
+        "Ssa": 412.0,
+        "Xbh": 11,
+        "Bbk": 0.476
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Nelson Castro",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641026936052425"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003974",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 27,
+        "DefendStationName": "2B",
+        "DefendCnt": 136,
+        "PutoutCnt": 59,
+        "AssistCnt": 75,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 24,
+        "JoinTripplePlayCnt": 1,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9852,
+        "TotalYearGames": 30
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Nelson Castro",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641406220961889"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000003974",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "3B",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 30
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2005": [
+        {
+          "SId": {
+            "Value": "0O325777804451964590"
+          },
+          "Cdt": "2024-11-20T21:36:20",
+          "Mdt": "2024-11-20T21:36:20",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2005",
+          "KindCode": "A",
+          "HitterAcnt": "0000003974",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 100,
+          "HitCnt": 91,
+          "RunBattedINCnt": 14,
+          "HittingCnt": 23,
+          "OneBaseHitCnt": 14,
+          "TwoBaseHitCnt": 8,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 34,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 9,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 16,
+          "GroundOuts": 24,
+          "FlyOuts": 28,
+          "Slg": 0.3736,
+          "Obp": 0.32,
+          "Avg": 0.2527,
+          "Ops": 0.694,
+          "Goao": 0.8571
+        },
+        {
+          "SId": {
+            "Value": "0O325777809723358003"
+          },
+          "Cdt": "2024-11-20T21:36:20",
+          "Mdt": "2024-11-20T21:36:20",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2005",
+          "KindCode": "A",
+          "HitterAcnt": "0000003974",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 18,
+          "HitCnt": 17,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 8,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 5,
+          "FlyOuts": 3,
+          "Slg": 0.4705,
+          "Obp": 0.2777,
+          "Avg": 0.2352,
+          "Ops": 0.749,
+          "Goao": 1.6666
+        }
+      ]
+    }
+  }
+}

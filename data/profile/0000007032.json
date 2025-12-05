@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007032",
+  "collectedAt": "2025-11-12 08:25:08",
+  "profile": {
+    "playerID": "0000007032",
+    "name": "CHEN Chung Kuang",
+    "nameFirst": "Chung Kuang",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "90",
+    "height": "185",
+    "weight": "90",
+    "born": "2002-02-17",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHEN Chung Kuang",
+        "PersKindCode": "D",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/files/atts/0P072578036324502398/90陳重光2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "CHEN Chung Kuang",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P269690231496544061"
+        },
+        "Cdt": "2025-09-26T19:10:22",
+        "Mdt": "2025-09-26T19:10:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007032",
+        "KindCode": "D",
+        "TeamNo": "AKP022",
+        "TotalTeamGames": 69,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.0,
+        "Whip": 3.0,
+        "Era": 9.0,
+        "PlateAppearances": 12,
+        "PitchCnt": 45,
+        "HittingCnt": 4,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 2,
+        "FlyOut": 2,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4,
+        "Bbk": 1.0,
+        "K9": 9.0,
+        "B9": 9.0,
+        "H9": 18.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "CHEN Chung Kuang",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P269690238442374948"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007032",
+        "KindCode": "D",
+        "TeamNo": "AKP022",
+        "TotalTeamGames": 69,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

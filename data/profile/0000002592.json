@@ -1,0 +1,250 @@
+{
+  "playerID": "0000002592",
+  "collectedAt": "2025-11-12 08:16:08",
+  "profile": {
+    "playerID": "0000002592",
+    "name": "Hiroaki Yoshimi",
+    "nameFirst": "Hiroaki",
+    "nameLast": "Yoshimi",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "70",
+    "born": "1978-10-25",
+    "debut": "2003-03-07",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000002592.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Hiroaki Yoshimi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Hiroaki Yoshimi",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435045564319377"
+        },
+        "Cdt": "2021-08-02T12:05:04",
+        "Mdt": "2021-08-02T12:05:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000002592",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 91,
+        "PlateAppearances": 411,
+        "HitCnt": 368,
+        "RunBattedINCnt": 47,
+        "ScoreCnt": 62,
+        "HittingCnt": 123,
+        "OneBaseHitCnt": 100,
+        "TwoBaseHitCnt": 19,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 1,
+        "TotalBases": 151,
+        "StrikeOutCnt": 26,
+        "StealBaseOKCnt": 13,
+        "Obp": 0.387,
+        "Slg": 0.4103,
+        "Avg": 0.3342,
+        "DoublePlayBatCnt": 7,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 30,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 6,
+        "GroundOut": 149,
+        "FlyOut": 80,
+        "Goao": 1.8625,
+        "Ops": 0.797,
+        "SB": 0.6842,
+        "TA": 0.7635,
+        "Ssa": 740.239,
+        "Xbh": 23,
+        "Bbk": 1.269
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Hiroaki Yoshimi",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446876130770038"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000002592",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 82,
+        "DefendStationName": "2B",
+        "DefendCnt": 445,
+        "PutoutCnt": 161,
+        "AssistCnt": 268,
+        "ErrorCnt": 16,
+        "JoinDoublePlayCnt": 59,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.964,
+        "TotalYearGames": 91
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Hiroaki Yoshimi",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445947358575210"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000002592",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 17,
+        "DefendStationName": "SS",
+        "DefendCnt": 58,
+        "PutoutCnt": 13,
+        "AssistCnt": 40,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9137,
+        "TotalYearGames": 91
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2003": [
+        {
+          "SId": {
+            "Value": "0M015145135066988012"
+          },
+          "Cdt": "2022-01-15T04:01:53",
+          "Mdt": "2022-01-15T04:01:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000002592",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 360,
+          "HitCnt": 324,
+          "RunBattedINCnt": 46,
+          "HittingCnt": 114,
+          "OneBaseHitCnt": 91,
+          "TwoBaseHitCnt": 19,
+          "ThreeBaseHitCnt": 3,
+          "HomeRunCnt": 1,
+          "TotalBases": 142,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 28,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 3,
+          "StrikeOutCnt": 21,
+          "GroundOuts": 118,
+          "FlyOuts": 76,
+          "Slg": 0.4382,
+          "Obp": 0.4061,
+          "Avg": 0.3518,
+          "Ops": 0.844,
+          "Goao": 1.5526
+        },
+        {
+          "SId": {
+            "Value": "0M015145130338473526"
+          },
+          "Cdt": "2022-01-15T04:01:53",
+          "Mdt": "2022-01-15T04:01:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000002592",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 51,
+          "HitCnt": 44,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 9,
+          "OneBaseHitCnt": 9,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 9,
+          "SacrificeHitCnt": 5,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 31,
+          "FlyOuts": 4,
+          "Slg": 0.2045,
+          "Obp": 0.2391,
+          "Avg": 0.2045,
+          "Ops": 0.444,
+          "Goao": 7.75
+        }
+      ]
+    }
+  }
+}

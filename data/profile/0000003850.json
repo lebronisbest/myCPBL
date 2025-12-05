@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003850",
+  "collectedAt": "2025-11-14 01:11:42",
+  "profile": {
+    "playerID": "0000003850",
+    "name": "Rafael Valdez",
+    "nameFirst": "Rafael",
+    "nameLast": "Valdez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "75",
+    "born": "1967-12-17",
+    "debut": "1993-03-31",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Rafael Valdez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Rafael Valdez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449653034693830"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000003850",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 12,
+        "PitchStarting": 4,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 40.0,
+        "Whip": 1.875,
+        "Era": 5.85,
+        "PlateAppearances": 187,
+        "PitchCnt": 760,
+        "HittingCnt": 42,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 33,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 32,
+        "EarnedRunCnt": 26,
+        "GroundOut": 39,
+        "FlyOut": 46,
+        "Goao": 0.8478,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.28,
+        "Bbk": 1.222,
+        "K9": 6.075,
+        "B9": 7.425,
+        "H9": 9.45
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Rafael Valdez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446116787018745"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000003850",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 12,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 2,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {}
+}

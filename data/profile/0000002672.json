@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002672",
+  "collectedAt": "2025-11-12 08:16:30",
+  "profile": {
+    "playerID": "0000002672",
+    "name": "Douglas Arguello",
+    "nameFirst": "Douglas",
+    "nameLast": "Arguello",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "91",
+    "born": "1984-11-12",
+    "debut": "",
+    "nationality": "Nicaragua",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

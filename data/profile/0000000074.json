@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000074",
+  "collectedAt": "2025-11-12 08:11:52",
+  "profile": {
+    "playerID": "0000000074",
+    "name": "YEH Chun Lin",
+    "nameFirst": "Chun Lin",
+    "nameLast": "YEH",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "57",
+    "height": "186",
+    "weight": "95",
+    "born": "1980-08-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "YEH Chun Lin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "YEH Chun Lin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640316000954478"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000074",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 21,
+        "PitchStarting": 0,
+        "PitchCloser": 21,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 4,
+        "InningPitched": 24.2,
+        "Whip": 1.864,
+        "Era": 5.108,
+        "PlateAppearances": 117,
+        "PitchCnt": 419,
+        "HittingCnt": 32,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 17,
+        "EarnedRunCnt": 14,
+        "GroundOut": 29,
+        "FlyOut": 33,
+        "Goao": 0.8787,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3265,
+        "Bbk": 1.875,
+        "K9": 2.918,
+        "B9": 5.108,
+        "H9": 11.675
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "YEH Chun Lin",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641361203139230"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000074",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 38,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002621",
+  "collectedAt": "2025-11-12 08:16:17",
+  "profile": {
+    "playerID": "0000002621",
+    "name": "Reynaldo García",
+    "nameFirst": "Reynaldo",
+    "nameLast": "García",
+    "position": "DH",
+    "team": "",
+    "playerNumber": "",
+    "height": "196",
+    "weight": "114",
+    "born": "1974-07-15",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003088",
+  "collectedAt": "2025-11-12 08:19:28",
+  "profile": {
+    "playerID": "0000003088",
+    "name": "CHENG Chung Jui",
+    "nameFirst": "Chung Jui",
+    "nameLast": "CHENG",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "100",
+    "born": "1982-09-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

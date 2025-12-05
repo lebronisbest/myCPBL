@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003206",
+  "collectedAt": "2025-11-12 08:20:43",
+  "profile": {
+    "playerID": "0000003206",
+    "name": "CHEN Yu Hsien",
+    "nameFirst": "Yu Hsien",
+    "nameLast": "CHEN",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "21",
+    "height": "182",
+    "weight": "89",
+    "born": "1984-02-06",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

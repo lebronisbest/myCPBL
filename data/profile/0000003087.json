@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003087",
+  "collectedAt": "2025-11-12 08:19:28",
+  "profile": {
+    "playerID": "0000003087",
+    "name": "LI Hsin Pang",
+    "nameFirst": "Hsin Pang",
+    "nameLast": "LI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "80",
+    "born": "1983-12-15",
+    "debut": "",
+    "nationality": "Individual Stats",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LI Hsin Pang",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LI Hsin Pang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640323446889248"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003087",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 3.2,
+        "Whip": 1.636,
+        "Era": 4.909,
+        "PlateAppearances": 17,
+        "PitchCnt": 54,
+        "HittingCnt": 3,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 4,
+        "FlyOut": 5,
+        "Goao": 0.8,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 7.363,
+        "H9": 7.363
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LI Hsin Pang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641228524679218"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003087",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

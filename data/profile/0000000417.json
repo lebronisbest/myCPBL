@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000417",
+  "collectedAt": "2025-11-12 08:32:48",
+  "profile": {
+    "playerID": "0000000417",
+    "name": "Tsuyoshi Kikuchihara",
+    "nameFirst": "Tsuyoshi",
+    "nameLast": "Kikuchihara",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "184",
+    "weight": "77",
+    "born": "1975-03-07",
+    "debut": "1995-07-11",
+    "nationality": "Japan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Tsuyoshi Kikuchihara",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Tsuyoshi Kikuchihara",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449382019632449"
+        },
+        "Cdt": "2021-08-02T12:28:57",
+        "Mdt": "2021-08-02T12:28:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000417",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 29.2,
+        "Whip": 1.516,
+        "Era": 5.46,
+        "PlateAppearances": 130,
+        "PitchCnt": 466,
+        "HittingCnt": 35,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 16,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 18,
+        "GroundOut": 49,
+        "FlyOut": 20,
+        "Goao": 2.45,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2941,
+        "Bbk": 0.625,
+        "K9": 4.853,
+        "B9": 3.033,
+        "H9": 10.617
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Tsuyoshi Kikuchihara",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446230580495012"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000417",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1995": [
+          {
+            "SId": {
+              "Value": "0M015217477469937322"
+            },
+            "Cdt": "2022-01-15T06:02:26",
+            "Mdt": "2022-01-15T06:02:26",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000417",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 104,
+            "PitchCnt": 355,
+            "StrikeCnt": 216,
+            "BallCnt": 139,
+            "HittingCnt": 25,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 43,
+            "FlyOuts": 19,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2577,
+            "Whip": null,
+            "Goao": 2.2631
+          },
+          {
+            "SId": {
+              "Value": "0M015217472732421846"
+            },
+            "Cdt": "2022-01-15T06:02:26",
+            "Mdt": "2022-01-15T06:02:26",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000417",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 26,
+            "PitchCnt": 111,
+            "StrikeCnt": 62,
+            "BallCnt": 49,
+            "HittingCnt": 10,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 1,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4545,
+            "Whip": null,
+            "Goao": 6.0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000530",
+  "collectedAt": "2025-11-12 08:36:37",
+  "profile": {
+    "playerID": "0000000530",
+    "name": "HSIAO Yun Tung",
+    "nameFirst": "Yun Tung",
+    "nameLast": "HSIAO",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "177",
+    "weight": "81",
+    "born": "1975-01-27",
+    "debut": "1999-03-20",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "HSIAO Yun Tung",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781942461703346/S0000000530.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HSIAO Yun Tung",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214435311220777573"
+        },
+        "Cdt": "2021-08-02T12:05:30",
+        "Mdt": "2021-08-02T12:05:30",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000530",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 21,
+        "PlateAppearances": 22,
+        "HitCnt": 20,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 4,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0909,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 8,
+        "FlyOut": 3,
+        "Goao": 2.6666,
+        "Ops": 0.091,
+        "SB": 0.0,
+        "TA": 0.1,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.222
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "HSIAO Yun Tung",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446640558108532"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000530",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 14,
+        "DefendStationName": "OF",
+        "DefendCnt": 6,
+        "PutoutCnt": 5,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015169644085646078"
+          },
+          "Cdt": "2022-01-15T04:42:44",
+          "Mdt": "2022-01-15T04:42:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000530",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 18,
+          "HitCnt": 17,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 8,
+          "FlyOuts": 3,
+          "Slg": 0.0,
+          "Obp": 0.0555,
+          "Avg": 0.0,
+          "Ops": 0.056,
+          "Goao": 2.6666
+        },
+        {
+          "SId": {
+            "Value": "0M015169649357121582"
+          },
+          "Cdt": "2022-01-15T04:42:44",
+          "Mdt": "2022-01-15T04:42:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000530",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 4,
+          "HitCnt": 3,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.25,
+          "Avg": 0.0,
+          "Ops": 0.25,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

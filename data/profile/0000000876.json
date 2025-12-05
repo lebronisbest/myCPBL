@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000876",
+  "collectedAt": "2025-11-14 01:10:21",
+  "profile": {
+    "playerID": "0000000876",
+    "name": "Jeremy Hill",
+    "nameFirst": "Jeremy",
+    "nameLast": "Hill",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "95",
+    "born": "1977-08-08",
+    "debut": "2007-05-29",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jeremy Hill",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jeremy Hill",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640297720802642"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000876",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 21,
+        "PitchStarting": 13,
+        "PitchCloser": 8,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 6,
+        "Loses": 9,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 78.0,
+        "Whip": 1.538,
+        "Era": 5.076,
+        "PlateAppearances": 356,
+        "PitchCnt": 1263,
+        "HittingCnt": 90,
+        "HomeRunCnt": 7,
+        "BasesONBallsCnt": 30,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 42,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 51,
+        "EarnedRunCnt": 44,
+        "GroundOut": 124,
+        "FlyOut": 66,
+        "Goao": 1.8787,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2875,
+        "Bbk": 0.809,
+        "K9": 4.846,
+        "B9": 3.461,
+        "H9": 10.384
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Jeremy Hill",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640830559887555"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000876",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 2,
+        "AssistCnt": 11,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8125,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {}
+}

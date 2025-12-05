@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000115",
+  "collectedAt": "2025-11-12 08:31:38",
+  "profile": {
+    "playerID": "0000000115",
+    "name": "Bryan Corey",
+    "nameFirst": "Bryan",
+    "nameLast": "Corey",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "32",
+    "height": "185",
+    "weight": "80",
+    "born": "1973-10-21",
+    "debut": "2011-09-04",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Bryan Corey",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Bryan Corey",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640271099295769"
+        },
+        "Cdt": "2024-11-20T17:47:06",
+        "Mdt": "2024-11-20T17:47:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000000115",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "PitchStarting": 4,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 22.2,
+        "Whip": 1.764,
+        "Era": 4.367,
+        "PlateAppearances": 110,
+        "PitchCnt": 426,
+        "HittingCnt": 35,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 16,
+        "EarnedRunCnt": 11,
+        "GroundOut": 23,
+        "FlyOut": 31,
+        "Goao": 0.7419,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3398,
+        "Bbk": 0.4,
+        "K9": 5.955,
+        "B9": 1.985,
+        "H9": 13.897
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Bryan Corey",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641367374534608"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000000115",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2011": [
+          {
+            "SId": {
+              "Value": "0O325742624305440628"
+            },
+            "Cdt": "2024-11-20T20:37:41",
+            "Mdt": "2024-11-20T20:37:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2011",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000115",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 58,
+            "PitchCnt": 204,
+            "StrikeCnt": 132,
+            "BallCnt": 72,
+            "HittingCnt": 17,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 12,
+            "FlyOuts": 18,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3148,
+            "Whip": null,
+            "Goao": 0.6666
+          },
+          {
+            "SId": {
+              "Value": "0O325742629577935142"
+            },
+            "Cdt": "2024-11-20T20:37:41",
+            "Mdt": "2024-11-20T20:37:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2011",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000115",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 52,
+            "PitchCnt": 222,
+            "StrikeCnt": 140,
+            "BallCnt": 82,
+            "HittingCnt": 18,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3673,
+            "Whip": null,
+            "Goao": 0.8461
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000726",
+  "collectedAt": "2025-11-12 08:33:59",
+  "profile": {
+    "playerID": "0000000726",
+    "name": "Tracy Thorpe",
+    "nameFirst": "Tracy",
+    "nameLast": "Thorpe",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "37",
+    "height": "192",
+    "weight": "113",
+    "born": "1980-12-15",
+    "debut": "2010-03-20",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Tracy Thorpe",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781978013921501/S0000000726.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Tracy Thorpe",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640305819370402"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000000726",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "PitchStarting": 0,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 2,
+        "ReliefPointCnt": 2,
+        "InningPitched": 9.0,
+        "Whip": 2.333,
+        "Era": 7.0,
+        "PlateAppearances": 48,
+        "PitchCnt": 189,
+        "HittingCnt": 13,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 7,
+        "GroundOut": 10,
+        "FlyOut": 8,
+        "Goao": 1.25,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3513,
+        "Bbk": 1.125,
+        "K9": 8.0,
+        "B9": 8.0,
+        "H9": 13.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Tracy Thorpe",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641372645873814"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000000726",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2010": [
+          {
+            "SId": {
+              "Value": "0O325745986766557941"
+            },
+            "Cdt": "2024-11-20T20:43:18",
+            "Mdt": "2024-11-20T20:43:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000726",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 32,
+            "PitchCnt": 122,
+            "StrikeCnt": 66,
+            "BallCnt": 56,
+            "HittingCnt": 8,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 1.0
+          },
+          {
+            "SId": {
+              "Value": "0O325745987300436968"
+            },
+            "Cdt": "2024-11-20T20:43:18",
+            "Mdt": "2024-11-20T20:43:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000726",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 16,
+            "PitchCnt": 66,
+            "StrikeCnt": 42,
+            "BallCnt": 24,
+            "HittingCnt": 5,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3846,
+            "Whip": null,
+            "Goao": 1.6666
+          }
+        ]
+      }
+    }
+  }
+}

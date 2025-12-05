@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000245",
+  "collectedAt": "2025-11-14 09:17:08",
+  "profile": {
+    "playerID": "0000000245",
+    "name": "George Glinatsis",
+    "nameFirst": "George",
+    "nameLast": "Glinatsis",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "95",
+    "born": "1969-06-29",
+    "debut": "1999-08-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "George Glinatsis",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "George Glinatsis",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449557807218397"
+        },
+        "Cdt": "2021-08-02T12:29:14",
+        "Mdt": "2021-08-02T12:29:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000245",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 5,
+        "PitchStarting": 2,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.1,
+        "Whip": 1.615,
+        "Era": 3.115,
+        "PlateAppearances": 80,
+        "PitchCnt": 302,
+        "HittingCnt": 18,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 6,
+        "GroundOut": 19,
+        "FlyOut": 17,
+        "Goao": 1.1176,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2727,
+        "Bbk": 0.857,
+        "K9": 7.269,
+        "B9": 5.192,
+        "H9": 9.346
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "George Glinatsis",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446133265249221"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000245",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.6666,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

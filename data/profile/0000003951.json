@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003951",
+  "collectedAt": "2025-11-12 08:23:56",
+  "profile": {
+    "playerID": "0000003951",
+    "name": "Juan Figueroa",
+    "nameFirst": "Juan",
+    "nameLast": "Figueroa",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "90",
+    "born": "1975-06-24",
+    "debut": "2004-03-03",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Juan Figueroa",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Juan Figueroa",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449466005293608"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000003951",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 19.0,
+        "Whip": 1.473,
+        "Era": 4.263,
+        "PlateAppearances": 82,
+        "PitchCnt": 339,
+        "HittingCnt": 17,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 25,
+        "FlyOut": 20,
+        "Goao": 1.25,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2575,
+        "Bbk": 1.5,
+        "K9": 3.789,
+        "B9": 5.21,
+        "H9": 8.052
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Juan Figueroa",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446446410283336"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000003951",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2004": [
+          {
+            "SId": {
+              "Value": "0M015137988142008483"
+            },
+            "Cdt": "2022-01-15T03:49:58",
+            "Mdt": "2022-01-15T03:49:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003951",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 46,
+            "PitchCnt": 183,
+            "StrikeCnt": 110,
+            "BallCnt": 73,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2564,
+            "Whip": null,
+            "Goao": 1.1666
+          },
+          {
+            "SId": {
+              "Value": "0M015137983414593997"
+            },
+            "Cdt": "2022-01-15T03:49:58",
+            "Mdt": "2022-01-15T03:49:58",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003951",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 36,
+            "PitchCnt": 154,
+            "StrikeCnt": 81,
+            "BallCnt": 73,
+            "HittingCnt": 7,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2592,
+            "Whip": null,
+            "Goao": 1.375
+          }
+        ]
+      }
+    }
+  }
+}

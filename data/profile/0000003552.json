@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003552",
+  "collectedAt": "2025-11-12 08:21:56",
+  "profile": {
+    "playerID": "0000003552",
+    "name": "WU Ching Yi",
+    "nameFirst": "Ching Yi",
+    "nameLast": "WU",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "174",
+    "weight": "70",
+    "born": "1987-12-19",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "WU Ching Yi",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WU Ching Yi",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640417465137157"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000003552",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 15,
+        "PlateAppearances": 13,
+        "HitCnt": 12,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3076,
+        "Slg": 0.25,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 7,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.558,
+        "SB": 0.0,
+        "TA": 0.4444,
+        "Ssa": 258.0,
+        "Xbh": 0,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "WU Ching Yi",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641307637940446"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000003552",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 16,
+        "DefendStationName": "OF",
+        "DefendCnt": 8,
+        "PutoutCnt": 7,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

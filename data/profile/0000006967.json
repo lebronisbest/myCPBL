@@ -1,0 +1,131 @@
+{
+  "playerID": "0000006967",
+  "collectedAt": "2025-11-12 08:25:06",
+  "profile": {
+    "playerID": "0000006967",
+    "name": "FUKUNAGA Shungo",
+    "nameFirst": "Shungo",
+    "nameLast": "FUKUNAGA",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "14",
+    "height": "184",
+    "weight": "100",
+    "born": "1994-05-14",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "FUKUNAGA Shungo",
+        "PersKindCode": "D",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/files/atts/0N171523823508121253/75福永春吾2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "L",
+        "Engname": "FUKUNAGA Shungo",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P003397407797105339"
+        },
+        "Cdt": "2025-01-03T11:02:20",
+        "Mdt": "2025-01-03T11:02:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000006967",
+        "KindCode": "D",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 80,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 18.1,
+        "Whip": 1.309,
+        "Era": 1.963,
+        "PlateAppearances": 73,
+        "PitchCnt": 260,
+        "HittingCnt": 18,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 4,
+        "GroundOut": 21,
+        "FlyOut": 14,
+        "Goao": 1.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2727,
+        "Bbk": 0.428,
+        "K9": 6.872,
+        "B9": 2.945,
+        "H9": 8.836
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "FUKUNAGA Shungo",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P003397883273878678"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000006967",
+        "KindCode": "D",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 80,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

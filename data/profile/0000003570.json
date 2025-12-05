@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003570",
+  "collectedAt": "2025-11-14 01:11:26",
+  "profile": {
+    "playerID": "0000003570",
+    "name": "LIU Yung Chun",
+    "nameFirst": "Yung Chun",
+    "nameLast": "LIU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "80",
+    "born": "1991-11-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LIU Yung Chun",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "LIU Yung Chun",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640327233045477"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003570",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 7,
+        "PitchStarting": 1,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 18.1,
+        "Whip": 1.527,
+        "Era": 2.945,
+        "PlateAppearances": 83,
+        "PitchCnt": 345,
+        "HittingCnt": 17,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 17,
+        "FlyOut": 23,
+        "Goao": 0.7391,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2394,
+        "Bbk": 0.733,
+        "K9": 7.363,
+        "B9": 5.4,
+        "H9": 8.345
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "LIU Yung Chun",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640916611503205"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003570",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002657",
+  "collectedAt": "2025-11-12 08:16:27",
+  "profile": {
+    "playerID": "0000002657",
+    "name": "Willie Collazo",
+    "nameFirst": "Willie",
+    "nameLast": "Collazo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1979-11-07",
+    "debut": "2010-04-29",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Willie Collazo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Willie Collazo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640536250800313"
+        },
+        "Cdt": "2024-11-20T17:47:33",
+        "Mdt": "2024-11-20T17:47:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000002657",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 10,
+        "PitchCloser": 0,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 68.2,
+        "Whip": 1.5,
+        "Era": 3.014,
+        "PlateAppearances": 298,
+        "PitchCnt": 1010,
+        "HittingCnt": 80,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 23,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 43,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 33,
+        "EarnedRunCnt": 23,
+        "GroundOut": 83,
+        "FlyOut": 66,
+        "Goao": 1.2575,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.303,
+        "Bbk": 0.604,
+        "K9": 5.635,
+        "B9": 3.014,
+        "H9": 10.485
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Willie Collazo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641040314334837"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000002657",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 26,
+        "PutoutCnt": 4,
+        "AssistCnt": 20,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.923,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2010": [
+          {
+            "SId": {
+              "Value": "0O325746467237359023"
+            },
+            "Cdt": "2024-11-20T20:44:05",
+            "Mdt": "2024-11-20T20:44:05",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002657",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 220,
+            "PitchCnt": 766,
+            "StrikeCnt": 485,
+            "BallCnt": 281,
+            "HittingCnt": 57,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 19,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 36,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 54,
+            "FlyOuts": 52,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2923,
+            "Whip": null,
+            "Goao": 1.0384
+          },
+          {
+            "SId": {
+              "Value": "0O325746462509744537"
+            },
+            "Cdt": "2024-11-20T20:44:05",
+            "Mdt": "2024-11-20T20:44:05",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002657",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 78,
+            "PitchCnt": 241,
+            "StrikeCnt": 156,
+            "BallCnt": 85,
+            "HittingCnt": 23,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 29,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 2.0714
+          }
+        ]
+      }
+    }
+  }
+}

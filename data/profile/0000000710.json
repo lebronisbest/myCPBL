@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000710",
+  "collectedAt": "2025-11-12 08:33:57",
+  "profile": {
+    "playerID": "0000000710",
+    "name": "Steve Kent",
+    "nameFirst": "Steve",
+    "nameLast": "Kent",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "34",
+    "height": "180",
+    "weight": "80",
+    "born": "1978-10-03",
+    "debut": "2008-03-20",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Steve Kent",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "Steve Kent",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640237411573079"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000710",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 98,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 21.1,
+        "Whip": 1.687,
+        "Era": 5.062,
+        "PlateAppearances": 100,
+        "PitchCnt": 346,
+        "HittingCnt": 27,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 16,
+        "EarnedRunCnt": 12,
+        "GroundOut": 29,
+        "FlyOut": 22,
+        "Goao": 1.3181,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3068,
+        "Bbk": 0.833,
+        "K9": 5.062,
+        "B9": 3.796,
+        "H9": 11.39
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Steve Kent",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640802076132563"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000710",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 98,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2008": [
+          {
+            "SId": {
+              "Value": "0O325755409737279104"
+            },
+            "Cdt": "2024-11-20T20:58:59",
+            "Mdt": "2024-11-20T20:58:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000710",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 71,
+            "PitchCnt": 261,
+            "StrikeCnt": 159,
+            "BallCnt": 102,
+            "HittingCnt": 19,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 19,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3064,
+            "Whip": null,
+            "Goao": 1.2666
+          },
+          {
+            "SId": {
+              "Value": "0O325755404000664618"
+            },
+            "Cdt": "2024-11-20T20:58:59",
+            "Mdt": "2024-11-20T20:58:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000710",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 29,
+            "PitchCnt": 83,
+            "StrikeCnt": 49,
+            "BallCnt": 34,
+            "HittingCnt": 8,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 10,
+            "FlyOuts": 7,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3076,
+            "Whip": null,
+            "Goao": 1.4285
+          }
+        ]
+      }
+    }
+  }
+}

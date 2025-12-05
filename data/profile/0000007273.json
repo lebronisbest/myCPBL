@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007273",
+  "collectedAt": "2025-11-12 08:25:26",
+  "profile": {
+    "playerID": "0000007273",
+    "name": "Ben Braymer",
+    "nameFirst": "Ben",
+    "nameLast": "Braymer",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "23",
+    "height": "188",
+    "weight": "96",
+    "born": "1994-04-28",
+    "debut": "2024-08-25",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ben Braymer",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0O236520609279011340/23班恩.png",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Ben Braymer",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397430374373340"
+        },
+        "Cdt": "2025-01-03T11:02:23",
+        "Mdt": "2025-01-03T11:02:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007273",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 6,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 28.1,
+        "Whip": 1.729,
+        "Era": 3.811,
+        "PlateAppearances": 131,
+        "PitchCnt": 545,
+        "HittingCnt": 31,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 22,
+        "FlyOut": 32,
+        "Goao": 0.6875,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2924,
+        "Bbk": 0.769,
+        "K9": 8.258,
+        "B9": 5.717,
+        "H9": 9.847
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Ben Braymer",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397658157647926"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007273",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 1,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2024": [
+          {
+            "SId": {
+              "Value": "0P003403019521527292"
+            },
+            "Cdt": "2025-01-03T11:11:41",
+            "Mdt": "2025-01-03T11:11:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007273",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 65,
+            "PitchCnt": 275,
+            "StrikeCnt": 173,
+            "BallCnt": 102,
+            "HittingCnt": 12,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 17,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 8,
+            "FlyOuts": 17,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2264,
+            "Whip": null,
+            "Goao": 0.4705
+          },
+          {
+            "SId": {
+              "Value": "0P003403015337981733"
+            },
+            "Cdt": "2025-01-03T11:11:41",
+            "Mdt": "2025-01-03T11:11:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007273",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 66,
+            "PitchCnt": 269,
+            "StrikeCnt": 160,
+            "BallCnt": 109,
+            "HittingCnt": 19,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3584,
+            "Whip": null,
+            "Goao": 0.9333
+          }
+        ]
+      }
+    }
+  }
+}

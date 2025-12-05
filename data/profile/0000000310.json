@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000310",
+  "collectedAt": "2025-11-12 08:32:23",
+  "profile": {
+    "playerID": "0000000310",
+    "name": "Kieran Mattison",
+    "nameFirst": "Kieran",
+    "nameLast": "Mattison",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "175",
+    "weight": "92",
+    "born": "1980-06-21",
+    "debut": "2009-04-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kieran Mattison",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kieran Mattison",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640262305665900"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000000310",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 0,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 1,
+        "ReliefPointCnt": 1,
+        "InningPitched": 7.0,
+        "Whip": 1.571,
+        "Era": 3.857,
+        "PlateAppearances": 32,
+        "PitchCnt": 122,
+        "HittingCnt": 6,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 3,
+        "GroundOut": 7,
+        "FlyOut": 9,
+        "Goao": 0.7777,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2222,
+        "Bbk": 1.0,
+        "K9": 6.428,
+        "B9": 6.428,
+        "H9": 7.714
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Kieran Mattison",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640790065400843"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000000310",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2009": [
+          {
+            "SId": {
+              "Value": "0O325751554936687282"
+            },
+            "Cdt": "2024-11-20T20:52:35",
+            "Mdt": "2024-11-20T20:52:35",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2009",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000310",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 22,
+            "PitchCnt": 75,
+            "StrikeCnt": 47,
+            "BallCnt": 28,
+            "HittingCnt": 4,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2,
+            "Whip": null,
+            "Goao": 1.0
+          },
+          {
+            "SId": {
+              "Value": "0O325751550208062796"
+            },
+            "Cdt": "2024-11-20T20:52:35",
+            "Mdt": "2024-11-20T20:52:35",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2009",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000310",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 10,
+            "PitchCnt": 47,
+            "StrikeCnt": 22,
+            "BallCnt": 25,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 1,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2857,
+            "Whip": null,
+            "Goao": 0.3333
+          }
+        ]
+      }
+    }
+  }
+}

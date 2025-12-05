@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000145",
+  "collectedAt": "2025-11-14 09:16:54",
+  "profile": {
+    "playerID": "0000000145",
+    "name": "Ramon Garcia",
+    "nameFirst": "Ramon",
+    "nameLast": "Garcia",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "75",
+    "born": "1984-10-30",
+    "debut": "2015-03-24",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781881409628067/S0000000145.jpg",
+    "imagePath": "photos\\0000000145.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramon Garcia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781881409628067/S0000000145.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Ramon Garcia",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640547649982757"
+        },
+        "Cdt": "2024-11-20T17:47:34",
+        "Mdt": "2024-11-20T17:47:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000145",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 5,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 31.1,
+        "Whip": 1.978,
+        "Era": 6.319,
+        "PlateAppearances": 153,
+        "PitchCnt": 602,
+        "HittingCnt": 53,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 0,
+        "BalkCnt": 1,
+        "RunCnt": 26,
+        "EarnedRunCnt": 22,
+        "GroundOut": 30,
+        "FlyOut": 42,
+        "Goao": 0.7142,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3785,
+        "Bbk": 0.473,
+        "K9": 5.457,
+        "B9": 2.585,
+        "H9": 15.223
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Ramon Garcia",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640811301783741"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000145",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

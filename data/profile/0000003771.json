@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003771",
+  "collectedAt": "2025-11-14 01:11:38",
+  "profile": {
+    "playerID": "0000003771",
+    "name": "Anazario Araujo",
+    "nameFirst": "Anazario",
+    "nameLast": "Araujo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "0",
+    "weight": "0",
+    "born": "1957-08-07",
+    "debut": "1991-03-28",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Anazario Araujo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Anazario Araujo",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449414449682960"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1991",
+        "Acnt": "0000003771",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "PitchStarting": 19,
+        "PitchCloser": 9,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 11,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 133.1,
+        "Whip": 1.312,
+        "Era": 3.172,
+        "PlateAppearances": 566,
+        "PitchCnt": 1888,
+        "HittingCnt": 138,
+        "HomeRunCnt": 6,
+        "BasesONBallsCnt": 37,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 39,
+        "WildPitchCnt": 5,
+        "BalkCnt": 1,
+        "RunCnt": 59,
+        "EarnedRunCnt": 47,
+        "GroundOut": 226,
+        "FlyOut": 125,
+        "Goao": 1.808,
+        "SacrificeHitCnt": 12,
+        "SacrificeFlyCnt": 9,
+        "PK": 0.0,
+        "Avg": 0.2721,
+        "Bbk": 0.974,
+        "K9": 2.632,
+        "B9": 2.497,
+        "H9": 9.315
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Anazario Araujo",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446288954327800"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1991",
+        "Acnt": "0000003771",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 40,
+        "PutoutCnt": 13,
+        "AssistCnt": 23,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002613",
+  "collectedAt": "2025-11-14 09:18:44",
+  "profile": {
+    "playerID": "0000002613",
+    "name": "Toshihide Narimoto",
+    "nameFirst": "Toshihide",
+    "nameLast": "Narimoto",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1968-09-11",
+    "debut": "2005-03-18",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Toshihide Narimoto",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Toshihide Narimoto",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640241642022810"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000002613",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PitchStarting": 6,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 27.2,
+        "Whip": 1.409,
+        "Era": 3.903,
+        "PlateAppearances": 122,
+        "PitchCnt": 408,
+        "HittingCnt": 26,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 12,
+        "GroundOut": 33,
+        "FlyOut": 29,
+        "Goao": 1.1379,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2549,
+        "Bbk": 0.789,
+        "K9": 6.18,
+        "B9": 4.228,
+        "H9": 8.457
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Toshihide Narimoto",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641016610501247"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000002613",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,132 @@
+{
+  "playerID": "0000003872",
+  "collectedAt": "2025-11-14 09:19:32",
+  "profile": {
+    "playerID": "0000003872",
+    "name": "Steve Penko",
+    "nameFirst": "Steve",
+    "nameLast": "Penko",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "93",
+    "born": "1967-08-01",
+    "debut": "1998-09-20",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782179304505577/S0000003872.jpg",
+    "imagePath": "photos\\0000003872.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Steve Penko",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782179304505577/S0000003872.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Steve Penko",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832340620319708"
+        },
+        "Cdt": "2024-09-06T23:07:14",
+        "Mdt": "2024-09-06T23:07:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003872",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "PitchStarting": 1,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 8.1,
+        "Whip": 2.52,
+        "Era": 5.4,
+        "PlateAppearances": 46,
+        "PitchCnt": 152,
+        "HittingCnt": 14,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 5,
+        "GroundOut": 16,
+        "FlyOut": 3,
+        "Goao": 5.3333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3589,
+        "Bbk": 1.166,
+        "K9": 6.48,
+        "B9": 7.56,
+        "H9": 15.12
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Steve Penko",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832356672192990"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003872",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 0,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

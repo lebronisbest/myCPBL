@@ -1,0 +1,313 @@
+{
+  "playerID": "0000002622",
+  "collectedAt": "2025-11-12 08:16:17",
+  "profile": {
+    "playerID": "0000002622",
+    "name": "Darryl Brinkley",
+    "nameFirst": "Darryl",
+    "nameLast": "Brinkley",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "93",
+    "born": "1965-12-23",
+    "debut": "2005-08-09",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000002622.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Darryl Brinkley",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Darryl Brinkley",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640329920506152"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000002622",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 34,
+        "PlateAppearances": 140,
+        "HitCnt": 130,
+        "RunBattedINCnt": 30,
+        "ScoreCnt": 20,
+        "HittingCnt": 42,
+        "OneBaseHitCnt": 25,
+        "TwoBaseHitCnt": 11,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 6,
+        "TotalBases": 71,
+        "StrikeOutCnt": 29,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.3642,
+        "Slg": 0.5461,
+        "Avg": 0.323,
+        "DoublePlayBatCnt": 4,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 33,
+        "FlyOut": 27,
+        "Goao": 1.2222,
+        "Ops": 0.91,
+        "SB": 0.8,
+        "TA": 0.9032,
+        "Ssa": 664.076,
+        "Xbh": 17,
+        "Bbk": 0.31
+      }
+    ],
+    "E": [
+      {
+        "Name": "Darryl Brinkley",
+        "PersKindCode": "E",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Darryl Brinkley",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640371324002903"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000002622",
+        "KindCode": "E",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 4,
+        "TotalGames": 4,
+        "PlateAppearances": 15,
+        "HitCnt": 14,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 2,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2666,
+        "Slg": 0.2142,
+        "Avg": 0.2142,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 4,
+        "Goao": 0.5,
+        "Ops": 0.481,
+        "SB": 1.0,
+        "TA": 0.4545,
+        "Ssa": 227.285,
+        "Xbh": 0,
+        "Bbk": 0.2
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Darryl Brinkley",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641227108435916"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000002622",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 34,
+        "DefendStationName": "OF",
+        "DefendCnt": 43,
+        "PutoutCnt": 40,
+        "AssistCnt": 2,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9767,
+        "TotalYearGames": 32
+      }
+    ],
+    "E": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Darryl Brinkley",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641009077159295"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000002622",
+        "KindCode": "E",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 4,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 6,
+        "PutoutCnt": 6,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2005": [
+        {
+          "SId": {
+            "Value": "0O325777020929560621"
+          },
+          "Cdt": "2024-11-20T21:35:02",
+          "Mdt": "2024-11-20T21:35:02",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2005",
+          "KindCode": "A",
+          "HitterAcnt": "0000002622",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 122,
+          "HitCnt": 114,
+          "RunBattedINCnt": 24,
+          "HittingCnt": 38,
+          "OneBaseHitCnt": 23,
+          "TwoBaseHitCnt": 9,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 6,
+          "TotalBases": 65,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 7,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 21,
+          "GroundOuts": 31,
+          "FlyOuts": 24,
+          "Slg": 0.5701,
+          "Obp": 0.377,
+          "Avg": 0.3333,
+          "Ops": 0.947,
+          "Goao": 1.2916
+        },
+        {
+          "SId": {
+            "Value": "0O325777026291955135"
+          },
+          "Cdt": "2024-11-20T21:35:02",
+          "Mdt": "2024-11-20T21:35:02",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2005",
+          "KindCode": "A",
+          "HitterAcnt": "0000002622",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 18,
+          "HitCnt": 16,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 2,
+          "FlyOuts": 3,
+          "Slg": 0.375,
+          "Obp": 0.2777,
+          "Avg": 0.25,
+          "Ops": 0.653,
+          "Goao": 0.6666
+        }
+      ]
+    }
+  }
+}

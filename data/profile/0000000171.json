@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000171",
+  "collectedAt": "2025-11-12 08:36:33",
+  "profile": {
+    "playerID": "0000000171",
+    "name": "Kojima Keiichi",
+    "nameFirst": "Kojima",
+    "nameLast": "Keiichi",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "90",
+    "born": "1968-07-01",
+    "debut": "1999-06-15",
+    "nationality": "Japan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kojima Keiichi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Kojima Keiichi",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449453189025902"
+        },
+        "Cdt": "2021-08-02T12:29:05",
+        "Mdt": "2021-08-02T12:29:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000171",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 1,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 18.0,
+        "Whip": 1.5,
+        "Era": 1.5,
+        "PlateAppearances": 77,
+        "PitchCnt": 287,
+        "HittingCnt": 16,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 23,
+        "FlyOut": 14,
+        "Goao": 1.6428,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.846,
+        "K9": 6.5,
+        "B9": 5.5,
+        "H9": 8.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Kojima Keiichi",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446273355704732"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000171",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015173687475091824"
+            },
+            "Cdt": "2022-01-15T04:49:27",
+            "Mdt": "2022-01-15T04:49:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000171",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 54,
+            "PitchCnt": 194,
+            "StrikeCnt": 108,
+            "BallCnt": 86,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2272,
+            "Whip": null,
+            "Goao": 1.1666
+          },
+          {
+            "SId": {
+              "Value": "0M015173682747575348"
+            },
+            "Cdt": "2022-01-15T04:49:27",
+            "Mdt": "2022-01-15T04:49:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000171",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 23,
+            "PitchCnt": 90,
+            "StrikeCnt": 54,
+            "BallCnt": 36,
+            "HittingCnt": 6,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 9,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3,
+            "Whip": null,
+            "Goao": 4.5
+          }
+        ]
+      }
+    }
+  }
+}

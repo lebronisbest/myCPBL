@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002630",
+  "collectedAt": "2025-11-12 08:16:20",
+  "profile": {
+    "playerID": "0000002630",
+    "name": "Eric Cyr",
+    "nameFirst": "Eric",
+    "nameLast": "Cyr",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "92",
+    "born": "1979-02-11",
+    "debut": "2006-03-25",
+    "nationality": "Canada",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Eric Cyr",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Eric Cyr",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640258606161970"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002630",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 19,
+        "PitchStarting": 19,
+        "PitchCloser": 0,
+        "CompleteGames": 3,
+        "ShoutOut": 2,
+        "NoBaseBalled": 0,
+        "Wins": 9,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 128.2,
+        "Whip": 1.189,
+        "Era": 2.518,
+        "PlateAppearances": 530,
+        "PitchCnt": 2019,
+        "HittingCnt": 125,
+        "HomeRunCnt": 6,
+        "BasesONBallsCnt": 28,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 97,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 48,
+        "EarnedRunCnt": 36,
+        "GroundOut": 157,
+        "FlyOut": 118,
+        "Goao": 1.3305,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2551,
+        "Bbk": 0.34,
+        "K9": 6.784,
+        "B9": 1.958,
+        "H9": 8.743
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Eric Cyr",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641255406232259"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002630",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 19,
+        "DefendStationName": "P",
+        "DefendCnt": 26,
+        "PutoutCnt": 8,
+        "AssistCnt": 17,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9615,
+        "TotalYearGames": 19
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2006": [
+          {
+            "SId": {
+              "Value": "0O325770406193125241"
+            },
+            "Cdt": "2024-11-20T21:23:59",
+            "Mdt": "2024-11-20T21:23:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002630",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 446,
+            "PitchCnt": 1716,
+            "StrikeCnt": 1133,
+            "BallCnt": 583,
+            "HittingCnt": 102,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 20,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 87,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 132,
+            "FlyOuts": 102,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.244,
+            "Whip": null,
+            "Goao": 1.2941
+          },
+          {
+            "SId": {
+              "Value": "0O325770401465600754"
+            },
+            "Cdt": "2024-11-20T21:23:59",
+            "Mdt": "2024-11-20T21:23:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002630",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 84,
+            "PitchCnt": 298,
+            "StrikeCnt": 185,
+            "BallCnt": 113,
+            "HittingCnt": 23,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 25,
+            "FlyOuts": 16,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3194,
+            "Whip": null,
+            "Goao": 1.5625
+          }
+        ]
+      }
+    }
+  }
+}

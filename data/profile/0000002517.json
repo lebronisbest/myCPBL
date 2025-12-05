@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002517",
+  "collectedAt": "2025-11-12 08:15:49",
+  "profile": {
+    "playerID": "0000002517",
+    "name": "CHEN Hsuan Chi",
+    "nameFirst": "Hsuan Chi",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "81",
+    "born": "1962-09-05",
+    "debut": "1990-06-02",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "CHEN Hsuan Chi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "CHEN Hsuan Chi",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449584865784394"
+        },
+        "Cdt": "2021-08-02T12:29:17",
+        "Mdt": "2021-08-02T12:29:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000002517",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "PitchStarting": 7,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.1,
+        "Whip": 1.646,
+        "Era": 6.09,
+        "PlateAppearances": 205,
+        "PitchCnt": 675,
+        "HittingCnt": 48,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 31,
+        "EarnedRunCnt": 30,
+        "GroundOut": 68,
+        "FlyOut": 47,
+        "Goao": 1.4468,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2711,
+        "Bbk": 1.8,
+        "K9": 3.045,
+        "B9": 5.075,
+        "H9": 9.744
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHEN Hsuan Chi",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446338355792727"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000002517",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 3,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1990": [
+          {
+            "SId": {
+              "Value": "0M015244025951913749"
+            },
+            "Cdt": "2022-01-15T06:46:42",
+            "Mdt": "2022-01-15T06:46:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1990",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002517",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 168,
+            "PitchCnt": 542,
+            "StrikeCnt": 297,
+            "BallCnt": 245,
+            "HittingCnt": 35,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 21,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 57,
+            "FlyOuts": 39,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2413,
+            "Whip": null,
+            "Goao": 1.4615
+          },
+          {
+            "SId": {
+              "Value": "0M015244020223307253"
+            },
+            "Cdt": "2022-01-15T06:46:42",
+            "Mdt": "2022-01-15T06:46:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1990",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002517",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 37,
+            "PitchCnt": 132,
+            "StrikeCnt": 72,
+            "BallCnt": 60,
+            "HittingCnt": 13,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4062,
+            "Whip": null,
+            "Goao": 1.375
+          }
+        ]
+      }
+    }
+  }
+}

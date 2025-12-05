@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003605",
+  "collectedAt": "2025-11-12 08:22:11",
+  "profile": {
+    "playerID": "0000003605",
+    "name": "LEE Tu Hsuan",
+    "nameFirst": "Tu Hsuan",
+    "nameLast": "LEE",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "91",
+    "born": "1988-04-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

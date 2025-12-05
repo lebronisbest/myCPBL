@@ -1,0 +1,250 @@
+{
+  "playerID": "0000002476",
+  "collectedAt": "2025-11-12 08:15:39",
+  "profile": {
+    "playerID": "0000002476",
+    "name": "Domingo Michel",
+    "nameFirst": "Domingo",
+    "nameLast": "Michel",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "85",
+    "born": "1965-01-25",
+    "debut": "1995-03-26",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000002476.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Domingo Michel",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Domingo Michel",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435649273860474"
+        },
+        "Cdt": "2021-08-02T12:06:03",
+        "Mdt": "2021-08-02T12:06:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000002476",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 18,
+        "PlateAppearances": 71,
+        "HitCnt": 62,
+        "RunBattedINCnt": 7,
+        "ScoreCnt": 6,
+        "HittingCnt": 17,
+        "OneBaseHitCnt": 13,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 23,
+        "StrikeOutCnt": 11,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3382,
+        "Slg": 0.3709,
+        "Avg": 0.2741,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 19,
+        "FlyOut": 18,
+        "Goao": 1.0555,
+        "Ops": 0.709,
+        "SB": 1.0,
+        "TA": 0.6888,
+        "Ssa": 352.193,
+        "Xbh": 4,
+        "Bbk": 0.545
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Domingo Michel",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446760143653901"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000002476",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "DefendStationName": "2B",
+        "DefendCnt": 49,
+        "PutoutCnt": 17,
+        "AssistCnt": 30,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9591,
+        "TotalYearGames": 18
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Domingo Michel",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446527589201911"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000002476",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "DefendStationName": "OF",
+        "DefendCnt": 17,
+        "PutoutCnt": 17,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1995": [
+        {
+          "SId": {
+            "Value": "0M015215124664024596"
+          },
+          "Cdt": "2022-01-15T05:58:31",
+          "Mdt": "2022-01-15T05:58:31",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000002476",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 66,
+          "HitCnt": 58,
+          "RunBattedINCnt": 7,
+          "HittingCnt": 15,
+          "OneBaseHitCnt": 11,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 21,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 5,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 10,
+          "GroundOuts": 19,
+          "FlyOuts": 17,
+          "Slg": 0.362,
+          "Obp": 0.3174,
+          "Avg": 0.2586,
+          "Ops": 0.679,
+          "Goao": 1.1176
+        },
+        {
+          "SId": {
+            "Value": "0M015215120937518009"
+          },
+          "Cdt": "2022-01-15T05:58:31",
+          "Mdt": "2022-01-15T05:58:31",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1995",
+          "KindCode": "A",
+          "HitterAcnt": "0000002476",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 5,
+          "HitCnt": 4,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.5,
+          "Obp": 0.6,
+          "Avg": 0.5,
+          "Ops": 1.1,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000081",
+  "collectedAt": "2025-11-14 09:16:47",
+  "profile": {
+    "playerID": "0000000081",
+    "name": "Luis Martinez",
+    "nameFirst": "Luis",
+    "nameLast": "Martinez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "198",
+    "weight": "117",
+    "born": "1980-01-20",
+    "debut": "2007-05-06",
+    "nationality": "Puerto Rico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Luis Martinez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Luis Martinez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640242057009419"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000081",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 15.1,
+        "Whip": 1.956,
+        "Era": 7.043,
+        "PlateAppearances": 75,
+        "PitchCnt": 260,
+        "HittingCnt": 21,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 12,
+        "GroundOut": 18,
+        "FlyOut": 19,
+        "Goao": 0.9473,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.323,
+        "Bbk": 1.125,
+        "K9": 4.695,
+        "B9": 5.282,
+        "H9": 12.326
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Luis Martinez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641137103538379"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000081",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

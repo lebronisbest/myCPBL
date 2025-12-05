@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000106",
+  "collectedAt": "2025-11-14 01:09:15",
+  "profile": {
+    "playerID": "0000000106",
+    "name": "Mitsuhashi Naoki",
+    "nameFirst": "Mitsuhashi",
+    "nameLast": "Naoki",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1980-12-02",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Mitsuhashi Naoki",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Mitsuhashi Naoki",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640278032177046"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000000106",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 2,
+        "PitchStarting": 2,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 11.2,
+        "Whip": 1.799,
+        "Era": 5.399,
+        "PlateAppearances": 55,
+        "PitchCnt": 176,
+        "HittingCnt": 20,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 7,
+        "GroundOut": 12,
+        "FlyOut": 20,
+        "Goao": 0.6,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3773,
+        "Bbk": 0.5,
+        "K9": 1.542,
+        "B9": 0.771,
+        "H9": 15.428
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Mitsuhashi Naoki",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641350212096453"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000000106",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

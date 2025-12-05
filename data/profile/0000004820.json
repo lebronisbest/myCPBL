@@ -1,0 +1,246 @@
+{
+  "playerID": "0000004820",
+  "collectedAt": "2025-11-12 08:23:31",
+  "profile": {
+    "playerID": "0000004820",
+    "name": "Austin Bibens-Dirkx",
+    "nameFirst": "Austin",
+    "nameLast": "Bibens-Dirkx",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "44",
+    "height": "175",
+    "weight": "85",
+    "born": "1985-04-29",
+    "debut": "2019-03-28",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Austin Bibens-Dirkx",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Austin Bibens-Dirkx",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396575730018116"
+        },
+        "Cdt": "2025-01-03T11:00:57",
+        "Mdt": "2025-01-03T11:00:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2019",
+        "Acnt": "0000004820",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 6,
+        "PitchCloser": 9,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 46.0,
+        "Whip": 1.304,
+        "Era": 5.282,
+        "PlateAppearances": 204,
+        "PitchCnt": 834,
+        "HittingCnt": 46,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 37,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 34,
+        "EarnedRunCnt": 27,
+        "GroundOut": 51,
+        "FlyOut": 47,
+        "Goao": 1.0851,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2584,
+        "Bbk": 0.54,
+        "K9": 7.239,
+        "B9": 2.739,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Austin Bibens-Dirkx",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397710377711668"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2019",
+        "Acnt": "0000004820",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 5,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2019": [
+          {
+            "SId": {
+              "Value": "0P003471418743795819"
+            },
+            "Cdt": "2025-01-03T13:05:40",
+            "Mdt": "2025-01-03T13:05:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2019",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004820",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 96,
+            "PitchCnt": 374,
+            "StrikeCnt": 231,
+            "BallCnt": 143,
+            "HittingCnt": 15,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 6,
+            "StrikeOutCnt": 23,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 26,
+            "FlyOuts": 21,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1764,
+            "Whip": null,
+            "Goao": 1.238
+          },
+          {
+            "SId": {
+              "Value": "0P003471413015289333"
+            },
+            "Cdt": "2025-01-03T13:05:40",
+            "Mdt": "2025-01-03T13:05:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2019",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004820",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 108,
+            "PitchCnt": 451,
+            "StrikeCnt": 279,
+            "BallCnt": 172,
+            "HittingCnt": 31,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 14,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 28,
+            "FlyOuts": 26,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 1.0769
+          }
+        ]
+      }
+    }
+  }
+}

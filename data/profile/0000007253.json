@@ -1,0 +1,132 @@
+{
+  "playerID": "0000007253",
+  "collectedAt": "2025-11-14 09:20:25",
+  "profile": {
+    "playerID": "0000007253",
+    "name": "Daniel MENGDEN",
+    "nameFirst": "Daniel",
+    "nameLast": "MENGDEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "95",
+    "born": "1993-02-19",
+    "debut": "2024-03-31",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0O086395863486763637/猛登2024.jpg",
+    "imagePath": "photos\\0000007253.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Daniel MENGDEN",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0O086395863486763637/猛登2024.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Daniel MENGDEN",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003396935016064568"
+        },
+        "Cdt": "2025-01-03T11:01:32",
+        "Mdt": "2025-01-03T11:01:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007253",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "PitchStarting": 25,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 10,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 154.0,
+        "Whip": 1.136,
+        "Era": 2.863,
+        "PlateAppearances": 641,
+        "PitchCnt": 2455,
+        "HittingCnt": 132,
+        "HomeRunCnt": 9,
+        "BasesONBallsCnt": 43,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 17,
+        "StrikeOutCnt": 114,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 55,
+        "EarnedRunCnt": 49,
+        "GroundOut": 181,
+        "FlyOut": 154,
+        "Goao": 1.1753,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.2328,
+        "Bbk": 0.526,
+        "K9": 6.662,
+        "B9": 2.512,
+        "H9": 7.714
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Daniel MENGDEN",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397779680315120"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007253",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 40,
+        "PutoutCnt": 16,
+        "AssistCnt": 22,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.95,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

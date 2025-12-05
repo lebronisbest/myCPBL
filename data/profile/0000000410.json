@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000410",
+  "collectedAt": "2025-11-14 01:09:42",
+  "profile": {
+    "playerID": "0000000410",
+    "name": "Pascual Perez",
+    "nameFirst": "Pascual",
+    "nameLast": "Perez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "82",
+    "born": "1959-05-17",
+    "debut": "1996-03-29",
+    "nationality": "Dominican Republic",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Pascual Perez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "S",
+        "Engname": "Pascual Perez",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449563170168789"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000000410",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 35.0,
+        "Whip": 1.257,
+        "Era": 1.8,
+        "PlateAppearances": 148,
+        "PitchCnt": 515,
+        "HittingCnt": 34,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 21,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 7,
+        "GroundOut": 51,
+        "FlyOut": 31,
+        "Goao": 1.6451,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2518,
+        "Bbk": 0.523,
+        "K9": 5.4,
+        "B9": 2.571,
+        "H9": 8.742
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Pascual Perez",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446013223866225"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000000410",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 4,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

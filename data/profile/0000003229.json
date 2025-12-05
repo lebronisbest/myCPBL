@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003229",
+  "collectedAt": "2025-11-12 08:20:48",
+  "profile": {
+    "playerID": "0000003229",
+    "name": "HSU Pei Yuan",
+    "nameFirst": "Pei Yuan",
+    "nameLast": "HSU",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "42",
+    "height": "178",
+    "weight": "75",
+    "born": "1987-06-07",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HSU Pei Yuan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HSU Pei Yuan",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640330713720036"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000003229",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 10,
+        "PlateAppearances": 18,
+        "HitCnt": 18,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 5,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1666,
+        "Slg": 0.2777,
+        "Avg": 0.1666,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 4,
+        "Goao": 1.5,
+        "Ops": 0.445,
+        "SB": 0.0,
+        "TA": 0.3333,
+        "Ssa": 181.666,
+        "Xbh": 2,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "HSU Pei Yuan",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641203626115858"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000003229",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 34,
+        "TotalGames": 9,
+        "DefendStationName": "OF",
+        "DefendCnt": 12,
+        "PutoutCnt": 12,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

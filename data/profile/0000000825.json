@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000825",
+  "collectedAt": "2025-11-12 08:30:00",
+  "profile": {
+    "playerID": "0000000825",
+    "name": "Roberto Mejia",
+    "nameFirst": "Roberto",
+    "nameLast": "Mejia",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "95",
+    "born": "1972-04-14",
+    "debut": "2004-03-07",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000825.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Roberto Mejia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Roberto Mejia",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435076136286412"
+        },
+        "Cdt": "2021-08-02T12:05:07",
+        "Mdt": "2021-08-02T12:05:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000825",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "PlateAppearances": 37,
+        "HitCnt": 35,
+        "RunBattedINCnt": 5,
+        "ScoreCnt": 6,
+        "HittingCnt": 10,
+        "OneBaseHitCnt": 7,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 13,
+        "StrikeOutCnt": 8,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.2972,
+        "Slg": 0.3714,
+        "Avg": 0.2857,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 11,
+        "FlyOut": 7,
+        "Goao": 1.5714,
+        "Ops": 0.668,
+        "SB": 0.5,
+        "TA": 0.5714,
+        "Ssa": 323.714,
+        "Xbh": 3,
+        "Bbk": 0.125
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Roberto Mejia",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446718663966903"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000825",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "2B",
+        "DefendCnt": 49,
+        "PutoutCnt": 24,
+        "AssistCnt": 24,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9795,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015139307418576779"
+          },
+          "Cdt": "2022-01-15T03:52:10",
+          "Mdt": "2022-01-15T03:52:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000825",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 24,
+          "HitCnt": 22,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 9,
+          "FlyOuts": 6,
+          "Slg": 0.2272,
+          "Obp": 0.2083,
+          "Avg": 0.1818,
+          "Ops": 0.435,
+          "Goao": 1.5
+        },
+        {
+          "SId": {
+            "Value": "0M015139302780051293"
+          },
+          "Cdt": "2022-01-15T03:52:10",
+          "Mdt": "2022-01-15T03:52:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000825",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 13,
+          "HitCnt": 13,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 6,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 8,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 2,
+          "FlyOuts": 1,
+          "Slg": 0.6153,
+          "Obp": 0.4615,
+          "Avg": 0.4615,
+          "Ops": 1.077,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

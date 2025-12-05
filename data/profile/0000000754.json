@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000754",
+  "collectedAt": "2025-11-14 09:18:04",
+  "profile": {
+    "playerID": "0000000754",
+    "name": "Ramon Pena",
+    "nameFirst": "Ramon",
+    "nameLast": "Pena",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "109",
+    "born": "1982-01-09",
+    "debut": "2014-09-05",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781988634586041/S0000000754.jpg",
+    "imagePath": "photos\\0000000754.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramon Pena",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781988634586041/S0000000754.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ramon Pena",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640371112755164"
+        },
+        "Cdt": "2024-11-20T17:47:16",
+        "Mdt": "2024-11-20T17:47:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000000754",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 11,
+        "PitchStarting": 0,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 6,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 11.2,
+        "Whip": 1.371,
+        "Era": 3.085,
+        "PlateAppearances": 51,
+        "PitchCnt": 173,
+        "HittingCnt": 12,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 4,
+        "GroundOut": 14,
+        "FlyOut": 12,
+        "Goao": 1.1666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2666,
+        "Bbk": 0.444,
+        "K9": 6.942,
+        "B9": 3.085,
+        "H9": 9.257
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Ramon Pena",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641033097619819"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000000754",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

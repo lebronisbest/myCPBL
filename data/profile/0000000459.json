@@ -1,0 +1,172 @@
+{
+  "playerID": "0000000459",
+  "collectedAt": "2025-11-12 08:32:56",
+  "profile": {
+    "playerID": "0000000459",
+    "name": "Matthew Stark",
+    "nameFirst": "Matthew",
+    "nameLast": "Stark",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "192",
+    "weight": "102",
+    "born": "1965-01-25",
+    "debut": "1994-06-19",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Matthew Stark",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Matthew Stark",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214435465086341668"
+        },
+        "Cdt": "2021-08-02T12:05:45",
+        "Mdt": "2021-08-02T12:05:45",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000459",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 6,
+        "PlateAppearances": 15,
+        "HitCnt": 15,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 0,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 4,
+        "StrikeOutCnt": 4,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2,
+        "Slg": 0.2666,
+        "Avg": 0.2,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 3,
+        "Goao": 1.6666,
+        "Ops": 0.467,
+        "SB": 0.0,
+        "TA": 0.3076,
+        "Ssa": 209.0,
+        "Xbh": 1,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Matthew Stark",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446307320729916"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000459",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 3,
+        "DefendStationName": "1B",
+        "DefendCnt": 28,
+        "PutoutCnt": 27,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9642,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1994": [
+        {
+          "SId": {
+            "Value": "0M015218589734331797"
+          },
+          "Cdt": "2022-01-15T06:04:18",
+          "Mdt": "2022-01-15T06:04:18",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1994",
+          "KindCode": "A",
+          "HitterAcnt": "0000000459",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 15,
+          "HitCnt": 15,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 5,
+          "FlyOuts": 3,
+          "Slg": 0.2666,
+          "Obp": 0.2,
+          "Avg": 0.2,
+          "Ops": 0.467,
+          "Goao": 1.6666
+        }
+      ]
+    }
+  }
+}

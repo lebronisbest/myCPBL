@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000714",
+  "collectedAt": "2025-11-14 09:18:00",
+  "profile": {
+    "playerID": "0000000714",
+    "name": "Carlos Rivera",
+    "nameFirst": "Carlos",
+    "nameLast": "Rivera",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "104",
+    "born": "1978-06-10",
+    "debut": "2008-06-07",
+    "nationality": "Puerto Rico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Carlos Rivera",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Carlos Rivera",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640292429293222"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000714",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 98,
+        "TotalGames": 29,
+        "PlateAppearances": 125,
+        "HitCnt": 112,
+        "RunBattedINCnt": 23,
+        "ScoreCnt": 13,
+        "HittingCnt": 35,
+        "OneBaseHitCnt": 26,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 3,
+        "TotalBases": 50,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.376,
+        "Slg": 0.4464,
+        "Avg": 0.3125,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 29,
+        "FlyOut": 35,
+        "Goao": 0.8285,
+        "Ops": 0.822,
+        "SB": 1.0,
+        "TA": 0.8125,
+        "Ssa": 537.5,
+        "Xbh": 9,
+        "Bbk": 0.857
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Carlos Rivera",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641264087071690"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000714",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 98,
+        "TotalGames": 1,
+        "DefendStationName": "1B",
+        "DefendCnt": 9,
+        "PutoutCnt": 6,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

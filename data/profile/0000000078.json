@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000078",
+  "collectedAt": "2025-11-12 08:11:53",
+  "profile": {
+    "playerID": "0000000078",
+    "name": "Horacio Estrada",
+    "nameFirst": "Horacio",
+    "nameLast": "Estrada",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "37",
+    "height": "180",
+    "weight": "85",
+    "born": "1975-02-19",
+    "debut": "2007-03-18",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Horacio Estrada",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781861525781925/S0000000078.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Horacio Estrada",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640263167773571"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000078",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 23.0,
+        "Whip": 1.26,
+        "Era": 3.521,
+        "PlateAppearances": 96,
+        "PitchCnt": 342,
+        "HittingCnt": 20,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 9,
+        "EarnedRunCnt": 9,
+        "GroundOut": 32,
+        "FlyOut": 19,
+        "Goao": 1.6842,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.238,
+        "Bbk": 0.785,
+        "K9": 5.478,
+        "B9": 3.521,
+        "H9": 7.826
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Horacio Estrada",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641077405438067"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000078",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2007": [
+          {
+            "SId": {
+              "Value": "0O325765303113867418"
+            },
+            "Cdt": "2024-11-20T21:15:29",
+            "Mdt": "2024-11-20T21:15:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000078",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 61,
+            "PitchCnt": 210,
+            "StrikeCnt": 133,
+            "BallCnt": 77,
+            "HittingCnt": 15,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2727,
+            "Whip": null,
+            "Goao": 1.1333
+          },
+          {
+            "SId": {
+              "Value": "0O325765309485351921"
+            },
+            "Cdt": "2024-11-20T21:15:29",
+            "Mdt": "2024-11-20T21:15:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000078",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 35,
+            "PitchCnt": 132,
+            "StrikeCnt": 83,
+            "BallCnt": 49,
+            "HittingCnt": 5,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1724,
+            "Whip": null,
+            "Goao": 3.75
+          }
+        ]
+      }
+    }
+  }
+}

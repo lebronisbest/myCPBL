@@ -1,0 +1,132 @@
+{
+  "playerID": "0000002537",
+  "collectedAt": "2025-11-14 09:18:34",
+  "profile": {
+    "playerID": "0000002537",
+    "name": "Kenneth Winkle",
+    "nameFirst": "Kenneth",
+    "nameLast": "Winkle",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "105",
+    "born": "1972-01-08",
+    "debut": "1998-02-22",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782050584822959/S0000002537.jpg",
+    "imagePath": "photos\\0000002537.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kenneth Winkle",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782050584822959/S0000002537.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kenneth Winkle",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449565537764888"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000002537",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 17,
+        "PitchStarting": 1,
+        "PitchCloser": 16,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.2,
+        "Whip": 1.557,
+        "Era": 4.932,
+        "PlateAppearances": 157,
+        "PitchCnt": 596,
+        "HittingCnt": 37,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 35,
+        "WildPitchCnt": 2,
+        "BalkCnt": 1,
+        "RunCnt": 25,
+        "EarnedRunCnt": 19,
+        "GroundOut": 44,
+        "FlyOut": 23,
+        "Goao": 1.913,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2761,
+        "Bbk": 0.514,
+        "K9": 9.086,
+        "B9": 4.413,
+        "H9": 9.605
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Kenneth Winkle",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446358667115363"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002537",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {}
+}

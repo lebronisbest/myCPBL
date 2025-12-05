@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000306",
+  "collectedAt": "2025-11-12 08:32:22",
+  "profile": {
+    "playerID": "0000000306",
+    "name": "Michael Connolly",
+    "nameFirst": "Michael",
+    "nameLast": "Connolly",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "178",
+    "weight": "80",
+    "born": "1982-06-02",
+    "debut": "2008-05-16",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Michael Connolly",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Michael Connolly",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640303912833031"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000306",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "PitchStarting": 3,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 13.0,
+        "Whip": 2.615,
+        "Era": 15.23,
+        "PlateAppearances": 76,
+        "PitchCnt": 270,
+        "HittingCnt": 24,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 22,
+        "GroundOut": 17,
+        "FlyOut": 15,
+        "Goao": 1.1333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3692,
+        "Bbk": 1.222,
+        "K9": 6.23,
+        "B9": 6.923,
+        "H9": 16.615
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Michael Connolly",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325641034615943257"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000306",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2008": [
+          {
+            "SId": {
+              "Value": "0O325756479246364678"
+            },
+            "Cdt": "2024-11-20T21:00:47",
+            "Mdt": "2024-11-20T21:00:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000306",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 63,
+            "PitchCnt": 229,
+            "StrikeCnt": 139,
+            "BallCnt": 90,
+            "HittingCnt": 20,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3846,
+            "Whip": null,
+            "Goao": 1.0833
+          },
+          {
+            "SId": {
+              "Value": "0O325756484518758182"
+            },
+            "Cdt": "2024-11-20T21:00:47",
+            "Mdt": "2024-11-20T21:00:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000306",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 13,
+            "PitchCnt": 43,
+            "StrikeCnt": 31,
+            "BallCnt": 12,
+            "HittingCnt": 4,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 4,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3076,
+            "Whip": null,
+            "Goao": 1.3333
+          }
+        ]
+      }
+    }
+  }
+}

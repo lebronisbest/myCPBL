@@ -1,0 +1,313 @@
+{
+  "playerID": "0000000070",
+  "collectedAt": "2025-11-12 08:11:51",
+  "profile": {
+    "playerID": "0000000070",
+    "name": "Midre Cummings",
+    "nameFirst": "Midre",
+    "nameLast": "Cummings",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "25",
+    "height": "180",
+    "weight": "100",
+    "born": "1971-10-14",
+    "debut": "2006-05-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000070.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Midre Cummings",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Midre Cummings",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640316910333759"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000070",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PlateAppearances": 16,
+        "HitCnt": 14,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 6,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3125,
+        "Slg": 0.4285,
+        "Avg": 0.2142,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 4,
+        "Goao": 1.5,
+        "Ops": 0.742,
+        "SB": 0.0,
+        "TA": 0.7272,
+        "Ssa": 245.285,
+        "Xbh": 1,
+        "Bbk": 2.0
+      }
+    ],
+    "D": [
+      {
+        "Name": "Midre Cummings",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Midre Cummings",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640297555368085"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000070",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 2,
+        "PlateAppearances": 9,
+        "HitCnt": 8,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 2,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 10,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.6666,
+        "Slg": 1.25,
+        "Avg": 0.625,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 1.917,
+        "SB": 0.0,
+        "TA": 3.6666,
+        "Ssa": 675.0,
+        "Xbh": 3,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Midre Cummings",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641197729719530"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000070",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "OF",
+        "DefendCnt": 5,
+        "PutoutCnt": 4,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8,
+        "TotalYearGames": 5
+      }
+    ],
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Midre Cummings",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641396606305853"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000070",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2006": [
+        {
+          "SId": {
+            "Value": "0O325772230570183598"
+          },
+          "Cdt": "2024-11-20T21:27:03",
+          "Mdt": "2024-11-20T21:27:03",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000000070",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 11,
+          "HitCnt": 9,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 3,
+          "FlyOuts": 4,
+          "Slg": 0.5555,
+          "Obp": 0.3636,
+          "Avg": 0.2222,
+          "Ops": 0.92,
+          "Goao": 0.75
+        },
+        {
+          "SId": {
+            "Value": "0O325772236842577012"
+          },
+          "Cdt": "2024-11-20T21:27:03",
+          "Mdt": "2024-11-20T21:27:03",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000000070",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 3,
+          "FlyOuts": 0,
+          "Slg": 0.2,
+          "Obp": 0.2,
+          "Avg": 0.2,
+          "Ops": 0.4,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

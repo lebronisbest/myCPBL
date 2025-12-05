@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002611",
+  "collectedAt": "2025-11-12 08:16:14",
+  "profile": {
+    "playerID": "0000002611",
+    "name": "Douglas Linton",
+    "nameFirst": "Douglas",
+    "nameLast": "Linton",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "89",
+    "born": "1965-02-09",
+    "debut": "2005-03-17",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Douglas Linton",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Douglas Linton",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640222180057631"
+        },
+        "Cdt": "2024-11-20T17:47:02",
+        "Mdt": "2024-11-20T17:47:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000002611",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 20,
+        "PitchStarting": 20,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 6,
+        "Loses": 11,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 123.2,
+        "Whip": 1.301,
+        "Era": 3.638,
+        "PlateAppearances": 527,
+        "PitchCnt": 1838,
+        "HittingCnt": 140,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 85,
+        "WildPitchCnt": 7,
+        "BalkCnt": 1,
+        "RunCnt": 66,
+        "EarnedRunCnt": 50,
+        "GroundOut": 164,
+        "FlyOut": 111,
+        "Goao": 1.4774,
+        "SacrificeHitCnt": 12,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2892,
+        "Bbk": 0.317,
+        "K9": 6.185,
+        "B9": 1.528,
+        "H9": 10.188
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Douglas Linton",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640906657002567"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000002611",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 20,
+        "DefendStationName": "P",
+        "DefendCnt": 30,
+        "PutoutCnt": 9,
+        "AssistCnt": 18,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9,
+        "TotalYearGames": 20
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325776924062971311"
+            },
+            "Cdt": "2024-11-20T21:34:52",
+            "Mdt": "2024-11-20T21:34:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002611",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 376,
+            "PitchCnt": 1299,
+            "StrikeCnt": 868,
+            "BallCnt": 431,
+            "HittingCnt": 92,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 8,
+            "SacrificeFlyCnt": 4,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 63,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 124,
+            "FlyOuts": 83,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2628,
+            "Whip": null,
+            "Goao": 1.4939
+          },
+          {
+            "SId": {
+              "Value": "0O325776929334465824"
+            },
+            "Cdt": "2024-11-20T21:34:52",
+            "Mdt": "2024-11-20T21:34:52",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002611",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 151,
+            "PitchCnt": 535,
+            "StrikeCnt": 348,
+            "BallCnt": 187,
+            "HittingCnt": 48,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 11,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 22,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 40,
+            "FlyOuts": 28,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3582,
+            "Whip": null,
+            "Goao": 1.4285
+          }
+        ]
+      }
+    }
+  }
+}

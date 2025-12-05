@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000860",
+  "collectedAt": "2025-11-14 09:18:13",
+  "profile": {
+    "playerID": "0000000860",
+    "name": "Jose Paniagua",
+    "nameFirst": "Jose",
+    "nameLast": "Paniagua",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "93",
+    "born": "1973-08-20",
+    "debut": "2006-03-19",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782003424787624/S0000000860.jpg",
+    "imagePath": "photos\\0000000860.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jose Paniagua",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/files/atts/0L087782003424787624/S0000000860.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Jose Paniagua",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640284924834508"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000860",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "PitchStarting": 0,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 2,
+        "SaveFail": 2,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.1,
+        "Whip": 1.384,
+        "Era": 2.596,
+        "PlateAppearances": 80,
+        "PitchCnt": 286,
+        "HittingCnt": 18,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 5,
+        "GroundOut": 23,
+        "FlyOut": 17,
+        "Goao": 1.3529,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2571,
+        "Bbk": 0.466,
+        "K9": 7.788,
+        "B9": 3.115,
+        "H9": 9.346
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Jose Paniagua",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641222291068035"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000860",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {}
+}

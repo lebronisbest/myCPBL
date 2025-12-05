@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003603",
+  "collectedAt": "2025-11-12 08:22:10",
+  "profile": {
+    "playerID": "0000003603",
+    "name": "FENG Sheng Kuo",
+    "nameFirst": "Sheng Kuo",
+    "nameLast": "FENG",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "174",
+    "weight": "70",
+    "born": "1990-04-01",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "FENG Sheng Kuo",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "FENG Sheng Kuo",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640515854979011"
+        },
+        "Cdt": "2024-11-20T17:47:31",
+        "Mdt": "2024-11-20T17:47:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000003603",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 7,
+        "PlateAppearances": 18,
+        "HitCnt": 16,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 3,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3888,
+        "Slg": 0.375,
+        "Avg": 0.3125,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 2,
+        "Goao": 3.0,
+        "Ops": 0.764,
+        "SB": 0.0,
+        "TA": 0.7272,
+        "Ssa": 328.5,
+        "Xbh": 1,
+        "Bbk": 0.666
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "FENG Sheng Kuo",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641009221934338"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000003603",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "OF",
+        "DefendCnt": 5,
+        "PutoutCnt": 5,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

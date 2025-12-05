@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003324",
+  "collectedAt": "2025-11-12 08:21:06",
+  "profile": {
+    "playerID": "0000003324",
+    "name": "TAI Yu Sheng",
+    "nameFirst": "Yu Sheng",
+    "nameLast": "TAI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "42",
+    "height": "179",
+    "weight": "90",
+    "born": "1988-03-19",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

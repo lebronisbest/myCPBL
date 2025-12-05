@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000656",
+  "collectedAt": "2025-11-12 08:33:45",
+  "profile": {
+    "playerID": "0000000656",
+    "name": "Katsushi Shirasaka",
+    "nameFirst": "Katsushi",
+    "nameLast": "Shirasaka",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "75",
+    "born": "1975-07-12",
+    "debut": "1999-07-08",
+    "nationality": "Japan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Katsushi Shirasaka",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Katsushi Shirasaka",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449385264878260"
+        },
+        "Cdt": "2021-08-02T12:28:58",
+        "Mdt": "2021-08-02T12:28:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000656",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 10,
+        "PitchStarting": 6,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 26.1,
+        "Whip": 2.164,
+        "Era": 6.493,
+        "PlateAppearances": 131,
+        "PitchCnt": 484,
+        "HittingCnt": 30,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 27,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 20,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 22,
+        "EarnedRunCnt": 19,
+        "GroundOut": 31,
+        "FlyOut": 23,
+        "Goao": 1.3478,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.297,
+        "Bbk": 1.35,
+        "K9": 6.835,
+        "B9": 9.227,
+        "H9": 10.253
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Katsushi Shirasaka",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446508330949440"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000656",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 94,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015172303646162318"
+            },
+            "Cdt": "2022-01-15T04:47:09",
+            "Mdt": "2022-01-15T04:47:09",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000656",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 108,
+            "PitchCnt": 393,
+            "StrikeCnt": 214,
+            "BallCnt": 179,
+            "HittingCnt": 26,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 22,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 13,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 27,
+            "FlyOuts": 20,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3132,
+            "Whip": null,
+            "Goao": 1.35
+          },
+          {
+            "SId": {
+              "Value": "0M015172308918557832"
+            },
+            "Cdt": "2022-01-15T04:47:09",
+            "Mdt": "2022-01-15T04:47:09",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000656",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 23,
+            "PitchCnt": 87,
+            "StrikeCnt": 47,
+            "BallCnt": 40,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 4,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2222,
+            "Whip": null,
+            "Goao": 1.3333
+          }
+        ]
+      }
+    }
+  }
+}

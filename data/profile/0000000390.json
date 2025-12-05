@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000390",
+  "collectedAt": "2025-11-12 08:32:41",
+  "profile": {
+    "playerID": "0000000390",
+    "name": "Ken Suzuki",
+    "nameFirst": "Ken",
+    "nameLast": "Suzuki",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "181",
+    "weight": "84",
+    "born": "1969-04-16",
+    "debut": "1995-07-19",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ken Suzuki",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ken Suzuki",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449606651856788"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000390",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "PitchStarting": 6,
+        "PitchCloser": 8,
+        "CompleteGames": 2,
+        "ShoutOut": 1,
+        "NoBaseBalled": 1,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 56.0,
+        "Whip": 1.285,
+        "Era": 5.142,
+        "PlateAppearances": 242,
+        "PitchCnt": 940,
+        "HittingCnt": 56,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 34,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 36,
+        "EarnedRunCnt": 32,
+        "GroundOut": 66,
+        "FlyOut": 67,
+        "Goao": 0.985,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2557,
+        "Bbk": 0.558,
+        "K9": 5.464,
+        "B9": 2.571,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Ken Suzuki",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214445980398328497"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000390",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 3,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1995": [
+          {
+            "SId": {
+              "Value": "0M015217027437821029"
+            },
+            "Cdt": "2022-01-15T06:01:41",
+            "Mdt": "2022-01-15T06:01:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000390",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 193,
+            "PitchCnt": 743,
+            "StrikeCnt": 470,
+            "BallCnt": 273,
+            "HittingCnt": 43,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 28,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 53,
+            "FlyOuts": 54,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2471,
+            "Whip": null,
+            "Goao": 0.9814
+          },
+          {
+            "SId": {
+              "Value": "0M015217022709306533"
+            },
+            "Cdt": "2022-01-15T06:01:41",
+            "Mdt": "2022-01-15T06:01:41",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1995",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000390",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 49,
+            "PitchCnt": 191,
+            "StrikeCnt": 126,
+            "BallCnt": 65,
+            "HittingCnt": 13,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2888,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

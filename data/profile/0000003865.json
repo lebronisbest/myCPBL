@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003865",
+  "collectedAt": "2025-11-12 08:23:34",
+  "profile": {
+    "playerID": "0000003865",
+    "name": "Ettles Edward",
+    "nameFirst": "Ettles",
+    "nameLast": "Edward",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "85",
+    "born": "1966-10-30",
+    "debut": "1998-08-26",
+    "nationality": "Australia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ettles Edward",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782173497142036/S0000003865.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ettles Edward",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832343535207222"
+        },
+        "Cdt": "2024-09-06T23:07:14",
+        "Mdt": "2024-09-06T23:07:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003865",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 7,
+        "PitchStarting": 4,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 23.0,
+        "Whip": 1.217,
+        "Era": 1.565,
+        "PlateAppearances": 93,
+        "PitchCnt": 318,
+        "HittingCnt": 21,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 10,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 4,
+        "GroundOut": 37,
+        "FlyOut": 17,
+        "Goao": 2.1764,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.8,
+        "K9": 3.913,
+        "B9": 2.739,
+        "H9": 8.217
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Ettles Edward",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832357245072484"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003865",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 2,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0O250833418445834026"
+            },
+            "Cdt": "2024-09-06T23:09:00",
+            "Mdt": "2024-09-06T23:09:00",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003865",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 71,
+            "PitchCnt": 229,
+            "StrikeCnt": 146,
+            "BallCnt": 83,
+            "HittingCnt": 18,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 30,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2727,
+            "Whip": null,
+            "Goao": 2.5
+          },
+          {
+            "SId": {
+              "Value": "0O250833413717228530"
+            },
+            "Cdt": "2024-09-06T23:09:00",
+            "Mdt": "2024-09-06T23:09:00",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003865",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 22,
+            "PitchCnt": 88,
+            "StrikeCnt": 47,
+            "BallCnt": 41,
+            "HittingCnt": 3,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1666,
+            "Whip": null,
+            "Goao": 1.4
+          }
+        ]
+      }
+    }
+  }
+}

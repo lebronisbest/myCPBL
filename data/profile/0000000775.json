@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000775",
+  "collectedAt": "2025-11-14 09:18:08",
+  "profile": {
+    "playerID": "0000000775",
+    "name": "Rick Teasley",
+    "nameFirst": "Rick",
+    "nameLast": "Teasley",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "95",
+    "born": "1991-04-22",
+    "debut": "2017-08-19",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Rick Teasley",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Rick Teasley",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640355571769900"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2017",
+        "Acnt": "0000000775",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "PitchStarting": 7,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 39.2,
+        "Whip": 1.613,
+        "Era": 6.126,
+        "PlateAppearances": 182,
+        "PitchCnt": 743,
+        "HittingCnt": 50,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 35,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 31,
+        "EarnedRunCnt": 27,
+        "GroundOut": 51,
+        "FlyOut": 29,
+        "Goao": 1.7586,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3105,
+        "Bbk": 0.485,
+        "K9": 7.941,
+        "B9": 3.176,
+        "H9": 11.344
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Rick Teasley",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641220765501631"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2017",
+        "Acnt": "0000000775",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 0,
+        "AssistCnt": 9,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

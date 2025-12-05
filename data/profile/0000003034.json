@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003034",
+  "collectedAt": "2025-11-12 08:19:11",
+  "profile": {
+    "playerID": "0000003034",
+    "name": "CHENG An Ting",
+    "nameFirst": "An Ting",
+    "nameLast": "CHENG",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "67",
+    "born": "1982-11-12",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHENG An Ting",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Blue",
+        "AcntImgPath": "/files/atts/0L087782109846018616/S0000003034.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHENG An Ting",
+        "TeamEngAbbrName": "Blue",
+        "SId": {
+          "Value": "0O325640337229515191"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003034",
+        "KindCode": "D",
+        "TeamNo": "ZZZ001",
+        "TotalTeamGames": 37,
+        "TotalGames": 27,
+        "PlateAppearances": 69,
+        "HitCnt": 59,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 10,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 10,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 19,
+        "StrikeOutCnt": 13,
+        "StealBaseOKCnt": 3,
+        "Obp": 0.3382,
+        "Slg": 0.322,
+        "Avg": 0.2372,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 23,
+        "FlyOut": 10,
+        "Goao": 2.3,
+        "Ops": 0.66,
+        "SB": 0.75,
+        "TA": 0.6739,
+        "Ssa": 286.288,
+        "Xbh": 4,
+        "Bbk": 0.692
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Blue",
+        "Engname": "CHENG An Ting",
+        "TeamEngAbbrName": "Blue",
+        "SId": {
+          "Value": "0O325640935933174879"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003034",
+        "KindCode": "D",
+        "TeamNo": "ZZZ001",
+        "TotalTeamGames": 37,
+        "TotalGames": 25,
+        "DefendStationName": "OF",
+        "DefendCnt": 37,
+        "PutoutCnt": 33,
+        "AssistCnt": 1,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9189,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {}
+}

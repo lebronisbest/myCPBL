@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003817",
+  "collectedAt": "2025-11-14 09:19:28",
+  "profile": {
+    "playerID": "0000003817",
+    "name": "Jose Centeno",
+    "nameFirst": "Jose",
+    "nameLast": "Centeno",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "192",
+    "weight": "80",
+    "born": "1972-11-09",
+    "debut": "1998-02-28",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Jose Centeno",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Jose Centeno",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449482543678657"
+        },
+        "Cdt": "2021-08-02T12:29:08",
+        "Mdt": "2021-08-02T12:29:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003817",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 1.0,
+        "Whip": 5.0,
+        "Era": 27.0,
+        "PlateAppearances": 8,
+        "PitchCnt": 28,
+        "HittingCnt": 4,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 2,
+        "FlyOut": 1,
+        "Goao": 2.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.5714,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 9.0,
+        "H9": 36.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Jose Centeno",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446239544853873"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003817",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

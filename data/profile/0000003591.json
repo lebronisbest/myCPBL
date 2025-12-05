@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003591",
+  "collectedAt": "2025-11-12 08:22:07",
+  "profile": {
+    "playerID": "0000003591",
+    "name": "PAN Chen Wei",
+    "nameFirst": "Chen Wei",
+    "nameLast": "PAN",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "72",
+    "born": "1989-01-04",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

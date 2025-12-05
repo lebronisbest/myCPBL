@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000669",
+  "collectedAt": "2025-11-12 08:33:47",
+  "profile": {
+    "playerID": "0000000669",
+    "name": "Hajime Saito",
+    "nameFirst": "Hajime",
+    "nameLast": "Saito",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "182",
+    "weight": "80",
+    "born": "1973-07-22",
+    "debut": "2001-03-10",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Hajime Saito ",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781977126860971/S0000000669.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Hajime Saito ",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449416985036904"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000000669",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "PitchStarting": 21,
+        "PitchCloser": 7,
+        "CompleteGames": 4,
+        "ShoutOut": 0,
+        "NoBaseBalled": 1,
+        "Wins": 7,
+        "Loses": 8,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 137.2,
+        "Whip": 1.401,
+        "Era": 3.857,
+        "PlateAppearances": 587,
+        "PitchCnt": 2204,
+        "HittingCnt": 136,
+        "HomeRunCnt": 9,
+        "BasesONBallsCnt": 57,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 96,
+        "WildPitchCnt": 18,
+        "BalkCnt": 0,
+        "RunCnt": 70,
+        "EarnedRunCnt": 59,
+        "GroundOut": 188,
+        "FlyOut": 106,
+        "Goao": 1.7735,
+        "SacrificeHitCnt": 15,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2677,
+        "Bbk": 0.635,
+        "K9": 6.276,
+        "B9": 3.726,
+        "H9": 8.891
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Hajime Saito ",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446231329275942"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000000669",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 35,
+        "PutoutCnt": 3,
+        "AssistCnt": 30,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9428,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2001": [
+          {
+            "SId": {
+              "Value": "0M015158199999908514"
+            },
+            "Cdt": "2022-01-15T04:23:38",
+            "Mdt": "2022-01-15T04:23:38",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000669",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 442,
+            "PitchCnt": 1613,
+            "StrikeCnt": 967,
+            "BallCnt": 646,
+            "HittingCnt": 97,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 13,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 42,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 71,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 146,
+            "FlyOuts": 83,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2545,
+            "Whip": null,
+            "Goao": 1.759
+          },
+          {
+            "SId": {
+              "Value": "0M015158195261493028"
+            },
+            "Cdt": "2022-01-15T04:23:38",
+            "Mdt": "2022-01-15T04:23:38",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2001",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000669",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 145,
+            "PitchCnt": 567,
+            "StrikeCnt": 333,
+            "BallCnt": 234,
+            "HittingCnt": 39,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 15,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 25,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 42,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.307,
+            "Whip": null,
+            "Goao": 1.826
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000156",
+  "collectedAt": "2025-11-14 01:09:19",
+  "profile": {
+    "playerID": "0000000156",
+    "name": "索爾",
+    "nameFirst": "",
+    "nameLast": "",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "115",
+    "born": "1989-06-22",
+    "debut": "2016-03-19",
+    "nationality": "Australia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "索爾",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640328249928292"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000000156",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 10,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 1,
+        "InningPitched": 66.1,
+        "Whip": 1.718,
+        "Era": 6.376,
+        "PlateAppearances": 318,
+        "PitchCnt": 1205,
+        "HittingCnt": 87,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 27,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 7,
+        "StrikeOutCnt": 55,
+        "WildPitchCnt": 2,
+        "BalkCnt": 1,
+        "RunCnt": 55,
+        "EarnedRunCnt": 47,
+        "GroundOut": 76,
+        "FlyOut": 66,
+        "Goao": 1.1515,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.3118,
+        "Bbk": 0.618,
+        "K9": 7.462,
+        "B9": 3.663,
+        "H9": 11.804
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641373824621869"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000000156",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

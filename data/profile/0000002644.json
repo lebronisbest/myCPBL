@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002644",
+  "collectedAt": "2025-11-12 08:16:23",
+  "profile": {
+    "playerID": "0000002644",
+    "name": "Gregory Wiltshire",
+    "nameFirst": "Gregory",
+    "nameLast": "Wiltshire",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "189",
+    "weight": "105",
+    "born": "1980-03-01",
+    "debut": "2008-03-16",
+    "nationality": "Australia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gregory Wiltshire",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782077632628432/S0000002644.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gregory Wiltshire",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640304243386182"
+        },
+        "Cdt": "2024-11-20T17:47:09",
+        "Mdt": "2024-11-20T17:47:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000002644",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 15,
+        "PitchStarting": 8,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 2,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 48.0,
+        "Whip": 1.895,
+        "Era": 5.812,
+        "PlateAppearances": 228,
+        "PitchCnt": 770,
+        "HittingCnt": 66,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 37,
+        "EarnedRunCnt": 31,
+        "GroundOut": 59,
+        "FlyOut": 49,
+        "Goao": 1.204,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.335,
+        "Bbk": 1.076,
+        "K9": 4.875,
+        "B9": 4.687,
+        "H9": 12.375
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Gregory Wiltshire",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641107189833967"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000002644",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 2,
+        "AssistCnt": 8,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2008": [
+          {
+            "SId": {
+              "Value": "0O325755975823748202"
+            },
+            "Cdt": "2024-11-20T20:59:56",
+            "Mdt": "2024-11-20T20:59:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002644",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 159,
+            "PitchCnt": 515,
+            "StrikeCnt": 331,
+            "BallCnt": 184,
+            "HittingCnt": 50,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 16,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 16,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 42,
+            "FlyOuts": 33,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3623,
+            "Whip": null,
+            "Goao": 1.2727
+          },
+          {
+            "SId": {
+              "Value": "0O325755970196133726"
+            },
+            "Cdt": "2024-11-20T20:59:56",
+            "Mdt": "2024-11-20T20:59:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002644",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 69,
+            "PitchCnt": 256,
+            "StrikeCnt": 150,
+            "BallCnt": 106,
+            "HittingCnt": 16,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 16,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2711,
+            "Whip": null,
+            "Goao": 1.0625
+          }
+        ]
+      }
+    }
+  }
+}

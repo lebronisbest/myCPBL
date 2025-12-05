@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000848",
+  "collectedAt": "2025-11-12 08:30:01",
+  "profile": {
+    "playerID": "0000000848",
+    "name": "Ramirez Enrique",
+    "nameFirst": "Ramirez",
+    "nameLast": "Enrique",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "188",
+    "weight": "98",
+    "born": "1976-08-15",
+    "debut": "2005-03-18",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ramirez Enrique",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ramirez Enrique",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640246066722239"
+        },
+        "Cdt": "2024-11-20T17:47:03",
+        "Mdt": "2024-11-20T17:47:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000848",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 9,
+        "PitchStarting": 1,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 4,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 16.1,
+        "Whip": 1.653,
+        "Era": 3.306,
+        "PlateAppearances": 79,
+        "PitchCnt": 336,
+        "HittingCnt": 15,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 18,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 6,
+        "GroundOut": 15,
+        "FlyOut": 17,
+        "Goao": 0.8823,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.238,
+        "Bbk": 0.777,
+        "K9": 9.918,
+        "B9": 6.612,
+        "H9": 8.265
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Ramirez Enrique",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640935910946128"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000848",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325778150917046815"
+            },
+            "Cdt": "2024-11-20T21:36:54",
+            "Mdt": "2024-11-20T21:36:54",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000848",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 62,
+            "PitchCnt": 265,
+            "StrikeCnt": 161,
+            "BallCnt": 104,
+            "HittingCnt": 11,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 14,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 12,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2156,
+            "Whip": null,
+            "Goao": 0.8
+          },
+          {
+            "SId": {
+              "Value": "0O325778155280421328"
+            },
+            "Cdt": "2024-11-20T21:36:54",
+            "Mdt": "2024-11-20T21:36:54",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000848",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 17,
+            "PitchCnt": 71,
+            "StrikeCnt": 41,
+            "BallCnt": 30,
+            "HittingCnt": 4,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 3,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 1.5
+          }
+        ]
+      }
+    }
+  }
+}

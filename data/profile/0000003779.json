@@ -1,0 +1,216 @@
+{
+  "playerID": "0000003779",
+  "collectedAt": "2025-11-12 08:23:12",
+  "profile": {
+    "playerID": "0000003779",
+    "name": "Delwyn Young",
+    "nameFirst": "Delwyn",
+    "nameLast": "Young",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "80",
+    "born": "1963-10-04",
+    "debut": "1991-03-21",
+    "nationality": "United States",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Delwyn Young",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Delwyn Young",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435276202067293"
+        },
+        "Cdt": "2021-08-02T12:05:26",
+        "Mdt": "2021-08-02T12:05:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1991",
+        "Acnt": "0000003779",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 20,
+        "PlateAppearances": 68,
+        "HitCnt": 65,
+        "RunBattedINCnt": 6,
+        "ScoreCnt": 4,
+        "HittingCnt": 15,
+        "OneBaseHitCnt": 8,
+        "TwoBaseHitCnt": 5,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 26,
+        "StrikeOutCnt": 18,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2647,
+        "Slg": 0.4,
+        "Avg": 0.2307,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 17,
+        "FlyOut": 15,
+        "Goao": 1.1333,
+        "Ops": 0.665,
+        "SB": 0.3333,
+        "TA": 0.5769,
+        "Ssa": 326.769,
+        "Xbh": 7,
+        "Bbk": 0.166
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Delwyn Young",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446572013168024"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1991",
+        "Acnt": "0000003779",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 18,
+        "DefendStationName": "OF",
+        "DefendCnt": 32,
+        "PutoutCnt": 30,
+        "AssistCnt": 0,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9375,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1991": [
+        {
+          "SId": {
+            "Value": "0M015236753303844450"
+          },
+          "Cdt": "2022-01-15T06:34:34",
+          "Mdt": "2022-01-15T06:34:34",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1991",
+          "KindCode": "A",
+          "HitterAcnt": "0000003779",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 65,
+          "HitCnt": 62,
+          "RunBattedINCnt": 6,
+          "HittingCnt": 15,
+          "OneBaseHitCnt": 8,
+          "TwoBaseHitCnt": 5,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 26,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 17,
+          "GroundOuts": 16,
+          "FlyOuts": 14,
+          "Slg": 0.4193,
+          "Obp": 0.2769,
+          "Avg": 0.2419,
+          "Ops": 0.696,
+          "Goao": 1.1428
+        },
+        {
+          "SId": {
+            "Value": "0M015236758676339974"
+          },
+          "Cdt": "2022-01-15T06:34:34",
+          "Mdt": "2022-01-15T06:34:34",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1991",
+          "KindCode": "A",
+          "HitterAcnt": "0000003779",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 3,
+          "HitCnt": 3,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 1,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

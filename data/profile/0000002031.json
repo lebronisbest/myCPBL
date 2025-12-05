@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002031",
+  "collectedAt": "2025-11-12 08:12:18",
+  "profile": {
+    "playerID": "0000002031",
+    "name": "KAWASAKI Munenori",
+    "nameFirst": "Munenori",
+    "nameLast": "KAWASAKI",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "79",
+    "born": "1981-06-03",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

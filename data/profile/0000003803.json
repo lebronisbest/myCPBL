@@ -1,0 +1,124 @@
+{
+  "playerID": "0000003803",
+  "collectedAt": "2025-11-14 09:19:26",
+  "profile": {
+    "playerID": "0000003803",
+    "name": "Cristobal Martinez",
+    "nameFirst": "Cristobal",
+    "nameLast": "Martinez",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "94",
+    "born": "1969-01-03",
+    "debut": "1997-03-05",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782178326344047/S0000003803.jpg",
+    "imagePath": "photos\\0000003803.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Cristobal Martinez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782178326344047/S0000003803.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Cristobal Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435280205183943"
+        },
+        "Cdt": "2021-08-02T12:05:27",
+        "Mdt": "2021-08-02T12:05:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003803",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 91,
+        "PlateAppearances": 371,
+        "HitCnt": 343,
+        "RunBattedINCnt": 48,
+        "ScoreCnt": 55,
+        "HittingCnt": 108,
+        "OneBaseHitCnt": 74,
+        "TwoBaseHitCnt": 20,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 11,
+        "TotalBases": 167,
+        "StrikeOutCnt": 46,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.3594,
+        "Slg": 0.4868,
+        "Avg": 0.3148,
+        "DoublePlayBatCnt": 6,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 5,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 4,
+        "GroundOut": 108,
+        "FlyOut": 84,
+        "Goao": 1.2857,
+        "Ops": 0.846,
+        "SB": 0.3333,
+        "TA": 0.8122,
+        "Ssa": 941.868,
+        "Xbh": 34,
+        "Bbk": 0.543
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Cristobal Martinez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446974939751483"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003803",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 88,
+        "DefendStationName": "3B",
+        "DefendCnt": 319,
+        "PutoutCnt": 74,
+        "AssistCnt": 223,
+        "ErrorCnt": 22,
+        "JoinDoublePlayCnt": 30,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.931,
+        "TotalYearGames": 88
+      }
+    ]
+  },
+  "splits": {}
+}

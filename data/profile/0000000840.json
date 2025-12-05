@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000840",
+  "collectedAt": "2025-11-12 08:34:26",
+  "profile": {
+    "playerID": "0000000840",
+    "name": "Pedro Santana",
+    "nameFirst": "Pedro",
+    "nameLast": "Santana",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "175",
+    "weight": "80",
+    "born": "1974-12-21",
+    "debut": "2004-08-31",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Pedro Santana",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Pedro Santana",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435367627201695"
+        },
+        "Cdt": "2021-08-02T12:05:35",
+        "Mdt": "2021-08-02T12:05:35",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000840",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "PlateAppearances": 38,
+        "HitCnt": 37,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 3,
+        "HittingCnt": 11,
+        "OneBaseHitCnt": 9,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 0,
+        "TotalBases": 15,
+        "StrikeOutCnt": 11,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2972,
+        "Slg": 0.4054,
+        "Avg": 0.2972,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 9,
+        "FlyOut": 7,
+        "Goao": 1.2857,
+        "Ops": 0.702,
+        "SB": 0.0,
+        "TA": 0.5769,
+        "Ssa": 327.297,
+        "Xbh": 2,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Pedro Santana",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446990591230781"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000840",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 10,
+        "DefendStationName": "3B",
+        "DefendCnt": 27,
+        "PutoutCnt": 9,
+        "AssistCnt": 13,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8148,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015139739366343260"
+          },
+          "Cdt": "2022-01-15T03:52:53",
+          "Mdt": "2022-01-15T03:52:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000840",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 33,
+          "HitCnt": 32,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 11,
+          "OneBaseHitCnt": 9,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 2,
+          "HomeRunCnt": 0,
+          "TotalBases": 15,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 10,
+          "GroundOuts": 8,
+          "FlyOuts": 4,
+          "Slg": 0.4687,
+          "Obp": 0.3437,
+          "Avg": 0.3437,
+          "Ops": 0.813,
+          "Goao": 2.0
+        },
+        {
+          "SId": {
+            "Value": "0M015139734628727773"
+          },
+          "Cdt": "2022-01-15T03:52:53",
+          "Mdt": "2022-01-15T03:52:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000840",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 1,
+          "FlyOuts": 3,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.3333
+        }
+      ]
+    }
+  }
+}

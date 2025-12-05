@@ -1,0 +1,217 @@
+{
+  "playerID": "0000003992",
+  "collectedAt": "2025-11-12 08:44:02",
+  "profile": {
+    "playerID": "0000003992",
+    "name": "Brian Becker",
+    "nameFirst": "Brian",
+    "nameLast": "Becker",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "52",
+    "height": "201",
+    "weight": "105",
+    "born": "1975-05-26",
+    "debut": "2006-07-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782200531634121/S0000003992.jpg",
+    "imagePath": "photos\\0000003992.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Brian Becker",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782200531634121/S0000003992.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Brian Becker",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640319027211210"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000003992",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 49,
+        "PlateAppearances": 198,
+        "HitCnt": 185,
+        "RunBattedINCnt": 22,
+        "ScoreCnt": 26,
+        "HittingCnt": 54,
+        "OneBaseHitCnt": 35,
+        "TwoBaseHitCnt": 15,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 81,
+        "StrikeOutCnt": 48,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3383,
+        "Slg": 0.4378,
+        "Avg": 0.2918,
+        "DoublePlayBatCnt": 7,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 31,
+        "FlyOut": 52,
+        "Goao": 0.5961,
+        "Ops": 0.776,
+        "SB": 0.0,
+        "TA": 0.6811,
+        "Ssa": 562.891,
+        "Xbh": 19,
+        "Bbk": 0.27
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Brian Becker",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640946883367729"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000003992",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 49,
+        "DefendStationName": "1B",
+        "DefendCnt": 456,
+        "PutoutCnt": 418,
+        "AssistCnt": 34,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 41,
+        "JoinTripplePlayCnt": 1,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9912,
+        "TotalYearGames": 49
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2006": [
+        {
+          "SId": {
+            "Value": "0O325771425247281309"
+          },
+          "Cdt": "2024-11-20T21:25:42",
+          "Mdt": "2024-11-20T21:25:42",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000003992",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 177,
+          "HitCnt": 164,
+          "RunBattedINCnt": 20,
+          "HittingCnt": 46,
+          "OneBaseHitCnt": 29,
+          "TwoBaseHitCnt": 14,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 3,
+          "TotalBases": 69,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 11,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 45,
+          "GroundOuts": 29,
+          "FlyOuts": 44,
+          "Slg": 0.4207,
+          "Obp": 0.3333,
+          "Avg": 0.2804,
+          "Ops": 0.754,
+          "Goao": 0.659
+        },
+        {
+          "SId": {
+            "Value": "0O325771420519676813"
+          },
+          "Cdt": "2024-11-20T21:25:42",
+          "Mdt": "2024-11-20T21:25:42",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000003992",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 21,
+          "HitCnt": 21,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 8,
+          "OneBaseHitCnt": 6,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 12,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 2,
+          "FlyOuts": 8,
+          "Slg": 0.5714,
+          "Obp": 0.3809,
+          "Avg": 0.3809,
+          "Ops": 0.952,
+          "Goao": 0.25
+        }
+      ]
+    }
+  }
+}

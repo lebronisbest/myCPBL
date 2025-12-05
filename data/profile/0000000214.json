@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000214",
+  "collectedAt": "2025-11-12 08:32:02",
+  "profile": {
+    "playerID": "0000000214",
+    "name": "Joseph Slusaraki",
+    "nameFirst": "Joseph",
+    "nameLast": "Slusaraki",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "85",
+    "born": "1966-12-19",
+    "debut": "1997-03-05",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Joseph Slusaraki",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/files/atts/0L087781899915879010/S0000000214.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Joseph Slusaraki",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449395048005583"
+        },
+        "Cdt": "2021-08-02T12:28:59",
+        "Mdt": "2021-08-02T12:28:59",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000214",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 25,
+        "PitchStarting": 9,
+        "PitchCloser": 16,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 71.0,
+        "Whip": 1.352,
+        "Era": 4.943,
+        "PlateAppearances": 308,
+        "PitchCnt": 1002,
+        "HittingCnt": 76,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 20,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 31,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 41,
+        "EarnedRunCnt": 39,
+        "GroundOut": 122,
+        "FlyOut": 55,
+        "Goao": 2.2181,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2743,
+        "Bbk": 0.774,
+        "K9": 3.929,
+        "B9": 2.535,
+        "H9": 9.633
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Joseph Slusaraki",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446216984825299"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000214",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 25,
+        "DefendStationName": "P",
+        "DefendCnt": 22,
+        "PutoutCnt": 6,
+        "AssistCnt": 16,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 25
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015197909237728472"
+            },
+            "Cdt": "2022-01-15T05:29:50",
+            "Mdt": "2022-01-15T05:29:50",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000214",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 216,
+            "PitchCnt": 684,
+            "StrikeCnt": 447,
+            "BallCnt": 237,
+            "HittingCnt": 51,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 28,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 85,
+            "FlyOuts": 41,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.255,
+            "Whip": null,
+            "Goao": 2.0731
+          },
+          {
+            "SId": {
+              "Value": "0M015197905509102986"
+            },
+            "Cdt": "2022-01-15T05:29:50",
+            "Mdt": "2022-01-15T05:29:50",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000214",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 92,
+            "PitchCnt": 318,
+            "StrikeCnt": 172,
+            "BallCnt": 146,
+            "HittingCnt": 25,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 12,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 37,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3246,
+            "Whip": null,
+            "Goao": 2.6428
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000700",
+  "collectedAt": "2025-11-12 08:33:55",
+  "profile": {
+    "playerID": "0000000700",
+    "name": "Eddy Candelario",
+    "nameFirst": "Eddy",
+    "nameLast": "Candelario",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "28",
+    "height": "183",
+    "weight": "70",
+    "born": "1977-11-03",
+    "debut": "2006-08-30",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Eddy Candelario",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Eddy Candelario",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640282871053666"
+        },
+        "Cdt": "2024-11-20T17:47:07",
+        "Mdt": "2024-11-20T17:47:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000700",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 6,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 40.0,
+        "Whip": 1.4,
+        "Era": 2.925,
+        "PlateAppearances": 179,
+        "PitchCnt": 641,
+        "HittingCnt": 43,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 24,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 18,
+        "EarnedRunCnt": 13,
+        "GroundOut": 52,
+        "FlyOut": 41,
+        "Goao": 1.2682,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2866,
+        "Bbk": 0.791,
+        "K9": 5.4,
+        "B9": 2.925,
+        "H9": 9.675
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Eddy Candelario",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641417189008402"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000700",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 5,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2006": [
+          {
+            "SId": {
+              "Value": "0O325770000070946256"
+            },
+            "Cdt": "2024-11-20T21:23:19",
+            "Mdt": "2024-11-20T21:23:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000700",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 119,
+            "PitchCnt": 424,
+            "StrikeCnt": 276,
+            "BallCnt": 148,
+            "HittingCnt": 28,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 5,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 5,
+            "StrikeOutCnt": 18,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 35,
+            "FlyOuts": 27,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.28,
+            "Whip": null,
+            "Goao": 1.2962
+          },
+          {
+            "SId": {
+              "Value": "0O325770005342430760"
+            },
+            "Cdt": "2024-11-20T21:23:19",
+            "Mdt": "2024-11-20T21:23:19",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2006",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000700",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 60,
+            "PitchCnt": 213,
+            "StrikeCnt": 136,
+            "BallCnt": 77,
+            "HittingCnt": 15,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3,
+            "Whip": null,
+            "Goao": 1.2142
+          }
+        ]
+      }
+    }
+  }
+}

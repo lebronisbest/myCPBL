@@ -1,0 +1,124 @@
+{
+  "playerID": "0000004005",
+  "collectedAt": "2025-11-14 09:19:52",
+  "profile": {
+    "playerID": "0000004005",
+    "name": "HUANG Cheng Chi",
+    "nameFirst": "Cheng Chi",
+    "nameLast": "HUANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1983-11-15",
+    "debut": "2008-03-18",
+    "nationality": "Individual Stats",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782206626846717/S0000004005.jpg",
+    "imagePath": "photos\\0000004005.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "HUANG Cheng Chi",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782206626846717/S0000004005.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HUANG Cheng Chi",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640291584841139"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000004005",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 71,
+        "PlateAppearances": 248,
+        "HitCnt": 224,
+        "RunBattedINCnt": 24,
+        "ScoreCnt": 20,
+        "HittingCnt": 51,
+        "OneBaseHitCnt": 39,
+        "TwoBaseHitCnt": 10,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 1,
+        "TotalBases": 66,
+        "StrikeOutCnt": 52,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2955,
+        "Slg": 0.2946,
+        "Avg": 0.2276,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 61,
+        "FlyOut": 62,
+        "Goao": 0.9838,
+        "Ops": 0.591,
+        "SB": 0.0,
+        "TA": 0.5057,
+        "Ssa": 433.678,
+        "Xbh": 12,
+        "Bbk": 0.423
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "HUANG Cheng Chi",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640803281143566"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000004005",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 3,
+        "PutoutCnt": 3,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

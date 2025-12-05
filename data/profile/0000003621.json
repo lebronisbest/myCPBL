@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003621",
+  "collectedAt": "2025-11-12 08:22:16",
+  "profile": {
+    "playerID": "0000003621",
+    "name": "WU Pei Hui",
+    "nameFirst": "Pei Hui",
+    "nameLast": "WU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "94",
+    "born": "1986-09-20",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "WU Pei Hui",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/files/atts/0L087782158808528977/S0000003621.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "WU Pei Hui",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640321567030242"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000003621",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 10,
+        "PitchStarting": 2,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 8.2,
+        "Whip": 2.538,
+        "Era": 9.346,
+        "PlateAppearances": 46,
+        "PitchCnt": 158,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 2,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 9,
+        "GroundOut": 9,
+        "FlyOut": 13,
+        "Goao": 0.6923,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.303,
+        "Bbk": 6.0,
+        "K9": 2.076,
+        "B9": 12.461,
+        "H9": 10.384
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "WU Pei Hui",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641033620743686"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000003621",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

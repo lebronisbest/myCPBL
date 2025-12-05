@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000889",
+  "collectedAt": "2025-11-14 09:18:18",
+  "profile": {
+    "playerID": "0000000889",
+    "name": "Hector Almonte",
+    "nameFirst": "Hector",
+    "nameLast": "Almonte",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "105",
+    "born": "1975-10-17",
+    "debut": "2008-08-01",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Hector Almonte",
+        "PersKindCode": "A",
+        "TeamAbbrName": "dmedia T-REX",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Hector Almonte",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325640357975278281"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000889",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 10,
+        "PitchStarting": 0,
+        "PitchCloser": 10,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.1,
+        "Whip": 1.548,
+        "Era": 2.612,
+        "PlateAppearances": 50,
+        "PitchCnt": 214,
+        "HittingCnt": 9,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 3,
+        "GroundOut": 9,
+        "FlyOut": 11,
+        "Goao": 0.8181,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.225,
+        "Bbk": 0.615,
+        "K9": 11.322,
+        "B9": 6.096,
+        "H9": 7.838
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "dmedia T-REX",
+        "Engname": "Hector Almonte",
+        "TeamEngAbbrName": "dmedia T-REX",
+        "SId": {
+          "Value": "0O325641367125385596"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000889",
+        "KindCode": "A",
+        "TeamNo": "AIL011",
+        "TotalTeamGames": 98,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

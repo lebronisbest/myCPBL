@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000767",
+  "collectedAt": "2025-11-14 09:18:06",
+  "profile": {
+    "playerID": "0000000767",
+    "name": "Robert Morey",
+    "nameFirst": "Robert",
+    "nameLast": "Morey",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "92",
+    "born": "1988-11-27",
+    "debut": "2016-03-29",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robert Morey",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Robert Morey",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640544165777812"
+        },
+        "Cdt": "2024-11-20T17:47:34",
+        "Mdt": "2024-11-20T17:47:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000000767",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "PitchStarting": 9,
+        "PitchCloser": 17,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 4,
+        "SaveOK": 1,
+        "SaveFail": 1,
+        "ReliefPointCnt": 3,
+        "InningPitched": 68.2,
+        "Whip": 1.791,
+        "Era": 6.553,
+        "PlateAppearances": 337,
+        "PitchCnt": 1213,
+        "HittingCnt": 91,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 32,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 7,
+        "StrikeOutCnt": 65,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 61,
+        "EarnedRunCnt": 50,
+        "GroundOut": 78,
+        "FlyOut": 64,
+        "Goao": 1.2187,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.3159,
+        "Bbk": 0.6,
+        "K9": 8.519,
+        "B9": 4.194,
+        "H9": 11.927
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Robert Morey",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640851467642102"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000000767",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 5,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {}
+}

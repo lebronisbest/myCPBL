@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000807",
+  "collectedAt": "2025-11-12 08:34:19",
+  "profile": {
+    "playerID": "0000000807",
+    "name": "Juan Lopez",
+    "nameFirst": "Juan",
+    "nameLast": "Lopez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "108",
+    "born": "1975-04-04",
+    "debut": "2003-03-13",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Juan Lopez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Juan Lopez",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449583382415628"
+        },
+        "Cdt": "2021-08-02T12:29:18",
+        "Mdt": "2021-08-02T12:29:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000807",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 21.2,
+        "Whip": 1.338,
+        "Era": 4.569,
+        "PlateAppearances": 94,
+        "PitchCnt": 337,
+        "HittingCnt": 22,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 11,
+        "GroundOut": 25,
+        "FlyOut": 28,
+        "Goao": 0.8928,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2682,
+        "Bbk": 0.727,
+        "K9": 4.569,
+        "B9": 2.907,
+        "H9": 9.138
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Juan Lopez",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446276026210644"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000807",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 5,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015148045663844142"
+            },
+            "Cdt": "2022-01-15T04:06:44",
+            "Mdt": "2022-01-15T04:06:44",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000807",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 67,
+            "PitchCnt": 255,
+            "StrikeCnt": 155,
+            "BallCnt": 100,
+            "HittingCnt": 14,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 9,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 18,
+            "FlyOuts": 21,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2333,
+            "Whip": null,
+            "Goao": 0.8571
+          },
+          {
+            "SId": {
+              "Value": "0M015148041935328666"
+            },
+            "Cdt": "2022-01-15T04:06:44",
+            "Mdt": "2022-01-15T04:06:44",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000807",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 27,
+            "PitchCnt": 81,
+            "StrikeCnt": 45,
+            "BallCnt": 36,
+            "HittingCnt": 8,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 2,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 7,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3636,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

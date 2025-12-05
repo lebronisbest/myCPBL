@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003993",
+  "collectedAt": "2025-11-12 08:24:08",
+  "profile": {
+    "playerID": "0000003993",
+    "name": "Hayden Dingel",
+    "nameFirst": "Hayden",
+    "nameLast": "Dingel",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "100",
+    "born": "1979-06-22",
+    "debut": "",
+    "nationality": "Australia",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,311 @@
+{
+  "playerID": "0000002511",
+  "collectedAt": "2025-11-12 08:15:48",
+  "profile": {
+    "playerID": "0000002511",
+    "name": "Rick Bernardo",
+    "nameFirst": "Rick",
+    "nameLast": "Bernardo",
+    "position": "First-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "84",
+    "born": "1964-10-16",
+    "debut": "1990-03-17",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000002511.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Rick Bernardo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Rick Bernardo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435499077419809"
+        },
+        "Cdt": "2021-08-02T12:05:48",
+        "Mdt": "2021-08-02T12:05:48",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000002511",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 90,
+        "PlateAppearances": 381,
+        "HitCnt": 342,
+        "RunBattedINCnt": 45,
+        "ScoreCnt": 48,
+        "HittingCnt": 110,
+        "OneBaseHitCnt": 68,
+        "TwoBaseHitCnt": 33,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 7,
+        "TotalBases": 168,
+        "StrikeOutCnt": 37,
+        "StealBaseOKCnt": 7,
+        "Obp": 0.3815,
+        "Slg": 0.4912,
+        "Avg": 0.3216,
+        "DoublePlayBatCnt": 11,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 31,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 105,
+        "FlyOut": 94,
+        "Goao": 1.117,
+        "Ops": 0.873,
+        "SB": 0.7777,
+        "TA": 0.8612,
+        "Ssa": 854.637,
+        "Xbh": 42,
+        "Bbk": 0.945
+      }
+    ],
+    "B": [
+      {
+        "Name": "Rick Bernardo",
+        "PersKindCode": "B",
+        "TeamAbbrName": "Red",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Rick Bernardo",
+        "TeamEngAbbrName": "Red",
+        "SId": {
+          "Value": "0L214435448942479291"
+        },
+        "Cdt": "2021-08-02T12:05:43",
+        "Mdt": "2021-08-02T12:05:43",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000002511",
+        "KindCode": "B",
+        "TeamNo": "ZZZ004",
+        "TotalTeamGames": 3,
+        "TotalGames": 3,
+        "PlateAppearances": 12,
+        "HitCnt": 11,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 1,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4166,
+        "Slg": 0.5454,
+        "Avg": 0.3636,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 4,
+        "Goao": 0.5,
+        "Ops": 0.962,
+        "SB": 0.0,
+        "TA": 1.0,
+        "Ssa": 379.636,
+        "Xbh": 2,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Rick Bernardo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446518783112813"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000002511",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 78,
+        "DefendStationName": "1B",
+        "DefendCnt": 759,
+        "PutoutCnt": 686,
+        "AssistCnt": 62,
+        "ErrorCnt": 11,
+        "JoinDoublePlayCnt": 60,
+        "JoinTripplePlayCnt": 1,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9855,
+        "TotalYearGames": 80
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Rick Bernardo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446537639948499"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000002511",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 7,
+        "DefendStationName": "OF",
+        "DefendCnt": 7,
+        "PutoutCnt": 7,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 80
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1990": [
+        {
+          "SId": {
+            "Value": "0M015243988448985184"
+          },
+          "Cdt": "2022-01-15T06:46:38",
+          "Mdt": "2022-01-15T06:46:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000002511",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 336,
+          "HitCnt": 301,
+          "RunBattedINCnt": 37,
+          "HittingCnt": 96,
+          "OneBaseHitCnt": 63,
+          "TwoBaseHitCnt": 29,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 4,
+          "TotalBases": 137,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 3,
+          "BasesONBallsCnt": 29,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 32,
+          "GroundOuts": 91,
+          "FlyOuts": 86,
+          "Slg": 0.4551,
+          "Obp": 0.3791,
+          "Avg": 0.3189,
+          "Ops": 0.834,
+          "Goao": 1.0581
+        },
+        {
+          "SId": {
+            "Value": "0M015243983610470697"
+          },
+          "Cdt": "2022-01-15T06:46:38",
+          "Mdt": "2022-01-15T06:46:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000002511",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 45,
+          "HitCnt": 41,
+          "RunBattedINCnt": 8,
+          "HittingCnt": 14,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 4,
+          "ThreeBaseHitCnt": 2,
+          "HomeRunCnt": 3,
+          "TotalBases": 31,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 14,
+          "FlyOuts": 8,
+          "Slg": 0.756,
+          "Obp": 0.4,
+          "Avg": 0.3414,
+          "Ops": 1.156,
+          "Goao": 1.75
+        }
+      ]
+    }
+  }
+}

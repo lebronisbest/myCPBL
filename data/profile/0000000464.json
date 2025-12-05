@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000464",
+  "collectedAt": "2025-11-12 08:29:55",
+  "profile": {
+    "playerID": "0000000464",
+    "name": "Fidel Compres",
+    "nameFirst": "Fidel",
+    "nameLast": "Compres",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "82",
+    "born": "1965-05-01",
+    "debut": "1995-06-25",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003792",
+  "collectedAt": "2025-11-14 01:11:39",
+  "profile": {
+    "playerID": "0000003792",
+    "name": "Charles Devereux",
+    "nameFirst": "Charles",
+    "nameLast": "Devereux",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "85",
+    "born": "1970-07-22",
+    "debut": "1996-03-24",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Charles Devereux",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/files/atts/0L087782167603617065/S0000003792.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Charles Devereux",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449401220989289"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000003792",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "PitchStarting": 3,
+        "PitchCloser": 4,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 28.1,
+        "Whip": 1.764,
+        "Era": 6.67,
+        "PlateAppearances": 141,
+        "PitchCnt": 472,
+        "HittingCnt": 39,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 16,
+        "WildPitchCnt": 5,
+        "BalkCnt": 1,
+        "RunCnt": 27,
+        "EarnedRunCnt": 21,
+        "GroundOut": 38,
+        "FlyOut": 36,
+        "Goao": 1.0555,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.312,
+        "Bbk": 0.75,
+        "K9": 5.082,
+        "B9": 3.494,
+        "H9": 12.388
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Charles Devereux",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446287523264940"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000003792",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 3,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

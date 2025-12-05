@@ -1,0 +1,141 @@
+id,UNI202501010
+version,2
+info,visteam,WCH
+info,hometeam,UNI
+info,site,TPE01
+info,date,2025/01/01
+info,number,0
+info,gametype,regular
+info,starttime,6:35PM
+info,daynight,night
+info,innings,9
+info,tiebreaker,0
+info,usedh,true
+info,umphome,(none)
+info,ump1b,(none)
+info,ump2b,(none)
+info,ump3b,(none)
+info,howscored,unknown
+info,pitches,pitches
+info,temp,0
+info,winddir,unknown
+info,windspeed,-1
+info,fieldcond,unknown
+info,precip,unknown
+info,sky,unknown
+info,timeofgame,0
+info,attendance,0
+start,chenc633,"CHEN Chen Wei",0,1,7
+start,linxl286,"LIN Li",0,2,9
+start,lianc132,"LIANG Chia Jung",0,3,5
+start,linxh467,"LIN Hung Yu",0,4,10
+start,liaoc158,"LIAO Chien Fu",0,5,3
+start,linxt618,"LIN Tzu Wei",0,6,4
+start,maxxc240,"MA Chieh Sen",0,7,6
+start,chanm282,"CHANG Min Hsun",0,8,2
+start,chenc159,"CHENG Chin",0,9,8
+start,pedrf062,"Pedro FERNANDEZ",0,0,1
+start,chiuc531,"CHIU Chih Cheng",1,1,7
+start,suxxc474,"SU Chih Chieh",1,2,10
+start,chenc804,"CHEN Chieh Hsien",1,3,8
+start,linxa275,"LIN An Ko",1,4,9
+start,panxc707,"PAN Chieh Kai",1,5,5
+start,linxt223,"LIN Tzu Hao",1,6,3
+start,chens268,"CHEN Sheng Ping ",1,7,6
+start,chenc298,"CHEN Chung Yu",1,8,2
+start,chenc289,"CHEN Chung Ting",1,9,4
+start,yoham559,"Yohander MENDEZ",1,0,1
+play,1,0,chenc633,32,BBBCCS,K
+play,1,0,linxl286,02,FC,9/F
+play,1,0,lianc132,12,BFC,S7
+play,1,0,linxh467,,CFB,WP.1-2
+play,1,0,linxh467,22,CFBBS,K
+play,1,1,chiuc531,40,BBBB,W
+play,1,1,suxxc474,11,BC,9/F
+play,1,1,chenc804,,,CS2(2)
+play,1,1,chenc804,02,CFFC,S7
+play,1,1,linxa275,12,BCFS,K
+play,2,0,liaoc158,02,CC,8/F
+play,2,0,linxt618,02,CFC,3/G
+play,2,0,maxxc240,12,BFC,53/G
+play,2,1,panxc707,21,BBC,S4
+play,2,1,linxt223,22,BCBFF,7/F
+play,2,1,chens268,02,FCS,K
+play,2,1,chenc298,,BSS,SB2
+play,2,1,chenc298,22,BSSBS,K
+play,3,0,chanm282,12,CBC,8/F
+play,3,0,chenc159,01,C,7/F
+play,3,0,chenc633,41,BBBCB,W
+play,3,0,linxl286,01,C,13/G
+play,3,1,chenc289,12,BFSC,S9
+play,3,1,chiuc531,02,CFC,S8.1-2
+play,3,1,suxxc474,02,FC,8/F.2-3
+play,3,1,chenc804,02,CC,T9.3-H;1-H
+play,3,1,linxa275,11,BC,D9.3-H
+play,3,1,panxc707,01,C,53/G.2-3
+play,3,1,linxt223,01,F,5/P
+play,4,0,lianc132,22,BBCC,53/G
+play,4,0,linxh467,02,SC,S6
+play,4,0,liaoc158,12,CFBC,8/F
+play,4,0,linxt618,02,FSC,D8.1-3
+play,4,0,maxxc240,01,C,4/P
+play,4,1,chens268,11,BC,S4
+play,4,1,chenc298,01,C,E3/SH.1-2
+play,4,1,chenc289,01,C,14/SH.2-3
+play,4,1,chiuc531,12,CBFS,K
+play,4,1,suxxc474,22,FBBFFC,7/F
+play,5,0,chanm282,32,BBCFFBC,8/F
+play,5,0,chenc159,02,CC,S6
+play,5,0,chenc633,32,BCBBC,S9.1-2
+play,5,0,linxl286,02,CFS,K
+play,5,0,lianc132,11,BC,13/G
+play,5,1,chenc804,01,C,8/F
+play,5,1,linxa275,12,FBC,13/G
+play,5,1,panxc707,02,CC,13/G
+play,6,0,linxh467,02,FC,S5
+play,6,0,liaoc158,41,CBBBB,W.1-2
+play,6,0,linxt618,12,BCFC,S7.2-3;1-2
+play,6,0,maxxc240,40,BBBB,W.2-3;1-2;3-H
+sub,wangc393,"WANG Ching Ming",1,0,1
+play,6,0,chanm282,02,CC,8/SF.3-H
+play,6,0,chenc159,02,CC,34/SH.1X2
+play,6,0,chenc633,12,CCBC,5/P
+play,6,1,linxt223,02,CC,3/G
+play,6,1,chens268,02,CC,43/G
+play,6,1,chenc298,02,SSC,63/G
+sub,linxt695,"LIN Tzu Wei",1,0,1
+play,7,0,linxl286,02,FC,53/G
+play,7,0,lianc132,32,BFSFBFFBC,43/G
+play,7,0,linxh467,32,CBBBC,3/G
+play,7,1,chenc289,01,F,7/F
+play,7,1,chiuc531,22,CBCBC,3/G
+play,7,1,suxxc474,02,FC,9/F
+sub,chiuh998,"CHIU Hao Chun",1,0,1
+play,8,0,liaoc158,41,BBFBB,W
+play,8,0,linxt618,40,BBBB,W.1-2
+play,8,0,maxxc240,02,FC,FC5.1X2(56)
+play,8,0,chanm282,11,BC,54(1)3/GDP
+sub,chenk941,"CHEN Kuan Yu",0,0,1
+play,8,1,chenc804,32,BFBSBC,8/F
+play,8,1,linxa275,22,BBCSC,E4
+play,8,1,panxc707,01,C,D7.1-3
+sub,huxxc615,"HU Chin Lung ",1,6,11
+play,8,1,huxxc615,01,C,S4.3-H(UR);2-H
+sub,linxt339,"LIN Tzu Chieh",1,6,12
+play,8,1,chens268,,CFB,WP.1-2
+play,8,1,chens268,12,CFBS,K
+play,8,1,chenc298,12,BSC,63/G
+sub,panxc707,"PAN Chieh Kai",1,5,3
+sub,linxt339,"LIN Tzu Chieh",1,6,5
+sub,cheny688,"CHEN Yun Wen",1,0,1
+play,9,0,chenc159,02,CSS,K
+play,9,0,chenc633,01,C,9/F
+play,9,0,linxl286,02,FSC,S7
+play,9,0,lianc132,32,FBBFBFFC,43/G
+data,er,pedrf062,3
+data,er,chenk941,1
+data,er,yoham559,3
+data,er,wangc393,0
+data,er,linxt695,0
+data,er,chiuh998,0
+data,er,cheny688,0

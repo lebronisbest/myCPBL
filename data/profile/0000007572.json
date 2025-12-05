@@ -1,0 +1,123 @@
+{
+  "playerID": "0000007572",
+  "collectedAt": "2025-11-12 08:25:39",
+  "profile": {
+    "playerID": "0000007572",
+    "name": "CHANG Yu Cheng",
+    "nameFirst": "Yu Cheng",
+    "nameLast": "CHANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "016",
+    "height": "178",
+    "weight": "80",
+    "born": "2003-01-06",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHANG Yu Cheng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHANG Yu Cheng",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P269690224361685098"
+        },
+        "Cdt": "2025-09-26T19:10:21",
+        "Mdt": "2025-09-26T19:10:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007572",
+        "KindCode": "D",
+        "TeamNo": "AKP022",
+        "TotalTeamGames": 69,
+        "TotalGames": 7,
+        "PlateAppearances": 5,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 1,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 1,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4,
+        "Slg": 0.25,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 1,
+        "Goao": 1.0,
+        "Ops": 0.65,
+        "SB": 0.0,
+        "TA": 0.6666,
+        "Ssa": 251.0,
+        "Xbh": 0,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "CHANG Yu Cheng",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P269690230443948074"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007572",
+        "KindCode": "D",
+        "TeamNo": "AKP022",
+        "TotalTeamGames": 69,
+        "TotalGames": 6,
+        "DefendStationName": "C",
+        "DefendCnt": 18,
+        "PutoutCnt": 16,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 1,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

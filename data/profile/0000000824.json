@@ -1,0 +1,250 @@
+{
+  "playerID": "0000000824",
+  "collectedAt": "2025-11-12 08:34:23",
+  "profile": {
+    "playerID": "0000000824",
+    "name": "Willis Otanez",
+    "nameFirst": "Willis",
+    "nameLast": "Otanez",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "188",
+    "weight": "99",
+    "born": "1973-04-19",
+    "debut": "2004-03-04",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000824.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Willis Otanez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Willis Otanez",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214435452223768969"
+        },
+        "Cdt": "2021-08-02T12:05:44",
+        "Mdt": "2021-08-02T12:05:44",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000824",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 32,
+        "PlateAppearances": 139,
+        "HitCnt": 121,
+        "RunBattedINCnt": 25,
+        "ScoreCnt": 19,
+        "HittingCnt": 36,
+        "OneBaseHitCnt": 19,
+        "TwoBaseHitCnt": 10,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 7,
+        "TotalBases": 67,
+        "StrikeOutCnt": 23,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3741,
+        "Slg": 0.5537,
+        "Avg": 0.2975,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 27,
+        "FlyOut": 37,
+        "Goao": 0.7297,
+        "Ops": 0.928,
+        "SB": 0.0,
+        "TA": 0.9651,
+        "Ssa": 629.52,
+        "Xbh": 17,
+        "Bbk": 0.695
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Willis Otanez",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446966829760522"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000824",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 19,
+        "DefendStationName": "3B",
+        "DefendCnt": 60,
+        "PutoutCnt": 14,
+        "AssistCnt": 38,
+        "ErrorCnt": 8,
+        "JoinDoublePlayCnt": 4,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8666,
+        "TotalYearGames": 32
+      },
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Willis Otanez",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446136128342648"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000824",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "SS",
+        "DefendCnt": 80,
+        "PutoutCnt": 22,
+        "AssistCnt": 54,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 7,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.95,
+        "TotalYearGames": 32
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015139271083497179"
+          },
+          "Cdt": "2022-01-15T03:52:07",
+          "Mdt": "2022-01-15T03:52:07",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000824",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 115,
+          "HitCnt": 97,
+          "RunBattedINCnt": 23,
+          "HittingCnt": 32,
+          "OneBaseHitCnt": 16,
+          "TwoBaseHitCnt": 9,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 7,
+          "TotalBases": 62,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 16,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 19,
+          "GroundOuts": 21,
+          "FlyOuts": 27,
+          "Slg": 0.6391,
+          "Obp": 0.4173,
+          "Avg": 0.3298,
+          "Ops": 1.056,
+          "Goao": 0.7777
+        },
+        {
+          "SId": {
+            "Value": "0M015139276355971682"
+          },
+          "Cdt": "2022-01-15T03:52:07",
+          "Mdt": "2022-01-15T03:52:07",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000824",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 24,
+          "HitCnt": 24,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 6,
+          "FlyOuts": 10,
+          "Slg": 0.2083,
+          "Obp": 0.1666,
+          "Avg": 0.1666,
+          "Ops": 0.375,
+          "Goao": 0.6
+        }
+      ]
+    }
+  }
+}

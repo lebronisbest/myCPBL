@@ -1,0 +1,250 @@
+{
+  "playerID": "0000000242",
+  "collectedAt": "2025-11-12 08:32:08",
+  "profile": {
+    "playerID": "0000000242",
+    "name": "Marrero Vazquel",
+    "nameFirst": "Marrero",
+    "nameLast": "Vazquel",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "91",
+    "born": "1969-10-31",
+    "debut": "1999-06-29",
+    "nationality": "Puerto Rico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000242.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Marrero Vazquel",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Marrero Vazquel",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214434993594704326"
+        },
+        "Cdt": "2021-08-02T12:04:58",
+        "Mdt": "2021-08-02T12:04:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000242",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 43,
+        "PlateAppearances": 180,
+        "HitCnt": 167,
+        "RunBattedINCnt": 25,
+        "ScoreCnt": 29,
+        "HittingCnt": 48,
+        "OneBaseHitCnt": 34,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 8,
+        "TotalBases": 78,
+        "StrikeOutCnt": 27,
+        "StealBaseOKCnt": 5,
+        "Obp": 0.3333,
+        "Slg": 0.467,
+        "Avg": 0.2874,
+        "DoublePlayBatCnt": 6,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 3,
+        "GroundOut": 45,
+        "FlyOut": 48,
+        "Goao": 0.9375,
+        "Ops": 0.8,
+        "SB": 0.625,
+        "TA": 0.7578,
+        "Ssa": 650.425,
+        "Xbh": 14,
+        "Bbk": 0.444
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Marrero Vazquel",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446582114145720"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000242",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 19,
+        "DefendStationName": "OF",
+        "DefendCnt": 16,
+        "PutoutCnt": 15,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9375,
+        "TotalYearGames": 21
+      },
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Marrero Vazquel",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446455745838964"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000242",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 93,
+        "TotalGames": 3,
+        "DefendStationName": "1B",
+        "DefendCnt": 23,
+        "PutoutCnt": 21,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015174391829242383"
+          },
+          "Cdt": "2022-01-15T04:50:38",
+          "Mdt": "2022-01-15T04:50:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000242",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 138,
+          "HitCnt": 128,
+          "RunBattedINCnt": 22,
+          "HittingCnt": 40,
+          "OneBaseHitCnt": 28,
+          "TwoBaseHitCnt": 4,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 8,
+          "TotalBases": 68,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 9,
+          "IntentionalBasesONBallsCnt": 2,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 18,
+          "GroundOuts": 31,
+          "FlyOuts": 40,
+          "Slg": 0.5312,
+          "Obp": 0.355,
+          "Avg": 0.3125,
+          "Ops": 0.886,
+          "Goao": 0.775
+        },
+        {
+          "SId": {
+            "Value": "0M015174397191737897"
+          },
+          "Cdt": "2022-01-15T04:50:38",
+          "Mdt": "2022-01-15T04:50:38",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000000242",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 42,
+          "HitCnt": 39,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 8,
+          "OneBaseHitCnt": 6,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 10,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 9,
+          "GroundOuts": 14,
+          "FlyOuts": 8,
+          "Slg": 0.2564,
+          "Obp": 0.2619,
+          "Avg": 0.2051,
+          "Ops": 0.518,
+          "Goao": 1.75
+        }
+      ]
+    }
+  }
+}

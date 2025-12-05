@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000055",
+  "collectedAt": "2025-11-14 01:09:09",
+  "profile": {
+    "playerID": "0000000055",
+    "name": "Walter Silva",
+    "nameFirst": "Walter",
+    "nameLast": "Silva",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1977-01-04",
+    "debut": "2005-03-20",
+    "nationality": "Mexico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Walter Silva",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Walter Silva",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640412800587800"
+        },
+        "Cdt": "2024-11-20T17:47:21",
+        "Mdt": "2024-11-20T17:47:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000055",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 43.1,
+        "Whip": 1.523,
+        "Era": 4.776,
+        "PlateAppearances": 199,
+        "PitchCnt": 743,
+        "HittingCnt": 49,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 31,
+        "EarnedRunCnt": 23,
+        "GroundOut": 59,
+        "FlyOut": 46,
+        "Goao": 1.2826,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2832,
+        "Bbk": 0.666,
+        "K9": 5.607,
+        "B9": 3.53,
+        "H9": 10.176
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Walter Silva",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640962336012218"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000055",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 14,
+        "PutoutCnt": 6,
+        "AssistCnt": 7,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9285,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

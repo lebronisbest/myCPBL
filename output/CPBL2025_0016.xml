@@ -1,0 +1,167 @@
+<boxscore game_id="CTB202501010" date="2025/01/01" site="TPE01" visitor="UNI" visitor_city="Tainan" visitor_name="Lions" home="CTB" home_city="Taichung" home_name="Brothers" start_time="6:35PM" day_night="night" temperature="0" wind_direction="unknown" wind_speed="-1" field_condition="unknown" precip="unknown" sky="unknown" time_of_game="0" attendance="0" umpire_hp="(none)" umpire_1b="(none)" umpire_2b="(none)" umpire_3b="(none)" walk_off="1" outs_at_end="1" >
+  <linescore away_runs="3" away_hits="9" away_errors="1" home_runs="4" home_hits="5" home_errors="0">
+    <inning_line_score away="1" home="0" inning="1"/>
+    <inning_line_score away="0" home="2" inning="2"/>
+    <inning_line_score away="0" home="0" inning="3"/>
+    <inning_line_score away="0" home="0" inning="4"/>
+    <inning_line_score away="1" home="1" inning="5"/>
+    <inning_line_score away="1" home="0" inning="6"/>
+    <inning_line_score away="0" home="0" inning="7"/>
+    <inning_line_score away="0" home="0" inning="8"/>
+    <inning_line_score away="0" home="0" inning="9"/>
+    <inning_line_score away="0" home="1" inning="10"/>
+  </linescore>
+  <players team="UNI" lob="10" dp="0" tp="0" risp_ab="12" risp_h="2">
+    <player id="crism555" lname="Mercedes" fname="Cristopher" slot="0" seq="1" pos="1" >
+      <fielding pos="1" outs="18" po="1" a="1" e="0" dp="0" tp="0" bip="18" bf="2" />
+    </player>
+    <player id="takam818" lname="Takashio" fname="Masaki" slot="0" seq="2" pos="1" >
+      <fielding pos="1" outs="6" po="0" a="0" e="0" dp="0" tp="0" bip="5" bf="0" />
+    </player>
+    <player id="chiuh998" lname="Chiu" fname="Hao Chun" slot="0" seq="3" pos="1" >
+      <fielding pos="1" outs="4" po="0" a="0" e="0" dp="0" tp="0" bip="4" bf="0" />
+    </player>
+    <player id="chiuc531" lname="Chiu" fname="Chih Cheng" slot="1" seq="1" pos="d" >
+      <batting ab="4" r="0" h="2" d="0" t="0" hr="0" bi="1" bi2out="0" bb="1" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="1" cs="0" />
+    </player>
+    <player id="suxxc474" lname="Su" fname="Chih Chieh" slot="2" seq="1" pos="7" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="3" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="7" outs="28" po="2" a="0" e="0" dp="0" tp="0" bip="27" bf="2" />
+    </player>
+    <player id="chenc804" lname="Chen" fname="Chieh Hsien" slot="3" seq="1" pos="8" >
+      <batting ab="4" r="1" h="2" d="0" t="0" hr="1" bi="1" bi2out="1" bb="1" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="8" outs="28" po="0" a="0" e="0" dp="0" tp="0" bip="27" bf="0" />
+    </player>
+    <player id="linxa275" lname="Lin" fname="An Ko" slot="4" seq="1" pos="9" >
+      <batting ab="4" r="1" h="1" d="1" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="9" outs="28" po="5" a="0" e="0" dp="0" tp="0" bip="27" bf="5" />
+    </player>
+    <player id="panxc707" lname="Pan" fname="Chieh Kai" slot="5" seq="1" pos="5" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="5" outs="28" po="0" a="5" e="1" dp="0" tp="0" bip="27" bf="5" />
+    </player>
+    <player id="linxt223" lname="Lin" fname="Tzu Hao" slot="6" seq="1" pos="3" >
+      <batting ab="5" r="0" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="1" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="3" outs="28" po="9" a="0" e="0" dp="0" tp="0" bip="27" bf="1" />
+    </player>
+    <player id="chens268" lname="Chen" fname="Sheng Ping" slot="7" seq="1" pos="6" >
+      <batting ab="5" r="1" h="2" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="6" outs="28" po="1" a="3" e="0" dp="0" tp="0" bip="27" bf="3" />
+    </player>
+    <player id="chenc298" lname="Chen" fname="Chung Yu" slot="8" seq="1" pos="2" >
+      <batting ab="3" r="0" h="1" d="0" t="0" hr="0" bi="1" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="1" sb="0" cs="0" />
+      <fielding pos="2" outs="28" po="7" a="0" e="0" dp="0" tp="0" bip="27" bf="0" />
+    </player>
+    <player id="linxh071" lname="Lin" fname="Hong Xian" slot="9" seq="1" pos="4" >
+      <batting ab="2" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="1" sf="0" sb="0" cs="0" />
+      <fielding pos="4" outs="24" po="2" a="2" e="0" dp="0" tp="0" bip="23" bf="2" />
+    </player>
+    <player id="linxp851" lname="Wei" fname="Lin Pei Wei" slot="9" seq="2" pos="4" >
+      <batting ab="1" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="4" outs="0" po="0" a="0" e="0" dp="0" tp="0" bip="0" bf="0" />
+    </player>
+    <player id="linxt339" lname="Lin" fname="Tzu Chieh" slot="9" seq="3" pos="4" >
+      <batting ab="0" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="4" outs="4" po="1" a="0" e="0" dp="0" tp="0" bip="4" bf="1" />
+    </player>
+  </players>
+  <players team="CTB" lob="7" dp="1" tp="0" risp_ab="9" risp_h="3">
+    <player id="humbc558" lname="Castellanos" fname="Humberto" slot="0" seq="1" pos="1" >
+      <fielding pos="1" outs="18" po="0" a="0" e="0" dp="0" tp="0" bip="18" bf="0" />
+    </player>
+    <player id="huane271" lname="Huang" fname="En Sih" slot="0" seq="2" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="1" bf="0" />
+    </player>
+    <player id="wangk776" lname="Wang" fname="Kai Cheng" slot="0" seq="3" pos="1" >
+      <fielding pos="1" outs="3" po="0" a="0" e="0" dp="0" tp="0" bip="3" bf="0" />
+    </player>
+    <player id="luxxy639" lname="Lu" fname="Yen Ching" slot="0" seq="4" pos="1" >
+      <fielding pos="1" outs="2" po="0" a="0" e="0" dp="0" tp="0" bip="1" bf="0" />
+    </player>
+    <player id="chiac232" lname="Chiang" fname="Chung Chen" slot="0" seq="5" pos="1" >
+      <fielding pos="1" outs="0" po="0" a="0" e="0" dp="0" tp="0" bip="0" bf="0" />
+    </player>
+    <player id="chenk283" lname="Chen" fname="Kuan Ying" slot="0" seq="6" pos="1" >
+      <fielding pos="1" outs="4" po="0" a="0" e="0" dp="0" tp="0" bip="3" bf="0" />
+    </player>
+    <player id="chanc183" lname="Chang" fname="Chih Hao" slot="1" seq="1" pos="9" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="1" cs="0" />
+      <fielding pos="9" outs="30" po="0" a="0" e="0" dp="0" tp="0" bip="26" bf="0" />
+    </player>
+    <player id="sungc225" lname="Sung" fname="Cheng Jui" slot="2" seq="1" pos="8" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="8" outs="30" po="5" a="0" e="0" dp="0" tp="0" bip="26" bf="5" />
+    </player>
+    <player id="hsuxc119" lname="Hsu" fname="Chi Hung" slot="2" seq="2" pos="h" ph_inning="10" >
+      <batting ab="0" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="wangw929" lname="Wang" fname="Wei Chen" slot="3" seq="1" pos="5" >
+      <batting ab="5" r="0" h="3" d="0" t="0" hr="0" bi="2" bi2out="1" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="5" outs="30" po="0" a="0" e="0" dp="0" tp="0" bip="26" bf="0" />
+    </player>
+    <player id="chenc609" lname="Chen" fname="Chun Hsiu" slot="4" seq="1" pos="3" >
+      <batting ab="4" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="3" outs="30" po="10" a="0" e="0" dp="1" tp="0" bip="26" bf="1" />
+    </player>
+    <player id="tsens569" lname="Tseng" fname="Song En" slot="5" seq="1" pos="d" >
+      <batting ab="3" r="0" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="1" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="chiak636" lname="Chiang" fname="Kun Yu" slot="6" seq="1" pos="6" >
+      <batting ab="4" r="1" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="6" outs="30" po="2" a="3" e="0" dp="1" tp="0" bip="26" bf="3" />
+    </player>
+    <player id="chant297" lname="Chan" fname="Tzu Hsien" slot="7" seq="1" pos="7" >
+      <batting ab="2" r="1" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="2" ibb="0" so="1" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="7" outs="30" po="1" a="0" e="0" dp="0" tp="0" bip="26" bf="1" />
+    </player>
+    <player id="yueht291" lname="Yueh" fname="Tung Hua" slot="8" seq="1" pos="4" >
+      <batting ab="4" r="1" h="1" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="2" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+      <fielding pos="4" outs="30" po="0" a="7" e="0" dp="1" tp="0" bip="26" bf="7" />
+    </player>
+    <player id="chanj730" lname="Chang" fname="Jen Wei" slot="8" seq="2" pos="r" pr_inning="10" >
+      <batting ab="0" r="1" h="0" d="0" t="0" hr="0" bi="0" bi2out="0" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="0" sf="0" sb="0" cs="0" />
+    </player>
+    <player id="kaoxy285" lname="Kao" fname="Yu Chieh" slot="9" seq="1" pos="2" >
+      <batting ab="3" r="0" h="1" d="1" t="0" hr="0" bi="2" bi2out="2" bb="0" ibb="0" so="0" gdp="0" hp="0" sh="1" sf="0" sb="0" cs="0" />
+      <fielding pos="2" outs="30" po="12" a="0" e="0" dp="0" tp="0" bip="26" bf="1" />
+    </player>
+  </players>
+  <pitching team="UNI">
+    <pitcher id="crism555" lname="Mercedes" fname="Cristopher" gs="1" cg="0" sho="0" gf="0" outs="18" ab="22" bf="26" h="4" r="3" er="3" hr="0" bb="3" ibb="0" so="5" wp="0" bk="0" hb="0" gb="8" fb="1" pitch="100" strike="59" />
+    <pitcher id="takam818" lname="Takashio" fname="Masaki" gs="0" cg="0" sho="0" gf="0" outs="6" ab="6" bf="6" h="0" r="0" er="0" hr="0" bb="0" ibb="0" so="1" wp="0" bk="0" hb="0" gb="1" fb="4" pitch="20" strike="11" />
+    <pitcher id="chiuh998" lname="Chiu" fname="Hao Chun" gs="0" cg="0" sho="0" gf="1" outs="4" ab="5" bf="7" h="1" r="1" er="1" hr="0" bb="2" ibb="0" so="1" wp="0" bk="0" hb="0" gb="0" fb="3" pitch="23" strike="12" />
+  </pitching>
+  <pitching team="CTB">
+    <pitcher id="humbc558" lname="Castellanos" fname="Humberto" gs="1" cg="0" sho="0" gf="0" outs="18" ab="24" bf="27" h="8" r="3" er="3" hr="1" bb="1" ibb="0" so="7" wp="1" bk="0" hb="0" gb="7" fb="3" pitch="108" strike="69" />
+    <pitcher id="huane271" lname="Huang" fname="En Sih" gs="0" cg="0" sho="0" gf="0" outs="3" ab="3" bf="3" h="0" r="0" er="0" hr="0" bb="0" ibb="0" so="2" wp="0" bk="0" hb="0" gb="1" fb="0" pitch="10" strike="8" />
+    <pitcher id="wangk776" lname="Wang" fname="Kai Cheng" gs="0" cg="0" sho="0" gf="0" outs="3" ab="4" bf="4" h="1" r="0" er="0" hr="0" bb="0" ibb="0" so="1" wp="0" bk="0" hb="0" gb="0" fb="2" pitch="19" strike="10" />
+    <pitcher id="luxxy639" lname="Lu" fname="Yen Ching" gs="0" cg="0" sho="0" gf="0" outs="2" ab="2" bf="3" h="0" r="0" er="0" hr="0" bb="1" ibb="0" so="1" wp="0" bk="0" hb="0" gb="0" fb="1" pitch="12" strike="6" />
+    <pitcher id="chiac232" lname="Chiang" fname="Chung Chen" gs="0" cg="0" sho="0" gf="0" outs="0" ab="0" bf="2" h="0" r="0" er="0" hr="0" bb="2" ibb="0" so="0" wp="0" bk="0" hb="0" gb="0" fb="0" xb="2" xbinn="9" pitch="8" strike="0" />
+    <pitcher id="chenk283" lname="Chen" fname="Kuan Ying" gs="0" cg="0" sho="0" gf="1" outs="4" ab="3" bf="4" h="0" r="0" er="0" hr="0" bb="1" ibb="0" so="0" wp="0" bk="0" hb="0" gb="2" fb="1" pitch="16" strike="7" />
+  </pitching>
+  <doubles>
+    <double batter="kaoxy285" pitcher="crism555" inning="2" half="1"/>
+    <double batter="linxa275" pitcher="wangk776" inning="8" half="0"/>
+  </doubles>
+  <homeruns>
+    <homerun batter="chenc804" pitcher="humbc558" inning="1" half="0" runners="1" outs="2" location=""/>
+  </homeruns>
+  <sacbunts>
+    <sacbunt batter="linxh071" pitcher="humbc558" inning="5" half="0"/>
+    <sacbunt batter="kaoxy285" pitcher="crism555" inning="5" half="1"/>
+  </sacbunts>
+  <sacflies>
+    <sacfly batter="chenc298" pitcher="humbc558" inning="6" half="0"/>
+  </sacflies>
+  <stolenbases>
+    <stolenbase runner="chiuc531" pitcher="humbc558" catcher="kaoxy285" inning="3" half="0" base="2" pickoff="0"/>
+    <stolenbase runner="chanc183" pitcher="chiuh998" catcher="chenc298" inning="10" half="1" base="2" pickoff="0"/>
+  </stolenbases>
+  <wildpitches>
+    <wildpitch pitcher="humbc558" catcher="kaoxy285" inning="3" half="0"/>
+  </wildpitches>
+  <doubleplays>
+    <doubleplay inning="10" half="0" player1="yueht291" player2="chiak636" player3="chenc609" />
+  </doubleplays>
+</boxscore>
+

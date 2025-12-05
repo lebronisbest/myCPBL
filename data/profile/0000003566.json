@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003566",
+  "collectedAt": "2025-11-12 08:22:01",
+  "profile": {
+    "playerID": "0000003566",
+    "name": "WANG Jui Hsiang",
+    "nameFirst": "Jui Hsiang",
+    "nameLast": "WANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "81",
+    "born": "1991-10-24",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "WANG Jui Hsiang",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "WANG Jui Hsiang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640389978166228"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003566",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 4,
+        "PlateAppearances": 16,
+        "HitCnt": 13,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 4,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.25,
+        "Slg": 0.3076,
+        "Avg": 0.2307,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 6,
+        "Goao": 0.5,
+        "Ops": 0.558,
+        "SB": 0.0,
+        "TA": 0.5,
+        "Ssa": 249.769,
+        "Xbh": 1,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "WANG Jui Hsiang",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640956682287683"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003566",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "C",
+        "DefendCnt": 14,
+        "PutoutCnt": 14,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 2,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

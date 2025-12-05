@@ -1,0 +1,144 @@
+id,WCH202501010
+version,2
+info,visteam,FUB
+info,hometeam,WCH
+info,site,TPE01
+info,date,2025/01/01
+info,number,0
+info,gametype,regular
+info,starttime,6:35PM
+info,daynight,night
+info,innings,9
+info,tiebreaker,0
+info,usedh,true
+info,umphome,(none)
+info,ump1b,(none)
+info,ump2b,(none)
+info,ump3b,(none)
+info,howscored,unknown
+info,pitches,pitches
+info,temp,0
+info,winddir,unknown
+info,windspeed,-1
+info,fieldcond,unknown
+info,precip,unknown
+info,sky,unknown
+info,timeofgame,0
+info,attendance,0
+start,leext473,"LEE  Tsung Hsien",0,1,4
+start,chouc868,"CHOU Chia Le	",0,2,9
+start,shenh362,"SHEN Hao Wei",0,3,8
+start,daixp645,"DAI Pei Feng",0,4,2
+start,tungt737,"TUNG Tzu En",0,5,5
+start,fanxk352,"FAN  Kuo Chen",0,6,3
+start,chenc310,"CHEN Chen",0,7,7
+start,wangn089,"WANG Nian Hao",0,8,10
+start,yehxt229,"YEH Tzu Ting",0,9,6
+start,huanp871,"HUANG Pao Lo",0,0,1
+start,lixxk540,"LI Kai Wei",1,1,4
+start,kuoxt549,"KUO Tian Shin",1,2,8
+start,chuxy318,"CHU Yu Hsien",1,3,3
+start,liuxj545,"LIU Ji Hong",1,4,5
+start,giljx625,"Giljegiljaw．Kungkuan",1,5,2
+start,chent743,"CHEN Tzu Hao",1,6,7
+start,kuoxy343,"KUO Yen Wen",1,7,10
+start,zengs304,"ZENG Shen AN",1,8,9
+start,liuxj079,"LIU Jun Wei",1,9,6
+start,tylee906,"Tyler EPPLER",1,0,1
+play,1,0,leext473,11,BC,7/F
+play,1,0,chouc868,02,SCC,43/G
+play,1,0,shenh362,32,BBFBFFFC,K
+play,1,1,lixxk540,40,BBBB,W
+play,1,1,kuoxt549,12,CBC,S8.1-2
+play,1,1,chuxy318,12,CCBC,K
+play,1,1,liuxj545,22,BBCC,8/F.2-3;1-2
+play,1,1,giljx625,12,BFSS,K
+play,2,0,daixp645,42,CCBFBFFBB,W
+play,2,0,tungt737,01,C,54(1)3/GDP
+play,2,0,fanxk352,32,SBBBFS,K
+play,2,1,chent743,22,FCBBS,K
+play,2,1,kuoxy343,02,CC,S
+play,2,1,zengs304,22,BFBSC,8/F
+play,2,1,liuxj079,32,BBBCC,FC6.1X2(64)
+play,3,0,chenc310,22,CCFBBC,D7
+play,3,0,wangn089,22,BSBSC,9/F
+play,3,0,yehxt229,12,BFC,53/G
+play,3,0,leext473,02,CC,S8.2-H;B-2
+play,3,0,chouc868,22,BCSBS,K
+play,3,1,lixxk540,32,BFBBC,13/G
+play,3,1,kuoxt549,12,FBC,63/G
+play,3,1,chuxy318,11,BC,S7
+play,3,1,liuxj545,01,C,43/G
+play,4,0,shenh362,22,CBBC,63/G
+play,4,0,daixp645,12,SBFS,K
+play,4,0,tungt737,22,CBFBS,K
+play,4,1,giljx625,32,BBFBC,S4
+play,4,1,chent743,22,BBCFS,K
+play,4,1,kuoxy343,01,C,S9.1-3
+play,4,1,zengs304,11,BC,9/SF.3-H
+play,4,1,liuxj079,12,CFBS,K
+play,5,0,fanxk352,12,CBC,7/F
+play,5,0,chenc310,22,BBCC,HR
+play,5,0,wangn089,01,C,S5
+play,5,0,yehxt229,,BFB,SB2
+play,5,0,yehxt229,22,BFBFFC,43/G
+play,5,0,leext473,02,CC,7/F
+play,5,1,lixxk540,02,FFC,63/G
+play,5,1,kuoxt549,22,BSFBC,7/F
+play,5,1,chuxy318,12,CFBC,S7
+play,5,1,liuxj545,12,CBFS,K
+play,6,0,chouc868,22,CBBC,9/F
+play,6,0,shenh362,12,CBFC,43/G
+play,6,0,daixp645,02,CFC,D7
+play,6,0,tungt737,02,CC,63/G
+sub,laixh292,"LAI  Hung Cheng",0,0,1
+play,6,1,giljx625,12,BFC,D8
+play,6,1,chent743,01,C,13/G
+play,6,1,kuoxy343,01,F,2/P
+play,6,1,zengs304,12,BCC,8/F
+sub,linxt821,"LIN Tzu Yu",1,0,1
+play,7,0,fanxk352,22,CBBC,D9
+play,7,0,chenc310,32,BBBCCC,53/G
+play,7,0,wangn089,12,FBC,63/G
+play,7,0,yehxt229,11,BC,63/G
+sub,lixxw773,"LI WU Yung Qin",0,0,1
+play,7,1,liuxj079,12,BCFC,S7
+play,7,1,lixxk540,02,CC,S9.1-2
+play,7,1,kuoxt549,22,FFBFBC,E4/G.2-3;1-2
+play,7,1,chuxy318,02,CC,FC1.3XH(13);2-3;1-2
+sub,laixc272,"LAI Chih Yuan",0,0,1
+play,7,1,liuxj545,,FB,WP.3-H;1-2;2-3
+play,7,1,liuxj545,22,FBFBC,S7.2-H;1-2
+sub,endef592,"Enderson FRANCO",0,0,1
+play,7,1,giljx625,12,BFFS,K
+play,7,1,chent743,42,BBSBFB,W
+play,7,1,kuoxy343,12,BFFFS,K
+sub,janxc879,"JAN Cheng Lin",1,6,7
+sub,cheny135,"CHEN Yu Hsun",1,0,1
+play,8,0,leext473,02,CC,E6
+play,8,0,chouc868,11,BC,FC5.1X2(54)
+play,8,0,shenh362,11,BC,9/F
+play,8,0,daixp645,12,CBF,8/F
+sub,linxw090,"LIN Wang Shi",0,0,1
+sub,linxy872,"LIN Yue Ku",0,1,4
+play,8,1,zengs304,02,CCS,K
+play,8,1,liuxj079,12,CSFBFC,D9
+play,8,1,lixxk540,01,F,7/F
+play,8,1,kuoxt549,02,CC,7/F
+sub,chanc542,"CHANG Cheng Yu",1,9,6
+sub,linxk788,"LIN Kai Wei",1,0,1
+play,9,0,tungt737,12,FBC,7/F
+play,9,0,fanxk352,02,FCC,43/G
+play,9,0,chenc310,42,BBCSBB,W
+sub,linxc339,"LIN Che Hsuan",0,7,12
+play,9,0,wangn089,22,BBCCFS,K
+data,er,huanp871,1
+data,er,laixh292,0
+data,er,lixxw773,1
+data,er,laixc272,0
+data,er,endef592,0
+data,er,linxw090,0
+data,er,tylee906,2
+data,er,linxt821,0
+data,er,cheny135,0
+data,er,linxk788,0

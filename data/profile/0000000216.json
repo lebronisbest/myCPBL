@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000216",
+  "collectedAt": "2025-11-12 08:32:02",
+  "profile": {
+    "playerID": "0000000216",
+    "name": "Randy Marshall",
+    "nameFirst": "Randy",
+    "nameLast": "Marshall",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "80",
+    "born": "1966-10-12",
+    "debut": "1997-03-08",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Randy Marshall",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/files/atts/0L087781899550858037/S0000000216.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Randy Marshall",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449647735666187"
+        },
+        "Cdt": "2021-08-02T12:29:24",
+        "Mdt": "2021-08-02T12:29:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000216",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 11,
+        "PitchStarting": 6,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 38.1,
+        "Whip": 1.695,
+        "Era": 4.226,
+        "PlateAppearances": 177,
+        "PitchCnt": 657,
+        "HittingCnt": 44,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 33,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 21,
+        "EarnedRunCnt": 18,
+        "GroundOut": 49,
+        "FlyOut": 29,
+        "Goao": 1.6896,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2913,
+        "Bbk": 0.666,
+        "K9": 7.747,
+        "B9": 4.93,
+        "H9": 10.33
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Randy Marshall",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214445996421811582"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000216",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015197968616077097"
+            },
+            "Cdt": "2022-01-15T05:29:55",
+            "Mdt": "2022-01-15T05:29:55",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000216",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 144,
+            "PitchCnt": 546,
+            "StrikeCnt": 331,
+            "BallCnt": 215,
+            "HittingCnt": 35,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 20,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 30,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 35,
+            "FlyOuts": 24,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2892,
+            "Whip": null,
+            "Goao": 1.4583
+          },
+          {
+            "SId": {
+              "Value": "0M015197964988452510"
+            },
+            "Cdt": "2022-01-15T05:29:55",
+            "Mdt": "2022-01-15T05:29:55",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000216",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 33,
+            "PitchCnt": 110,
+            "StrikeCnt": 73,
+            "BallCnt": 37,
+            "HittingCnt": 9,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3,
+            "Whip": null,
+            "Goao": 2.8
+          }
+        ]
+      }
+    }
+  }
+}

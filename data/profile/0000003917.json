@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003917",
+  "collectedAt": "2025-11-12 08:23:48",
+  "profile": {
+    "playerID": "0000003917",
+    "name": "Ronald Caridad",
+    "nameFirst": "Ronald",
+    "nameLast": "Caridad",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "84",
+    "born": "1972-03-22",
+    "debut": "1997-07-06",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ronald Caridad",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ronald Caridad",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449419711077474"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003917",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 9,
+        "PitchStarting": 1,
+        "PitchCloser": 8,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 19.2,
+        "Whip": 1.525,
+        "Era": 4.118,
+        "PlateAppearances": 87,
+        "PitchCnt": 336,
+        "HittingCnt": 14,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 9,
+        "GroundOut": 26,
+        "FlyOut": 16,
+        "Goao": 1.625,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2089,
+        "Bbk": 1.384,
+        "K9": 5.949,
+        "B9": 7.322,
+        "H9": 6.406
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Ronald Caridad",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446341306004332"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003917",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015201449541520018"
+            },
+            "Cdt": "2022-01-15T05:35:43",
+            "Mdt": "2022-01-15T05:35:43",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003917",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 64,
+            "PitchCnt": 237,
+            "StrikeCnt": 127,
+            "BallCnt": 110,
+            "HittingCnt": 12,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 19,
+            "FlyOuts": 10,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2352,
+            "Whip": null,
+            "Goao": 1.9
+          },
+          {
+            "SId": {
+              "Value": "0M015201444814915522"
+            },
+            "Cdt": "2022-01-15T05:35:43",
+            "Mdt": "2022-01-15T05:35:43",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003917",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 23,
+            "PitchCnt": 99,
+            "StrikeCnt": 47,
+            "BallCnt": 52,
+            "HittingCnt": 2,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.125,
+            "Whip": null,
+            "Goao": 1.1666
+          }
+        ]
+      }
+    }
+  }
+}

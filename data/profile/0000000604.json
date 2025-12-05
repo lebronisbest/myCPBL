@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000604",
+  "collectedAt": "2025-11-12 08:33:33",
+  "profile": {
+    "playerID": "0000000604",
+    "name": "Johnny Monnell",
+    "nameFirst": "Johnny",
+    "nameLast": "Monnell",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "176",
+    "weight": "94",
+    "born": "1963-07-26",
+    "debut": "1996-03-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781957242913829/S0000000604.jpg",
+    "imagePath": "photos\\0000000604.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Johnny Monnell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781957242913829/S0000000604.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Johnny Monnell",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435596473474594"
+        },
+        "Cdt": "2021-08-02T12:05:58",
+        "Mdt": "2021-08-02T12:05:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1996",
+        "Acnt": "0000000604",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 43,
+        "PlateAppearances": 155,
+        "HitCnt": 137,
+        "RunBattedINCnt": 20,
+        "ScoreCnt": 26,
+        "HittingCnt": 43,
+        "OneBaseHitCnt": 25,
+        "TwoBaseHitCnt": 12,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 3,
+        "TotalBases": 70,
+        "StrikeOutCnt": 22,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3896,
+        "Slg": 0.5109,
+        "Avg": 0.3138,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 39,
+        "FlyOut": 34,
+        "Goao": 1.147,
+        "Ops": 0.901,
+        "SB": 0.5,
+        "TA": 0.9175,
+        "Ssa": 543.868,
+        "Xbh": 18,
+        "Bbk": 0.772
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Johnny Monnell",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446693594926413"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1996",
+        "Acnt": "0000000604",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 100,
+        "TotalGames": 36,
+        "DefendStationName": "OF",
+        "DefendCnt": 60,
+        "PutoutCnt": 57,
+        "AssistCnt": 0,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.95,
+        "TotalYearGames": 34
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1996": [
+        {
+          "SId": {
+            "Value": "0M015207228067936288"
+          },
+          "Cdt": "2022-01-15T05:45:21",
+          "Mdt": "2022-01-15T05:45:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1996",
+          "KindCode": "A",
+          "HitterAcnt": "0000000604",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 140,
+          "HitCnt": 125,
+          "RunBattedINCnt": 17,
+          "HittingCnt": 38,
+          "OneBaseHitCnt": 23,
+          "TwoBaseHitCnt": 11,
+          "ThreeBaseHitCnt": 2,
+          "HomeRunCnt": 2,
+          "TotalBases": 59,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 13,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 20,
+          "GroundOuts": 38,
+          "FlyOuts": 30,
+          "Slg": 0.472,
+          "Obp": 0.3741,
+          "Avg": 0.304,
+          "Ops": 0.846,
+          "Goao": 1.2666
+        },
+        {
+          "SId": {
+            "Value": "0M015207224339321702"
+          },
+          "Cdt": "2022-01-15T05:45:21",
+          "Mdt": "2022-01-15T05:45:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1996",
+          "KindCode": "A",
+          "HitterAcnt": "0000000604",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 15,
+          "HitCnt": 12,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 1,
+          "TotalBases": 11,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 1,
+          "FlyOuts": 4,
+          "Slg": 0.9166,
+          "Obp": 0.5333,
+          "Avg": 0.4166,
+          "Ops": 1.45,
+          "Goao": 0.25
+        }
+      ]
+    }
+  }
+}

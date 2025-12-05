@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003626",
+  "collectedAt": "2025-11-12 08:22:17",
+  "profile": {
+    "playerID": "0000003626",
+    "name": "HSUEH Cheng Yu",
+    "nameFirst": "Cheng Yu",
+    "nameLast": "HSUEH",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "65",
+    "born": "1994-11-30",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HSUEH Cheng Yu",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HSUEH Cheng Yu",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640394824943256"
+        },
+        "Cdt": "2024-11-20T17:47:19",
+        "Mdt": "2024-11-20T17:47:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000003626",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 8,
+        "PlateAppearances": 7,
+        "HitCnt": 5,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 1,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2857,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.286,
+        "SB": 0.0,
+        "TA": 0.3333,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "HSUEH Cheng Yu",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640849515401643"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000003626",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.3333,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

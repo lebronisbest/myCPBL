@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000373",
+  "collectedAt": "2025-11-14 09:17:24",
+  "profile": {
+    "playerID": "0000000373",
+    "name": "Valdee Efrain",
+    "nameFirst": "Valdee",
+    "nameLast": "Efrain",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "86",
+    "born": "1966-01-18",
+    "debut": "1995-03-18",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Valdee Efrain",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Valdee Efrain",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449522313487044"
+        },
+        "Cdt": "2021-08-02T12:29:12",
+        "Mdt": "2021-08-02T12:29:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000000373",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "PitchStarting": 1,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 8.0,
+        "Whip": 2.375,
+        "Era": 4.5,
+        "PlateAppearances": 39,
+        "PitchCnt": 142,
+        "HittingCnt": 12,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 4,
+        "GroundOut": 13,
+        "FlyOut": 6,
+        "Goao": 2.1666,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4285,
+        "Bbk": 7.0,
+        "K9": 1.125,
+        "B9": 7.875,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Valdee Efrain",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446466026141997"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000000373",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 100,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 0,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

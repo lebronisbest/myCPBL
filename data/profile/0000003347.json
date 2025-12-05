@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003347",
+  "collectedAt": "2025-11-12 08:21:12",
+  "profile": {
+    "playerID": "0000003347",
+    "name": "SHEN Yen Cheng",
+    "nameFirst": "Yen Cheng",
+    "nameLast": "SHEN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "48",
+    "height": "180",
+    "weight": "80",
+    "born": "1985-08-05",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

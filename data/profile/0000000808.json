@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000808",
+  "collectedAt": "2025-11-12 08:34:19",
+  "profile": {
+    "playerID": "0000000808",
+    "name": "Shayne Bennett",
+    "nameFirst": "Shayne",
+    "nameLast": "Bennett",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "196",
+    "weight": "105",
+    "born": "1972-04-10",
+    "debut": "2003-03-13",
+    "nationality": "Australia",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Shayne Bennett",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Shayne Bennett",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449495103226040"
+        },
+        "Cdt": "2021-08-02T12:29:09",
+        "Mdt": "2021-08-02T12:29:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000808",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 4,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 27.2,
+        "Whip": 1.626,
+        "Era": 7.481,
+        "PlateAppearances": 137,
+        "PitchCnt": 454,
+        "HittingCnt": 34,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 18,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 27,
+        "EarnedRunCnt": 23,
+        "GroundOut": 39,
+        "FlyOut": 31,
+        "Goao": 1.258,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3008,
+        "Bbk": 0.833,
+        "K9": 5.855,
+        "B9": 3.578,
+        "H9": 11.06
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Shayne Bennett",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446041256365010"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000808",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 0,
+        "AssistCnt": 10,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015148074824064112"
+            },
+            "Cdt": "2022-01-15T04:06:47",
+            "Mdt": "2022-01-15T04:06:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000808",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 104,
+            "PitchCnt": 339,
+            "StrikeCnt": 220,
+            "BallCnt": 119,
+            "HittingCnt": 26,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 7,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 32,
+            "FlyOuts": 25,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3023,
+            "Whip": null,
+            "Goao": 1.28
+          },
+          {
+            "SId": {
+              "Value": "0M015148079196448636"
+            },
+            "Cdt": "2022-01-15T04:06:47",
+            "Mdt": "2022-01-15T04:06:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000808",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 33,
+            "PitchCnt": 113,
+            "StrikeCnt": 65,
+            "BallCnt": 48,
+            "HittingCnt": 8,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2962,
+            "Whip": null,
+            "Goao": 1.1666
+          }
+        ]
+      }
+    }
+  }
+}

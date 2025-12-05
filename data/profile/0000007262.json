@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007262",
+  "collectedAt": "2025-11-12 08:25:24",
+  "profile": {
+    "playerID": "0000007262",
+    "name": "Jake KALISH",
+    "nameFirst": "Jake",
+    "nameLast": "KALISH",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "27",
+    "height": "188",
+    "weight": "103",
+    "born": "1991-07-09",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "",
+    "throws": "",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Jake KALISH",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0O079591876629526750/凱力士2024.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "S",
+        "Engname": "Jake KALISH",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397299762857201"
+        },
+        "Cdt": "2025-01-03T11:02:09",
+        "Mdt": "2025-01-03T11:02:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007262",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 72,
+        "TotalGames": 15,
+        "PitchStarting": 13,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 7,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 77.1,
+        "Whip": 1.163,
+        "Era": 2.443,
+        "PlateAppearances": 320,
+        "PitchCnt": 1169,
+        "HittingCnt": 78,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 56,
+        "WildPitchCnt": 5,
+        "BalkCnt": 1,
+        "RunCnt": 24,
+        "EarnedRunCnt": 21,
+        "GroundOut": 93,
+        "FlyOut": 79,
+        "Goao": 1.1772,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2574,
+        "Bbk": 0.25,
+        "K9": 6.517,
+        "B9": 1.396,
+        "H9": 9.077
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Jake KALISH",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397273068886907"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007262",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 72,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 1,
+        "AssistCnt": 14,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

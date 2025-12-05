@@ -1,0 +1,249 @@
+{
+  "playerID": "0000002562",
+  "collectedAt": "2025-11-12 08:16:01",
+  "profile": {
+    "playerID": "0000002562",
+    "name": "Lorenzo Delacruz",
+    "nameFirst": "Lorenzo",
+    "nameLast": "Delacruz",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "90",
+    "born": "1971-09-05",
+    "debut": "1999-03-20",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782059570508462/S0000002562.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Lorenzo Delacruz",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782059570508462/S0000002562.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Lorenzo Delacruz",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435694376493594"
+        },
+        "Cdt": "2021-08-02T12:06:09",
+        "Mdt": "2021-08-02T12:06:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000002562",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 68,
+        "PlateAppearances": 226,
+        "HitCnt": 191,
+        "RunBattedINCnt": 31,
+        "ScoreCnt": 35,
+        "HittingCnt": 53,
+        "OneBaseHitCnt": 30,
+        "TwoBaseHitCnt": 11,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 11,
+        "TotalBases": 99,
+        "StrikeOutCnt": 45,
+        "StealBaseOKCnt": 14,
+        "Obp": 0.3705,
+        "Slg": 0.5183,
+        "Avg": 0.2774,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 5,
+        "StealBaseFailCnt": 6,
+        "GroundOut": 57,
+        "FlyOut": 41,
+        "Goao": 1.3902,
+        "Ops": 0.889,
+        "SB": 0.7,
+        "TA": 0.9931,
+        "Ssa": 751.486,
+        "Xbh": 23,
+        "Bbk": 0.666
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Lorenzo Delacruz",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446497241702214"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002562",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 75,
+        "DefendStationName": "OF",
+        "DefendCnt": 72,
+        "PutoutCnt": 67,
+        "AssistCnt": 2,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9583,
+        "TotalYearGames": 62
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Lorenzo Delacruz",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446275964615547"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002562",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 2,
+        "DefendStationName": "1B",
+        "DefendCnt": 10,
+        "PutoutCnt": 10,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 62
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015173338950929828"
+          },
+          "Cdt": "2022-01-15T04:48:53",
+          "Mdt": "2022-01-15T04:48:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002562",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 171,
+          "HitCnt": 146,
+          "RunBattedINCnt": 19,
+          "HittingCnt": 40,
+          "OneBaseHitCnt": 22,
+          "TwoBaseHitCnt": 11,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 6,
+          "TotalBases": 71,
+          "SacrificeHitCnt": 2,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 17,
+          "IntentionalBasesONBallsCnt": 2,
+          "HitBYPitchCnt": 4,
+          "StrikeOutCnt": 38,
+          "GroundOuts": 41,
+          "FlyOuts": 31,
+          "Slg": 0.4863,
+          "Obp": 0.3609,
+          "Avg": 0.2739,
+          "Ops": 0.847,
+          "Goao": 1.3225
+        },
+        {
+          "SId": {
+            "Value": "0M015173334222314331"
+          },
+          "Cdt": "2022-01-15T04:48:53",
+          "Mdt": "2022-01-15T04:48:53",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002562",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 55,
+          "HitCnt": 45,
+          "RunBattedINCnt": 12,
+          "HittingCnt": 13,
+          "OneBaseHitCnt": 8,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 5,
+          "TotalBases": 28,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 8,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 7,
+          "GroundOuts": 16,
+          "FlyOuts": 10,
+          "Slg": 0.6222,
+          "Obp": 0.4,
+          "Avg": 0.2888,
+          "Ops": 1.022,
+          "Goao": 1.6
+        }
+      ]
+    }
+  }
+}

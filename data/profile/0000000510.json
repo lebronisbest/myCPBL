@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000510",
+  "collectedAt": "2025-11-14 09:17:38",
+  "profile": {
+    "playerID": "0000000510",
+    "name": "Joe Johnston",
+    "nameFirst": "Joe",
+    "nameLast": "Johnston",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "194",
+    "weight": "105",
+    "born": "1967-03-08",
+    "debut": "1997-03-02",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Joe Johnston",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Joe Johnston",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449644316375091"
+        },
+        "Cdt": "2021-08-02T12:29:23",
+        "Mdt": "2021-08-02T12:29:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000510",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 21,
+        "PitchStarting": 7,
+        "PitchCloser": 14,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 62.0,
+        "Whip": 1.693,
+        "Era": 4.354,
+        "PlateAppearances": 290,
+        "PitchCnt": 1008,
+        "HittingCnt": 76,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 29,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 52,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 47,
+        "EarnedRunCnt": 30,
+        "GroundOut": 81,
+        "FlyOut": 47,
+        "Goao": 1.7234,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.304,
+        "Bbk": 0.653,
+        "K9": 7.548,
+        "B9": 4.209,
+        "H9": 11.032
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Joe Johnston",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446029875185480"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000510",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {}
+}

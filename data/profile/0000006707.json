@@ -1,0 +1,132 @@
+{
+  "playerID": "0000006707",
+  "collectedAt": "2025-11-14 09:20:09",
+  "profile": {
+    "playerID": "0000006707",
+    "name": "Adalberto Mejía",
+    "nameFirst": "Adalberto",
+    "nameLast": "Mejía",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "119",
+    "born": "1993-06-20",
+    "debut": "2021-07-20",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L197393256975071525/MU.jpg",
+    "imagePath": "photos\\0000006707.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Adalberto Mejía",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0L197393256975071525/MU.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Adalberto Mejía",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396645867684093"
+        },
+        "Cdt": "2025-01-03T11:01:03",
+        "Mdt": "2025-01-03T11:01:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2021",
+        "Acnt": "0000006707",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "PitchStarting": 4,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 22.1,
+        "Whip": 1.522,
+        "Era": 4.835,
+        "PlateAppearances": 99,
+        "PitchCnt": 371,
+        "HittingCnt": 24,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 23,
+        "FlyOut": 21,
+        "Goao": 1.0952,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2758,
+        "Bbk": 0.526,
+        "K9": 7.656,
+        "B9": 4.029,
+        "H9": 9.671
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Adalberto Mejía",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397456037375668"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2021",
+        "Acnt": "0000006707",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 2,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

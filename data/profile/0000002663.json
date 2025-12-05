@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002663",
+  "collectedAt": "2025-11-14 09:18:48",
+  "profile": {
+    "playerID": "0000002663",
+    "name": "John Halama",
+    "nameFirst": "John",
+    "nameLast": "Halama",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "98",
+    "born": "1972-02-22",
+    "debut": "2011-04-08",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "John Halama",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "John Halama",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640376547115817"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000002663",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 52.1,
+        "Whip": 1.146,
+        "Era": 2.235,
+        "PlateAppearances": 210,
+        "PitchCnt": 745,
+        "HittingCnt": 56,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 20,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 22,
+        "EarnedRunCnt": 13,
+        "GroundOut": 86,
+        "FlyOut": 43,
+        "Goao": 2.0,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2772,
+        "Bbk": 0.25,
+        "K9": 3.439,
+        "B9": 0.687,
+        "H9": 9.63
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "John Halama",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641408854467224"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000002663",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 25,
+        "PutoutCnt": 8,
+        "AssistCnt": 17,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

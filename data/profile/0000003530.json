@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003530",
+  "collectedAt": "2025-11-12 08:21:51",
+  "profile": {
+    "playerID": "0000003530",
+    "name": "HUANG Yu Hsi",
+    "nameFirst": "Yu Hsi",
+    "nameLast": "HUANG",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "71",
+    "born": "1989-08-31",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

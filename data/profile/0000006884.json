@@ -1,0 +1,132 @@
+{
+  "playerID": "0000006884",
+  "collectedAt": "2025-11-14 09:20:22",
+  "profile": {
+    "playerID": "0000006884",
+    "name": "Buddy BAUMANN",
+    "nameFirst": "Buddy",
+    "nameLast": "BAUMANN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "89",
+    "born": "1987-12-09",
+    "debut": "2022-10-21",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0M300589264870994098/霸曼.jpg",
+    "imagePath": "photos\\0000006884.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Buddy BAUMANN",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0M300589264870994098/霸曼.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Buddy BAUMANN",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003396869730308415"
+        },
+        "Cdt": "2025-01-03T11:01:26",
+        "Mdt": "2025-01-03T11:01:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006884",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "PitchStarting": 1,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.0,
+        "Whip": 0.428,
+        "Era": 0.0,
+        "PlateAppearances": 23,
+        "PitchCnt": 89,
+        "HittingCnt": 3,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 10,
+        "Goao": 0.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.1304,
+        "Bbk": 0.0,
+        "K9": 6.428,
+        "B9": 0.0,
+        "H9": 3.857
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Buddy BAUMANN",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397459697313342"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006884",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000874",
+  "collectedAt": "2025-11-14 01:10:20",
+  "profile": {
+    "playerID": "0000000874",
+    "name": "威爾",
+    "nameFirst": "",
+    "nameLast": "",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1980-08-08",
+    "debut": "2007-03-21",
+    "nationality": "Netherlands",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "威爾",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/files/atts/0L087782000053877137/S0000000874.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640340211233005"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000874",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 2,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 5.0,
+        "Whip": 4.0,
+        "Era": 14.4,
+        "PlateAppearances": 34,
+        "PitchCnt": 141,
+        "HittingCnt": 11,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 8,
+        "GroundOut": 8,
+        "FlyOut": 2,
+        "Goao": 4.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.4782,
+        "Bbk": 3.333,
+        "K9": 5.4,
+        "B9": 16.2,
+        "H9": 19.8
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641012674099151"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000874",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,123 @@
+{
+  "playerID": "0000001273",
+  "collectedAt": "2025-11-12 08:34:54",
+  "profile": {
+    "playerID": "0000001273",
+    "name": "YANG Sheng En",
+    "nameFirst": "Sheng En",
+    "nameLast": "YANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "173",
+    "weight": "75",
+    "born": "1991-07-12",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YANG Sheng En",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YANG Sheng En",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640338570329376"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000001273",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 16,
+        "PlateAppearances": 35,
+        "HitCnt": 28,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 7,
+        "HittingCnt": 8,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 14,
+        "StrikeOutCnt": 10,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.3939,
+        "Slg": 0.5,
+        "Avg": 0.2857,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 7,
+        "FlyOut": 5,
+        "Goao": 1.4,
+        "Ops": 0.894,
+        "SB": 0.6666,
+        "TA": 0.9545,
+        "Ssa": 314.714,
+        "Xbh": 5,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "YANG Sheng En",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641171037761053"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000001273",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 12,
+        "DefendStationName": "OF",
+        "DefendCnt": 17,
+        "PutoutCnt": 16,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {}
+}

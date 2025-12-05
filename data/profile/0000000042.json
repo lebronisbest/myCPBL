@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000042",
+  "collectedAt": "2025-11-12 08:11:44",
+  "profile": {
+    "playerID": "0000000042",
+    "name": "LIU Sung Tso",
+    "nameFirst": "Sung Tso",
+    "nameLast": "LIU",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "170",
+    "weight": "70",
+    "born": "1979-09-29",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

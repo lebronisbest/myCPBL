@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000755",
+  "collectedAt": "2025-11-12 08:34:08",
+  "profile": {
+    "playerID": "0000000755",
+    "name": "Jaime Pedroza",
+    "nameFirst": "Jaime",
+    "nameLast": "Pedroza",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "2",
+    "height": "173",
+    "weight": "80",
+    "born": "1986-09-12",
+    "debut": "2015-03-21",
+    "nationality": "United States",
+    "bats": "",
+    "throws": "",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781983906061555/S0000000755.jpg",
+    "imagePath": "photos\\0000000755.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Jaime Pedroza",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781983906061555/S0000000755.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Jaime Pedroza",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640461111342743"
+        },
+        "Cdt": "2024-11-20T17:47:26",
+        "Mdt": "2024-11-20T17:47:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000755",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 37,
+        "PlateAppearances": 159,
+        "HitCnt": 146,
+        "RunBattedINCnt": 21,
+        "ScoreCnt": 27,
+        "HittingCnt": 44,
+        "OneBaseHitCnt": 27,
+        "TwoBaseHitCnt": 10,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 7,
+        "TotalBases": 75,
+        "StrikeOutCnt": 29,
+        "StealBaseOKCnt": 9,
+        "Obp": 0.3522,
+        "Slg": 0.5136,
+        "Avg": 0.3013,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 29,
+        "FlyOut": 45,
+        "Goao": 0.6444,
+        "Ops": 0.866,
+        "SB": 0.9,
+        "TA": 0.923,
+        "Ssa": 621.369,
+        "Xbh": 17,
+        "Bbk": 0.413
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Jaime Pedroza",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640805424544127"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000755",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 37,
+        "DefendStationName": "SS",
+        "DefendCnt": 153,
+        "PutoutCnt": 50,
+        "AssistCnt": 88,
+        "ErrorCnt": 15,
+        "JoinDoublePlayCnt": 24,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9019,
+        "TotalYearGames": 37
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2015": [
+        {
+          "SId": {
+            "Value": "0O325718204101247548"
+          },
+          "Cdt": "2024-11-20T19:57:00",
+          "Mdt": "2024-11-20T19:57:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2015",
+          "KindCode": "A",
+          "HitterAcnt": "0000000755",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 102,
+          "HitCnt": 93,
+          "RunBattedINCnt": 11,
+          "HittingCnt": 27,
+          "OneBaseHitCnt": 16,
+          "TwoBaseHitCnt": 8,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 3,
+          "TotalBases": 44,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 8,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 14,
+          "GroundOuts": 21,
+          "FlyOuts": 32,
+          "Slg": 0.4731,
+          "Obp": 0.3431,
+          "Avg": 0.2903,
+          "Ops": 0.816,
+          "Goao": 0.6562
+        },
+        {
+          "SId": {
+            "Value": "0O325718205745116576"
+          },
+          "Cdt": "2024-11-20T19:57:00",
+          "Mdt": "2024-11-20T19:57:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2015",
+          "KindCode": "A",
+          "HitterAcnt": "0000000755",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 57,
+          "HitCnt": 53,
+          "RunBattedINCnt": 10,
+          "HittingCnt": 17,
+          "OneBaseHitCnt": 11,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 4,
+          "TotalBases": 31,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 15,
+          "GroundOuts": 8,
+          "FlyOuts": 13,
+          "Slg": 0.5849,
+          "Obp": 0.3684,
+          "Avg": 0.3207,
+          "Ops": 0.953,
+          "Goao": 0.6153
+        }
+      ]
+    }
+  }
+}

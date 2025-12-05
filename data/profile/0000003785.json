@@ -1,0 +1,217 @@
+{
+  "playerID": "0000003785",
+  "collectedAt": "2025-11-12 08:23:14",
+  "profile": {
+    "playerID": "0000003785",
+    "name": "Gilberto Rotes",
+    "nameFirst": "Gilberto",
+    "nameLast": "Rotes",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "90",
+    "born": "1963-12-10",
+    "debut": "1992-07-24",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003785.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Gilberto Rotes",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Gilberto Rotes",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435563257738432"
+        },
+        "Cdt": "2021-08-02T12:05:55",
+        "Mdt": "2021-08-02T12:05:55",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1992",
+        "Acnt": "0000003785",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "PlateAppearances": 24,
+        "HitCnt": 21,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 0,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 5,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2916,
+        "Slg": 0.2857,
+        "Avg": 0.238,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 5,
+        "FlyOut": 7,
+        "Goao": 0.7142,
+        "Ops": 0.578,
+        "SB": 0.0,
+        "TA": 0.4444,
+        "Ssa": 249.095,
+        "Xbh": 1,
+        "Bbk": 0.4
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Gilberto Rotes",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446861910591430"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1992",
+        "Acnt": "0000003785",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "DefendStationName": "C",
+        "DefendCnt": 27,
+        "PutoutCnt": 25,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 4,
+        "CaughtStealingCnt": 2,
+        "StealCnt": 4,
+        "CSPct": 0.3333,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1992": [
+        {
+          "SId": {
+            "Value": "0M015232292889812873"
+          },
+          "Cdt": "2022-01-15T06:27:08",
+          "Mdt": "2022-01-15T06:27:08",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1992",
+          "KindCode": "A",
+          "HitterAcnt": "0000003785",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 20,
+          "HitCnt": 17,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 4,
+          "GroundOuts": 3,
+          "FlyOuts": 6,
+          "Slg": 0.3529,
+          "Obp": 0.35,
+          "Avg": 0.2941,
+          "Ops": 0.703,
+          "Goao": 0.5
+        },
+        {
+          "SId": {
+            "Value": "0M015232297151306387"
+          },
+          "Cdt": "2022-01-15T06:27:08",
+          "Mdt": "2022-01-15T06:27:08",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1992",
+          "KindCode": "A",
+          "HitterAcnt": "0000003785",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 4,
+          "HitCnt": 4,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 2,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

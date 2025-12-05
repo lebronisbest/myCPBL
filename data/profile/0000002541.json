@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002541",
+  "collectedAt": "2025-11-12 08:15:55",
+  "profile": {
+    "playerID": "0000002541",
+    "name": "Andrew Carter",
+    "nameFirst": "Andrew",
+    "nameLast": "Carter",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "100",
+    "born": "1968-11-09",
+    "debut": "1998-02-22",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Andrew Carter",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Andrew Carter",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449556793384181"
+        },
+        "Cdt": "2021-08-02T12:29:15",
+        "Mdt": "2021-08-02T12:29:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000002541",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 36,
+        "PitchStarting": 8,
+        "PitchCloser": 28,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 77.0,
+        "Whip": 1.597,
+        "Era": 5.259,
+        "PlateAppearances": 351,
+        "PitchCnt": 1414,
+        "HittingCnt": 78,
+        "HomeRunCnt": 6,
+        "BasesONBallsCnt": 45,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 48,
+        "WildPitchCnt": 8,
+        "BalkCnt": 0,
+        "RunCnt": 50,
+        "EarnedRunCnt": 45,
+        "GroundOut": 84,
+        "FlyOut": 93,
+        "Goao": 0.9032,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2644,
+        "Bbk": 1.0,
+        "K9": 5.61,
+        "B9": 5.259,
+        "H9": 9.116
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Andrew Carter",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446284226712314"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002541",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 36,
+        "DefendStationName": "P",
+        "DefendCnt": 20,
+        "PutoutCnt": 5,
+        "AssistCnt": 14,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.95,
+        "TotalYearGames": 36
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1998": [
+          {
+            "SId": {
+              "Value": "0M015184776841592687"
+            },
+            "Cdt": "2022-01-15T05:07:56",
+            "Mdt": "2022-01-15T05:07:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002541",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 260,
+            "PitchCnt": 1072,
+            "StrikeCnt": 636,
+            "BallCnt": 436,
+            "HittingCnt": 60,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 32,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 33,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 64,
+            "FlyOuts": 68,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2727,
+            "Whip": null,
+            "Goao": 0.9411
+          },
+          {
+            "SId": {
+              "Value": "0M015184771113086101"
+            },
+            "Cdt": "2022-01-15T05:07:56",
+            "Mdt": "2022-01-15T05:07:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1998",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002541",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 91,
+            "PitchCnt": 321,
+            "StrikeCnt": 187,
+            "BallCnt": 134,
+            "HittingCnt": 18,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 20,
+            "FlyOuts": 25,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.24,
+            "Whip": null,
+            "Goao": 0.8
+          }
+        ]
+      }
+    }
+  }
+}

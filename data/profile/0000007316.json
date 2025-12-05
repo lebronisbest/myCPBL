@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007316",
+  "collectedAt": "2025-11-12 08:25:34",
+  "profile": {
+    "playerID": "0000007316",
+    "name": "LAI Wei Cheng",
+    "nameFirst": "Wei Cheng",
+    "nameLast": "LAI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "83",
+    "height": "181",
+    "weight": "78",
+    "born": "2006-02-24",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LAI Wei Cheng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0P070532118465771945/83賴威誠2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LAI Wei Cheng",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P270714882864162527"
+        },
+        "Cdt": "2025-09-27T19:51:27",
+        "Mdt": "2025-09-27T19:51:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007316",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 72,
+        "TotalGames": 11,
+        "PitchStarting": 2,
+        "PitchCloser": 9,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 10.0,
+        "Whip": 3.1,
+        "Era": 17.1,
+        "PlateAppearances": 61,
+        "PitchCnt": 250,
+        "HittingCnt": 17,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 8,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 19,
+        "GroundOut": 8,
+        "FlyOut": 13,
+        "Goao": 0.6153,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3777,
+        "Bbk": 1.875,
+        "K9": 7.2,
+        "B9": 12.6,
+        "H9": 15.3
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "LAI Wei Cheng",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P270714881141942924"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007316",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 72,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,87 @@
+{
+  "playerID": "0000000331",
+  "collectedAt": "2025-11-14 09:32:14",
+  "profile": {
+    "playerID": "0000000331",
+    "name": "Manuel Ramirez",
+    "nameFirst": "Manuel",
+    "nameLast": "Ramirez",
+    "position": "DH",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "102",
+    "born": "1972-05-30",
+    "debut": "2013-03-27",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Manuel Ramirez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Manuel Ramirez",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640413485425803"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000331",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 49,
+        "PlateAppearances": 206,
+        "HitCnt": 182,
+        "RunBattedINCnt": 43,
+        "ScoreCnt": 24,
+        "HittingCnt": 64,
+        "OneBaseHitCnt": 43,
+        "TwoBaseHitCnt": 13,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 8,
+        "TotalBases": 101,
+        "StrikeOutCnt": 21,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4223,
+        "Slg": 0.5549,
+        "Avg": 0.3516,
+        "DoublePlayBatCnt": 9,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 42,
+        "FlyOut": 56,
+        "Goao": 0.75,
+        "Ops": 0.977,
+        "SB": 0.0,
+        "TA": 0.9763,
+        "Ssa": 827.648,
+        "Xbh": 21,
+        "Bbk": 1.095
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

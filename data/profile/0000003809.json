@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003809",
+  "collectedAt": "2025-11-14 01:11:38",
+  "profile": {
+    "playerID": "0000003809",
+    "name": "Mark Tranberg",
+    "nameFirst": "Mark",
+    "nameLast": "Tranberg",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "96",
+    "born": "1969-02-28",
+    "debut": "1997-07-23",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Mark Tranberg",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Mark Tranberg",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449446637327565"
+        },
+        "Cdt": "2021-08-02T12:29:04",
+        "Mdt": "2021-08-02T12:29:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003809",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 7,
+        "PitchStarting": 3,
+        "PitchCloser": 4,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 23.0,
+        "Whip": 1.739,
+        "Era": 5.086,
+        "PlateAppearances": 109,
+        "PitchCnt": 361,
+        "HittingCnt": 31,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 9,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 16,
+        "EarnedRunCnt": 13,
+        "GroundOut": 39,
+        "FlyOut": 19,
+        "Goao": 2.0526,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3163,
+        "Bbk": 0.818,
+        "K9": 4.304,
+        "B9": 3.521,
+        "H9": 12.13
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Mark Tranberg",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446298233066706"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003809",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 96,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

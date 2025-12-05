@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000818",
+  "collectedAt": "2025-11-14 09:18:09",
+  "profile": {
+    "playerID": "0000000818",
+    "name": "Emil Kamar",
+    "nameFirst": "Emil",
+    "nameLast": "Kamar",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "94",
+    "born": "1979-09-07",
+    "debut": "2003-08-27",
+    "nationality": "Mexico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Emil Kamar",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Emil Kamar",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449374671139441"
+        },
+        "Cdt": "2021-08-02T12:28:57",
+        "Mdt": "2021-08-02T12:28:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000818",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "PitchStarting": 2,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 14.2,
+        "Whip": 1.84,
+        "Era": 4.909,
+        "PlateAppearances": 70,
+        "PitchCnt": 263,
+        "HittingCnt": 12,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 6,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 8,
+        "GroundOut": 17,
+        "FlyOut": 19,
+        "Goao": 0.8947,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2307,
+        "Bbk": 2.666,
+        "K9": 3.681,
+        "B9": 9.204,
+        "H9": 7.363
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Emil Kamar",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446416178460142"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000818",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

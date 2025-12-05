@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007577",
+  "collectedAt": "2025-11-12 08:25:39",
+  "profile": {
+    "playerID": "0000007577",
+    "name": "LI Sz Te",
+    "nameFirst": "Sz Te",
+    "nameLast": "LI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "016",
+    "height": "176",
+    "weight": "72",
+    "born": "2005-08-19",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LI Sz Te",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "LI Sz Te",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702327690952572"
+        },
+        "Cdt": "2025-09-27T19:30:32",
+        "Mdt": "2025-09-27T19:30:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007577",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 5,
+        "PitchStarting": 2,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 1,
+        "InningPitched": 11.0,
+        "Whip": 1.181,
+        "Era": 1.636,
+        "PlateAppearances": 45,
+        "PitchCnt": 172,
+        "HittingCnt": 8,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 2,
+        "EarnedRunCnt": 2,
+        "GroundOut": 11,
+        "FlyOut": 16,
+        "Goao": 0.6875,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2,
+        "Bbk": 1.0,
+        "K9": 4.09,
+        "B9": 4.09,
+        "H9": 6.545
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "LI Sz Te",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702331599855831"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007577",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 2,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

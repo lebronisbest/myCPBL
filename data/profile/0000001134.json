@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001134",
+  "collectedAt": "2025-11-12 08:34:47",
+  "profile": {
+    "playerID": "0000001134",
+    "name": "HSU Cheng Chi",
+    "nameFirst": "Cheng Chi",
+    "nameLast": "HSU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "176",
+    "weight": "59",
+    "born": "1992-04-20",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

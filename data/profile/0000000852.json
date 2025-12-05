@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000852",
+  "collectedAt": "2025-11-12 08:30:01",
+  "profile": {
+    "playerID": "0000000852",
+    "name": "Brian Langen",
+    "nameFirst": "Brian",
+    "nameLast": "Langen",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "200",
+    "weight": "105",
+    "born": "1978-02-13",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

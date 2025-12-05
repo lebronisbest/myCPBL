@@ -1,0 +1,132 @@
+{
+  "playerID": "0000007559",
+  "collectedAt": "2025-11-14 09:20:28",
+  "profile": {
+    "playerID": "0000007559",
+    "name": "Yohander MENDEZ",
+    "nameFirst": "Yohander",
+    "nameLast": "MENDEZ",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "112",
+    "born": "1995-01-17",
+    "debut": "2025-04-02",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0P127529594097211155/蒙德茲.jpg",
+    "imagePath": "photos\\0000007559.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Yohander MENDEZ",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0P127529594097211155/蒙德茲.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Yohander MENDEZ",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P281549942618081629"
+        },
+        "Cdt": "2025-10-08T15:16:34",
+        "Mdt": "2025-10-08T15:16:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007559",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 22,
+        "PitchStarting": 22,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 10,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 120.2,
+        "Whip": 1.392,
+        "Era": 3.505,
+        "PlateAppearances": 537,
+        "PitchCnt": 2084,
+        "HittingCnt": 118,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 50,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 15,
+        "StrikeOutCnt": 97,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 52,
+        "EarnedRunCnt": 47,
+        "GroundOut": 138,
+        "FlyOut": 119,
+        "Goao": 1.1596,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2532,
+        "Bbk": 0.67,
+        "K9": 7.234,
+        "B9": 3.729,
+        "H9": 8.801
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Yohander MENDEZ",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P281549961813042023"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007559",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 35,
+        "PutoutCnt": 4,
+        "AssistCnt": 31,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000005254",
+  "collectedAt": "2025-11-14 09:19:55",
+  "profile": {
+    "playerID": "0000005254",
+    "name": "Alec Asher",
+    "nameFirst": "Alec",
+    "nameLast": "Asher",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "108",
+    "born": "1991-10-04",
+    "debut": "2019-07-06",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Alec Asher",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Alec Asher",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396576818866160"
+        },
+        "Cdt": "2025-01-03T11:00:57",
+        "Mdt": "2025-01-03T11:00:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2019",
+        "Acnt": "0000005254",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 9,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 6,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 56.2,
+        "Whip": 1.5,
+        "Era": 4.288,
+        "PlateAppearances": 252,
+        "PitchCnt": 920,
+        "HittingCnt": 77,
+        "HomeRunCnt": 6,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 43,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 32,
+        "EarnedRunCnt": 27,
+        "GroundOut": 70,
+        "FlyOut": 47,
+        "Goao": 1.4893,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.329,
+        "Bbk": 0.232,
+        "K9": 6.829,
+        "B9": 1.27,
+        "H9": 12.229
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Alec Asher",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396996299283042"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2019",
+        "Acnt": "0000005254",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 12,
+        "PutoutCnt": 4,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

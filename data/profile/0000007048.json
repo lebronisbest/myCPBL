@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007048",
+  "collectedAt": "2025-11-12 08:25:10",
+  "profile": {
+    "playerID": "0000007048",
+    "name": "Mitchell LAMBSON",
+    "nameFirst": "Mitchell",
+    "nameLast": "LAMBSON",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "53",
+    "height": "185",
+    "weight": "92",
+    "born": "1990-07-20",
+    "debut": "2023-06-29",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Mitchell LAMBSON",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0N177704534290708631/錡龍.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Mitchell LAMBSON",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397409320212592"
+        },
+        "Cdt": "2025-01-03T11:02:20",
+        "Mdt": "2025-01-03T11:02:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000007048",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "PitchStarting": 13,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 73.1,
+        "Whip": 1.186,
+        "Era": 3.19,
+        "PlateAppearances": 304,
+        "PitchCnt": 1111,
+        "HittingCnt": 69,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 44,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 28,
+        "EarnedRunCnt": 26,
+        "GroundOut": 75,
+        "FlyOut": 93,
+        "Goao": 0.8064,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.522,
+        "K9": 5.4,
+        "B9": 2.209,
+        "H9": 8.468
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Mitchell LAMBSON",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397463244119825"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000007048",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 120,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 1,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2023": [
+          {
+            "SId": {
+              "Value": "0P003417719847066630"
+            },
+            "Cdt": "2025-01-03T11:36:11",
+            "Mdt": "2025-01-03T11:36:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007048",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 151,
+            "PitchCnt": 544,
+            "StrikeCnt": 357,
+            "BallCnt": 187,
+            "HittingCnt": 36,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 17,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 38,
+            "FlyOuts": 50,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2608,
+            "Whip": null,
+            "Goao": 0.76
+          },
+          {
+            "SId": {
+              "Value": "0P003417714119541143"
+            },
+            "Cdt": "2025-01-03T11:36:11",
+            "Mdt": "2025-01-03T11:36:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007048",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 153,
+            "PitchCnt": 565,
+            "StrikeCnt": 380,
+            "BallCnt": 185,
+            "HittingCnt": 33,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 27,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 37,
+            "FlyOuts": 43,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2391,
+            "Whip": null,
+            "Goao": 0.8604
+          }
+        ]
+      }
+    }
+  }
+}

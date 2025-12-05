@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001761",
+  "collectedAt": "2025-11-12 08:35:12",
+  "profile": {
+    "playerID": "0000001761",
+    "name": "OU Che Hung",
+    "nameFirst": "Che Hung",
+    "nameLast": "OU",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "166",
+    "weight": "67",
+    "born": "1991-09-29",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

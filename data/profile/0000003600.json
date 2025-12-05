@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003600",
+  "collectedAt": "2025-11-12 08:22:09",
+  "profile": {
+    "playerID": "0000003600",
+    "name": "CHAO Pin Wei",
+    "nameFirst": "Pin Wei",
+    "nameLast": "CHAO",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "76",
+    "born": "1989-09-10",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHAO Pin Wei",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHAO Pin Wei",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640380093456412"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000003600",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 28,
+        "PlateAppearances": 99,
+        "HitCnt": 85,
+        "RunBattedINCnt": 19,
+        "ScoreCnt": 13,
+        "HittingCnt": 29,
+        "OneBaseHitCnt": 21,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 1,
+        "TotalBases": 40,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.4343,
+        "Slg": 0.4705,
+        "Avg": 0.3411,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 23,
+        "FlyOut": 19,
+        "Goao": 1.2105,
+        "Ops": 0.905,
+        "SB": 0.8,
+        "TA": 1.0,
+        "Ssa": 496.176,
+        "Xbh": 8,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHAO Pin Wei",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641027807057658"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000003600",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 30,
+        "DefendStationName": "OF",
+        "DefendCnt": 63,
+        "PutoutCnt": 58,
+        "AssistCnt": 4,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9841,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {}
+}

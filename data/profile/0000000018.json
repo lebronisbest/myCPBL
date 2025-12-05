@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000018",
+  "collectedAt": "2025-11-12 08:29:49",
+  "profile": {
+    "playerID": "0000000018",
+    "name": "LI Yi Pao",
+    "nameFirst": "Yi Pao",
+    "nameLast": "LI",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "171",
+    "weight": "78",
+    "born": "1968-10-10",
+    "debut": "2003-03-09",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000018.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "LI Yi Pao",
+        "PersKindCode": "A",
+        "TeamAbbrName": "AGANS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LI Yi Pao",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214435052893703465"
+        },
+        "Cdt": "2021-08-02T12:05:04",
+        "Mdt": "2021-08-02T12:05:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000018",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 41,
+        "PlateAppearances": 57,
+        "HitCnt": 49,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 1,
+        "HittingCnt": 10,
+        "OneBaseHitCnt": 9,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 11,
+        "StrikeOutCnt": 7,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3035,
+        "Slg": 0.2244,
+        "Avg": 0.204,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 20,
+        "FlyOut": 13,
+        "Goao": 1.5384,
+        "Ops": 0.528,
+        "SB": 0.0,
+        "TA": 0.45,
+        "Ssa": 235.081,
+        "Xbh": 1,
+        "Bbk": 1.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "AGANS",
+        "Engname": "LI Yi Pao",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214446519758145701"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000018",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "OF",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2003": [
+        {
+          "SId": {
+            "Value": "0M015149063586512567"
+          },
+          "Cdt": "2022-01-15T04:08:25",
+          "Mdt": "2022-01-15T04:08:25",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000018",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 50,
+          "HitCnt": 44,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 9,
+          "OneBaseHitCnt": 9,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 9,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 5,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 7,
+          "GroundOuts": 17,
+          "FlyOuts": 11,
+          "Slg": 0.2045,
+          "Obp": 0.3,
+          "Avg": 0.2045,
+          "Ops": 0.505,
+          "Goao": 1.5454
+        },
+        {
+          "SId": {
+            "Value": "0M015149068858006071"
+          },
+          "Cdt": "2022-01-15T04:08:25",
+          "Mdt": "2022-01-15T04:08:25",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2003",
+          "KindCode": "A",
+          "HitterAcnt": "0000000018",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 7,
+          "HitCnt": 5,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 3,
+          "FlyOuts": 2,
+          "Slg": 0.4,
+          "Obp": 0.3333,
+          "Avg": 0.2,
+          "Ops": 0.733,
+          "Goao": 1.5
+        }
+      ]
+    }
+  }
+}

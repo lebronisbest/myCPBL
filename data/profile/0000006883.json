@@ -1,0 +1,131 @@
+{
+  "playerID": "0000006883",
+  "collectedAt": "2025-11-14 01:12:16",
+  "profile": {
+    "playerID": "0000006883",
+    "name": "HSU Yuan Tai",
+    "nameFirst": "Yuan Tai",
+    "nameLast": "HSU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "80",
+    "born": "2002-01-23",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "HSU Yuan Tai",
+        "PersKindCode": "D",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0M270555369600945544/55許元泰2024.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HSU Yuan Tai",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397019275568468"
+        },
+        "Cdt": "2025-01-03T11:01:41",
+        "Mdt": "2025-01-03T11:01:41",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000006883",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 79,
+        "TotalGames": 14,
+        "PitchStarting": 7,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 39.1,
+        "Whip": 1.5,
+        "Era": 4.805,
+        "PlateAppearances": 169,
+        "PitchCnt": 650,
+        "HittingCnt": 34,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 18,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 21,
+        "GroundOut": 50,
+        "FlyOut": 39,
+        "Goao": 1.282,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 4,
+        "PK": 0.0,
+        "Avg": 0.2537,
+        "Bbk": 1.555,
+        "K9": 4.118,
+        "B9": 5.72,
+        "H9": 7.779
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "HSU Yuan Tai",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397964767984147"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000006883",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 79,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 2,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

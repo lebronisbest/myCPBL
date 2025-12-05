@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003260",
+  "collectedAt": "2025-11-14 01:11:07",
+  "profile": {
+    "playerID": "0000003260",
+    "name": "CHANG Kai Yen",
+    "nameFirst": "Kai Yen",
+    "nameLast": "CHANG",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "187",
+    "weight": "85",
+    "born": "1989-05-27",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHANG Kai Yen",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHANG Kai Yen",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640448177485720"
+        },
+        "Cdt": "2024-11-20T17:47:24",
+        "Mdt": "2024-11-20T17:47:24",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003260",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 32,
+        "PlateAppearances": 110,
+        "HitCnt": 95,
+        "RunBattedINCnt": 18,
+        "ScoreCnt": 15,
+        "HittingCnt": 26,
+        "OneBaseHitCnt": 18,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 3,
+        "TotalBases": 41,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.3454,
+        "Slg": 0.4315,
+        "Avg": 0.2736,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 24,
+        "FlyOut": 34,
+        "Goao": 0.7058,
+        "Ops": 0.777,
+        "SB": 0.8,
+        "TA": 0.8169,
+        "Ssa": 464.684,
+        "Xbh": 8,
+        "Bbk": 0.857
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "CHANG Kai Yen",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640995124926340"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003260",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 23,
+        "DefendStationName": "OF",
+        "DefendCnt": 35,
+        "PutoutCnt": 33,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

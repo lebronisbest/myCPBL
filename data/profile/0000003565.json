@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003565",
+  "collectedAt": "2025-11-12 08:22:01",
+  "profile": {
+    "playerID": "0000003565",
+    "name": "LIN Shih Cheng",
+    "nameFirst": "Shih Cheng",
+    "nameLast": "LIN",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "90",
+    "born": "1985-11-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIN Shih Cheng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIN Shih Cheng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640385914506922"
+        },
+        "Cdt": "2024-11-20T17:47:17",
+        "Mdt": "2024-11-20T17:47:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003565",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 39,
+        "PlateAppearances": 137,
+        "HitCnt": 111,
+        "RunBattedINCnt": 18,
+        "ScoreCnt": 26,
+        "HittingCnt": 37,
+        "OneBaseHitCnt": 23,
+        "TwoBaseHitCnt": 10,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 3,
+        "TotalBases": 58,
+        "StrikeOutCnt": 13,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4485,
+        "Slg": 0.5225,
+        "Avg": 0.3333,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 31,
+        "FlyOut": 32,
+        "Goao": 0.9687,
+        "Ops": 0.972,
+        "SB": 0.0,
+        "TA": 1.0779,
+        "Ssa": 541.333,
+        "Xbh": 14,
+        "Bbk": 1.846
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LIN Shih Cheng",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641057847818468"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003565",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 19,
+        "DefendStationName": "OF",
+        "DefendCnt": 26,
+        "PutoutCnt": 21,
+        "AssistCnt": 1,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8461,
+        "TotalYearGames": 19
+      }
+    ]
+  },
+  "splits": {}
+}

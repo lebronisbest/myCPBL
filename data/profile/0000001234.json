@@ -1,0 +1,123 @@
+{
+  "playerID": "0000001234",
+  "collectedAt": "2025-11-14 01:10:27",
+  "profile": {
+    "playerID": "0000001234",
+    "name": "LIN Yu Fan",
+    "nameFirst": "Yu Fan",
+    "nameLast": "LIN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "171",
+    "weight": "71",
+    "born": "1991-03-19",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIN Yu Fan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIN Yu Fan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640417979536399"
+        },
+        "Cdt": "2024-11-20T17:47:21",
+        "Mdt": "2024-11-20T17:47:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000001234",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 8,
+        "PlateAppearances": 13,
+        "HitCnt": 11,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 2,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.0833,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 5,
+        "Goao": 1.0,
+        "Ops": 0.083,
+        "SB": 1.0,
+        "TA": 0.1666,
+        "Ssa": 5.0,
+        "Xbh": 0,
+        "Bbk": 0.5
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LIN Yu Fan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641006038687151"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000001234",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 60,
+        "TotalGames": 6,
+        "DefendStationName": "2B",
+        "DefendCnt": 18,
+        "PutoutCnt": 9,
+        "AssistCnt": 7,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003861",
+  "collectedAt": "2025-11-12 08:43:58",
+  "profile": {
+    "playerID": "0000003861",
+    "name": "HAN Sheng Cheng",
+    "nameFirst": "Sheng Cheng",
+    "nameLast": "HAN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "85",
+    "born": "1965-08-09",
+    "debut": "1997-02-25",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "HAN Sheng Cheng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782178581878505/S0000003861.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HAN Sheng Cheng",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449514821933071"
+        },
+        "Cdt": "2021-08-02T12:29:10",
+        "Mdt": "2021-08-02T12:29:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003861",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "PitchStarting": 1,
+        "PitchCloser": 17,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 19.1,
+        "Whip": 1.862,
+        "Era": 6.982,
+        "PlateAppearances": 94,
+        "PitchCnt": 360,
+        "HittingCnt": 18,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 18,
+        "EarnedRunCnt": 15,
+        "GroundOut": 21,
+        "FlyOut": 27,
+        "Goao": 0.7777,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2465,
+        "Bbk": 2.111,
+        "K9": 4.189,
+        "B9": 8.379,
+        "H9": 8.379
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "HAN Sheng Cheng",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214445948134760043"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003861",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.5,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015200581817970881"
+            },
+            "Cdt": "2022-01-15T05:34:18",
+            "Mdt": "2022-01-15T05:34:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003861",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 66,
+            "PitchCnt": 263,
+            "StrikeCnt": 136,
+            "BallCnt": 127,
+            "HittingCnt": 13,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 15,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 6,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 16,
+            "FlyOuts": 15,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2653,
+            "Whip": null,
+            "Goao": 1.0666
+          },
+          {
+            "SId": {
+              "Value": "0M015200587189455395"
+            },
+            "Cdt": "2022-01-15T05:34:18",
+            "Mdt": "2022-01-15T05:34:18",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003861",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 28,
+            "PitchCnt": 93,
+            "StrikeCnt": 52,
+            "BallCnt": 41,
+            "HittingCnt": 5,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2083,
+            "Whip": null,
+            "Goao": 0.4166
+          }
+        ]
+      }
+    }
+  }
+}

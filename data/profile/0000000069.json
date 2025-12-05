@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000069",
+  "collectedAt": "2025-11-12 08:29:52",
+  "profile": {
+    "playerID": "0000000069",
+    "name": "Yusuke Arakawa",
+    "nameFirst": "Yusuke",
+    "nameLast": "Arakawa",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "47",
+    "height": "177",
+    "weight": "77",
+    "born": "1978-03-26",
+    "debut": "",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Yusuke Arakawa",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Yusuke Arakawa",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640295843911155"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000069",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 6,
+        "PitchStarting": 5,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 26.2,
+        "Whip": 1.875,
+        "Era": 7.087,
+        "PlateAppearances": 124,
+        "PitchCnt": 382,
+        "HittingCnt": 40,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 24,
+        "EarnedRunCnt": 21,
+        "GroundOut": 33,
+        "FlyOut": 29,
+        "Goao": 1.1379,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3539,
+        "Bbk": 0.833,
+        "K9": 4.049,
+        "B9": 3.375,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "Yusuke Arakawa",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640991613540408"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000069",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 5,
+        "PutoutCnt": 2,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

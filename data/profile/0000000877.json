@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000877",
+  "collectedAt": "2025-11-12 08:34:34",
+  "profile": {
+    "playerID": "0000000877",
+    "name": "Pat Ahearne",
+    "nameFirst": "Pat",
+    "nameLast": "Ahearne",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "29",
+    "height": "191",
+    "weight": "89",
+    "born": "1969-12-10",
+    "debut": "2007-06-25",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Pat Ahearne",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Pat Ahearne",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640451318205604"
+        },
+        "Cdt": "2024-11-20T17:47:25",
+        "Mdt": "2024-11-20T17:47:25",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000877",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "PitchStarting": 9,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 53.0,
+        "Whip": 1.49,
+        "Era": 4.415,
+        "PlateAppearances": 232,
+        "PitchCnt": 781,
+        "HittingCnt": 65,
+        "HomeRunCnt": 6,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 25,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 32,
+        "EarnedRunCnt": 26,
+        "GroundOut": 95,
+        "FlyOut": 31,
+        "Goao": 3.0645,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3066,
+        "Bbk": 0.64,
+        "K9": 4.245,
+        "B9": 2.377,
+        "H9": 11.037
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Pat Ahearne",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640863722779783"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000877",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 17,
+        "PutoutCnt": 8,
+        "AssistCnt": 9,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2007": [
+          {
+            "SId": {
+              "Value": "0O325764875111341048"
+            },
+            "Cdt": "2024-11-20T21:14:47",
+            "Mdt": "2024-11-20T21:14:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000877",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 175,
+            "PitchCnt": 580,
+            "StrikeCnt": 387,
+            "BallCnt": 193,
+            "HittingCnt": 48,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 20,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 69,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3057,
+            "Whip": null,
+            "Goao": 3.0
+          },
+          {
+            "SId": {
+              "Value": "0O325764870483835552"
+            },
+            "Cdt": "2024-11-20T21:14:47",
+            "Mdt": "2024-11-20T21:14:47",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000877",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 57,
+            "PitchCnt": 198,
+            "StrikeCnt": 133,
+            "BallCnt": 65,
+            "HittingCnt": 17,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 26,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.309,
+            "Whip": null,
+            "Goao": 3.25
+          }
+        ]
+      }
+    }
+  }
+}

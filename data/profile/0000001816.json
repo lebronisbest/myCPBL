@@ -1,0 +1,311 @@
+{
+  "playerID": "0000001816",
+  "collectedAt": "2025-11-12 08:35:11",
+  "profile": {
+    "playerID": "0000001816",
+    "name": "LIN Chih Yang",
+    "nameFirst": "Chih Yang",
+    "nameLast": "LIN",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "89",
+    "height": "176",
+    "weight": "78",
+    "born": "1994-07-21",
+    "debut": "2018-10-05",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782022093733764/S0000001816.jpg",
+    "imagePath": "photos\\0000001816.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "LIN Chih Yang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0L087782022093733764/S0000001816.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIN Chih Yang",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396505515513197"
+        },
+        "Cdt": "2025-01-03T11:00:49",
+        "Mdt": "2025-01-03T11:00:49",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2018",
+        "Acnt": "0000001816",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "PlateAppearances": 5,
+        "HitCnt": 5,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 2,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 2,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4,
+        "Slg": 0.4,
+        "Avg": 0.4,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.8,
+        "SB": 0.0,
+        "TA": 0.6666,
+        "Ssa": 407.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      },
+      {
+        "Name": "LIN Chih Yang",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0L087782022093733764/S0000001816.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIN Chih Yang",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003396648352708829"
+        },
+        "Cdt": "2025-01-03T11:01:04",
+        "Mdt": "2025-01-03T11:01:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2019",
+        "Acnt": "0000001816",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "PlateAppearances": 1,
+        "HitCnt": 1,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 1,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "LIN Chih Yang",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397433010703091"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2018",
+        "Acnt": "0000001816",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "DefendStationName": "C",
+        "DefendCnt": 9,
+        "PutoutCnt": 8,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      },
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "LIN Chih Yang",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397858151997778"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2019",
+        "Acnt": "0000001816",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 1,
+        "DefendStationName": "C",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2018": [
+        {
+          "SId": {
+            "Value": "0P003480951819802250"
+          },
+          "Cdt": "2025-01-03T13:21:35",
+          "Mdt": "2025-01-03T13:21:35",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2018",
+          "KindCode": "A",
+          "HitterAcnt": "0000001816",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 5,
+          "HitCnt": 5,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 3,
+          "FlyOuts": 0,
+          "Slg": 0.4,
+          "Obp": 0.4,
+          "Avg": 0.4,
+          "Ops": 0.8,
+          "Goao": 0.0
+        }
+      ],
+      "2019": [
+        {
+          "SId": {
+            "Value": "0P003471801134351381"
+          },
+          "Cdt": "2025-01-03T13:06:20",
+          "Mdt": "2025-01-03T13:06:20",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2019",
+          "KindCode": "A",
+          "HitterAcnt": "0000001816",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

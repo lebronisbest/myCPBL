@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003259",
+  "collectedAt": "2025-11-12 08:20:54",
+  "profile": {
+    "playerID": "0000003259",
+    "name": "FANG Nan Yao",
+    "nameFirst": "Nan Yao",
+    "nameLast": "FANG",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "23",
+    "height": "172",
+    "weight": "76",
+    "born": "1987-01-12",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

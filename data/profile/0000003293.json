@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003293",
+  "collectedAt": "2025-11-12 08:21:00",
+  "profile": {
+    "playerID": "0000003293",
+    "name": "YANG Hsien Hsien",
+    "nameFirst": "Hsien Hsien",
+    "nameLast": "YANG",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "67",
+    "height": "170",
+    "weight": "70",
+    "born": "1987-08-09",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003647",
+  "collectedAt": "2025-11-12 08:22:22",
+  "profile": {
+    "playerID": "0000003647",
+    "name": "CHENG An Chia",
+    "nameFirst": "An Chia",
+    "nameLast": "CHENG",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1994-09-23",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

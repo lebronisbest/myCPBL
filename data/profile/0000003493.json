@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003493",
+  "collectedAt": "2025-11-12 08:21:41",
+  "profile": {
+    "playerID": "0000003493",
+    "name": "CHO Wei Chen",
+    "nameFirst": "Wei Chen",
+    "nameLast": "CHO",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "73",
+    "born": "1988-04-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

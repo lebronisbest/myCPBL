@@ -1,0 +1,249 @@
+{
+  "playerID": "0000003888",
+  "collectedAt": "2025-11-12 08:23:40",
+  "profile": {
+    "playerID": "0000003888",
+    "name": "Fausto Cruz",
+    "nameFirst": "Fausto",
+    "nameLast": "Cruz",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "170",
+    "weight": "64",
+    "born": "1972-05-01",
+    "debut": "1999-04-03",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782187577464017/S0000003888.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Fausto Cruz",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782187577464017/S0000003888.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Fausto Cruz",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214435059713480493"
+        },
+        "Cdt": "2021-08-02T12:05:04",
+        "Mdt": "2021-08-02T12:05:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003888",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 91,
+        "TotalGames": 13,
+        "PlateAppearances": 35,
+        "HitCnt": 35,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 5,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 5,
+        "StrikeOutCnt": 6,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1428,
+        "Slg": 0.1428,
+        "Avg": 0.1428,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 12,
+        "FlyOut": 12,
+        "Goao": 1.0,
+        "Ops": 0.286,
+        "SB": 0.0,
+        "TA": 0.1612,
+        "Ssa": 147.857,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Fausto Cruz",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446961467765290"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003888",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 91,
+        "TotalGames": 9,
+        "DefendStationName": "3B",
+        "DefendCnt": 19,
+        "PutoutCnt": 5,
+        "AssistCnt": 13,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9473,
+        "TotalYearGames": 12
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Fausto Cruz",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446234409507914"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003888",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 91,
+        "TotalGames": 3,
+        "DefendStationName": "1B",
+        "DefendCnt": 7,
+        "PutoutCnt": 7,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015175222407062634"
+          },
+          "Cdt": "2022-01-15T04:52:02",
+          "Mdt": "2022-01-15T04:52:02",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003888",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 31,
+          "HitCnt": 31,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 3,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 11,
+          "FlyOuts": 11,
+          "Slg": 0.0967,
+          "Obp": 0.0967,
+          "Avg": 0.0967,
+          "Ops": 0.194,
+          "Goao": 1.0
+        },
+        {
+          "SId": {
+            "Value": "0M015175227779557148"
+          },
+          "Cdt": "2022-01-15T04:52:02",
+          "Mdt": "2022-01-15T04:52:02",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000003888",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 4,
+          "HitCnt": 4,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 1,
+          "FlyOuts": 1,
+          "Slg": 0.5,
+          "Obp": 0.5,
+          "Avg": 0.5,
+          "Ops": 1.0,
+          "Goao": 1.0
+        }
+      ]
+    }
+  }
+}

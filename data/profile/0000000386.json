@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000386",
+  "collectedAt": "2025-11-12 08:32:40",
+  "profile": {
+    "playerID": "0000000386",
+    "name": "TSAI Hsu Feng",
+    "nameFirst": "Hsu Feng",
+    "nameLast": "TSAI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "170",
+    "weight": "82",
+    "born": "1950-09-01",
+    "debut": "1993-04-01",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "TSAI Hsu Feng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "TSAI Hsu Feng",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214449636569776641"
+        },
+        "Cdt": "2021-08-02T12:29:22",
+        "Mdt": "2021-08-02T12:29:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000386",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "PitchStarting": 1,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 20.0,
+        "Whip": 1.7,
+        "Era": 4.95,
+        "PlateAppearances": 93,
+        "PitchCnt": 361,
+        "HittingCnt": 24,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 14,
+        "EarnedRunCnt": 11,
+        "GroundOut": 36,
+        "FlyOut": 18,
+        "Goao": 2.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2926,
+        "Bbk": 2.75,
+        "K9": 1.8,
+        "B9": 4.5,
+        "H9": 10.8
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "TSAI Hsu Feng",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446353865065210"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000386",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1993": [
+          {
+            "SId": {
+              "Value": "0M015228463232813460"
+            },
+            "Cdt": "2022-01-15T06:20:45",
+            "Mdt": "2022-01-15T06:20:45",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000386",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 72,
+            "PitchCnt": 268,
+            "StrikeCnt": 157,
+            "BallCnt": 111,
+            "HittingCnt": 20,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 28,
+            "FlyOuts": 16,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2985,
+            "Whip": null,
+            "Goao": 1.75
+          },
+          {
+            "SId": {
+              "Value": "0M015228468504307974"
+            },
+            "Cdt": "2022-01-15T06:20:45",
+            "Mdt": "2022-01-15T06:20:45",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000386",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 21,
+            "PitchCnt": 90,
+            "StrikeCnt": 50,
+            "BallCnt": 40,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 8,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2666,
+            "Whip": null,
+            "Goao": 4.0
+          }
+        ]
+      }
+    }
+  }
+}

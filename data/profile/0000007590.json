@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007590",
+  "collectedAt": "2025-11-12 08:25:41",
+  "profile": {
+    "playerID": "0000007590",
+    "name": "Dinelson LAMET",
+    "nameFirst": "Dinelson",
+    "nameLast": "LAMET",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "45",
+    "height": "190",
+    "weight": "102",
+    "born": "1992-07-18",
+    "debut": "2025-08-24",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Dinelson LAMET",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Dinelson LAMET",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549930919662445"
+        },
+        "Cdt": "2025-10-08T15:16:33",
+        "Mdt": "2025-10-08T15:16:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007590",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 6,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.1,
+        "Whip": 1.339,
+        "Era": 4.194,
+        "PlateAppearances": 149,
+        "PitchCnt": 566,
+        "HittingCnt": 32,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 17,
+        "EarnedRunCnt": 16,
+        "GroundOut": 29,
+        "FlyOut": 44,
+        "Goao": 0.659,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.248,
+        "Bbk": 0.571,
+        "K9": 7.339,
+        "B9": 3.669,
+        "H9": 8.388
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "Dinelson LAMET",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549961937257461"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007590",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 4,
+        "PutoutCnt": 0,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2025": [
+          {
+            "SId": {
+              "Value": "0P281555611062787142"
+            },
+            "Cdt": "2025-10-08T15:26:01",
+            "Mdt": "2025-10-08T15:26:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2025",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007590",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 70,
+            "PitchCnt": 264,
+            "StrikeCnt": 167,
+            "BallCnt": 97,
+            "HittingCnt": 13,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 13,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2096,
+            "Whip": null,
+            "Goao": 0.5652
+          },
+          {
+            "SId": {
+              "Value": "0P281555616334272655"
+            },
+            "Cdt": "2025-10-08T15:26:01",
+            "Mdt": "2025-10-08T15:26:01",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2025",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007590",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 79,
+            "PitchCnt": 302,
+            "StrikeCnt": 191,
+            "BallCnt": 111,
+            "HittingCnt": 19,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 10,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 13,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 16,
+            "FlyOuts": 21,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2835,
+            "Whip": null,
+            "Goao": 0.7619
+          }
+        ]
+      }
+    }
+  }
+}

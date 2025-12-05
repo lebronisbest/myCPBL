@@ -1,0 +1,25 @@
+{
+  "playerID": "0000002554",
+  "collectedAt": "2025-11-12 08:15:59",
+  "profile": {
+    "playerID": "0000002554",
+    "name": "Willie Smith",
+    "nameFirst": "Willie",
+    "nameLast": "Smith",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "198",
+    "weight": "120",
+    "born": "1967-08-27",
+    "debut": "1998-09-19",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002709",
+  "collectedAt": "2025-11-12 08:16:40",
+  "profile": {
+    "playerID": "0000002709",
+    "name": "Alfredo Figaro",
+    "nameFirst": "Alfredo",
+    "nameLast": "Figaro",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "84",
+    "born": "1984-07-07",
+    "debut": "2017-03-26",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Alfredo Figaro",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782080511364088/S0000002709.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Alfredo Figaro",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640450796554338"
+        },
+        "Cdt": "2024-11-20T17:47:25",
+        "Mdt": "2024-11-20T17:47:25",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2017",
+        "Acnt": "0000002709",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 27,
+        "PitchStarting": 22,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 9,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 128.2,
+        "Whip": 1.647,
+        "Era": 6.295,
+        "PlateAppearances": 596,
+        "PitchCnt": 2325,
+        "HittingCnt": 166,
+        "HomeRunCnt": 19,
+        "BasesONBallsCnt": 46,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 109,
+        "WildPitchCnt": 12,
+        "BalkCnt": 0,
+        "RunCnt": 102,
+        "EarnedRunCnt": 90,
+        "GroundOut": 152,
+        "FlyOut": 116,
+        "Goao": 1.3103,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 7,
+        "PK": 0.0,
+        "Avg": 0.312,
+        "Bbk": 0.477,
+        "K9": 7.624,
+        "B9": 3.217,
+        "H9": 11.611
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Alfredo Figaro",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641274640918126"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2017",
+        "Acnt": "0000002709",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 27,
+        "DefendStationName": "P",
+        "DefendCnt": 35,
+        "PutoutCnt": 13,
+        "AssistCnt": 21,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9714,
+        "TotalYearGames": 27
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2017": [
+          {
+            "SId": {
+              "Value": "0O325705868396800939"
+            },
+            "Cdt": "2024-11-20T19:36:25",
+            "Mdt": "2024-11-20T19:36:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2017",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002709",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 302,
+            "PitchCnt": 1181,
+            "StrikeCnt": 773,
+            "BallCnt": 408,
+            "HittingCnt": 76,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 5,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 5,
+            "StrikeOutCnt": 65,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 79,
+            "FlyOuts": 63,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2763,
+            "Whip": null,
+            "Goao": 1.2539
+          },
+          {
+            "SId": {
+              "Value": "0O325705864668395452"
+            },
+            "Cdt": "2024-11-20T19:36:25",
+            "Mdt": "2024-11-20T19:36:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2017",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002709",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 294,
+            "PitchCnt": 1141,
+            "StrikeCnt": 689,
+            "BallCnt": 452,
+            "HittingCnt": 90,
+            "HomeRunCnt": 13,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 32,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 44,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 73,
+            "FlyOuts": 53,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3501,
+            "Whip": null,
+            "Goao": 1.3773
+          }
+        ]
+      }
+    }
+  }
+}

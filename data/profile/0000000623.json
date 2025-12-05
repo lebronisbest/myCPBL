@@ -1,0 +1,216 @@
+{
+  "playerID": "0000000623",
+  "collectedAt": "2025-11-12 08:33:37",
+  "profile": {
+    "playerID": "0000000623",
+    "name": "CHEN Ku Yuan",
+    "nameFirst": "Ku Yuan",
+    "nameLast": "CHEN",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "175",
+    "weight": "85",
+    "born": "1975-09-24",
+    "debut": "1998-03-09",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "CHEN Ku Yuan",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781960322246991/S0000000623.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Ku Yuan",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214434896664869604"
+        },
+        "Cdt": "2021-08-02T12:04:49",
+        "Mdt": "2021-08-02T12:04:49",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000623",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 25,
+        "PlateAppearances": 27,
+        "HitCnt": 24,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 3,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 6,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2592,
+        "Slg": 0.25,
+        "Avg": 0.1666,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 4,
+        "FlyOut": 7,
+        "Goao": 0.5714,
+        "Ops": 0.509,
+        "SB": 0.0,
+        "TA": 0.4285,
+        "Ssa": 172.666,
+        "Xbh": 1,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "CHEN Ku Yuan",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446542584693630"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000623",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 105,
+        "TotalGames": 8,
+        "DefendStationName": "OF",
+        "DefendCnt": 6,
+        "PutoutCnt": 4,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015183489118240645"
+          },
+          "Cdt": "2022-01-15T05:05:48",
+          "Mdt": "2022-01-15T05:05:48",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000000623",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 25,
+          "HitCnt": 22,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 0,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 4,
+          "FlyOuts": 6,
+          "Slg": 0.2727,
+          "Obp": 0.28,
+          "Avg": 0.1818,
+          "Ops": 0.553,
+          "Goao": 0.6666
+        },
+        {
+          "SId": {
+            "Value": "0M015183484480624159"
+          },
+          "Cdt": "2022-01-15T05:05:48",
+          "Mdt": "2022-01-15T05:05:48",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000000623",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 2,
+          "HitCnt": 2,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 0,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.0,
+          "Avg": 0.0,
+          "Ops": 0.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

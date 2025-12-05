@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000514",
+  "collectedAt": "2025-11-12 08:33:10",
+  "profile": {
+    "playerID": "0000000514",
+    "name": "Michael Guiffuyle",
+    "nameFirst": "Michael",
+    "nameLast": "Guiffuyle",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "85",
+    "born": "1968-04-29",
+    "debut": "1997-03-27",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Michael Guiffuyle",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Michael Guiffuyle",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449509384914900"
+        },
+        "Cdt": "2021-08-02T12:29:10",
+        "Mdt": "2021-08-02T12:29:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000514",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 8,
+        "PitchStarting": 2,
+        "PitchCloser": 6,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 18.1,
+        "Whip": 2.4,
+        "Era": 9.327,
+        "PlateAppearances": 99,
+        "PitchCnt": 390,
+        "HittingCnt": 29,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 22,
+        "EarnedRunCnt": 19,
+        "GroundOut": 20,
+        "FlyOut": 23,
+        "Goao": 0.8695,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.367,
+        "Bbk": 1.25,
+        "K9": 5.89,
+        "B9": 7.363,
+        "H9": 14.236
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Michael Guiffuyle",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446103091207395"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000514",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015192277254743956"
+            },
+            "Cdt": "2022-01-15T05:20:27",
+            "Mdt": "2022-01-15T05:20:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000514",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 72,
+            "PitchCnt": 284,
+            "StrikeCnt": 158,
+            "BallCnt": 126,
+            "HittingCnt": 18,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 18,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3333,
+            "Whip": null,
+            "Goao": 0.7777
+          },
+          {
+            "SId": {
+              "Value": "0M015192272526237460"
+            },
+            "Cdt": "2022-01-15T05:20:27",
+            "Mdt": "2022-01-15T05:20:27",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000514",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 27,
+            "PitchCnt": 106,
+            "StrikeCnt": 67,
+            "BallCnt": 39,
+            "HittingCnt": 11,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.44,
+            "Whip": null,
+            "Goao": 1.2
+          }
+        ]
+      }
+    }
+  }
+}

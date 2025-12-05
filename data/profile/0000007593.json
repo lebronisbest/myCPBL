@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007593",
+  "collectedAt": "2025-11-12 08:25:41",
+  "profile": {
+    "playerID": "0000007593",
+    "name": "SHIH Tzu Lin",
+    "nameFirst": "Tzu Lin",
+    "nameLast": "SHIH",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "24",
+    "height": "186",
+    "weight": "85",
+    "born": "2005-01-08",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "SHIH Tzu Lin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "SHIH Tzu Lin",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702328878700526"
+        },
+        "Cdt": "2025-09-27T19:30:32",
+        "Mdt": "2025-09-27T19:30:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007593",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.0,
+        "Whip": 1.0,
+        "Era": 0.0,
+        "PlateAppearances": 8,
+        "PitchCnt": 30,
+        "HittingCnt": 1,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 0,
+        "EarnedRunCnt": 0,
+        "GroundOut": 3,
+        "FlyOut": 2,
+        "Goao": 1.5,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.1666,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 4.5,
+        "H9": 4.5
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "SHIH Tzu Lin",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P270702330763399389"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007593",
+        "KindCode": "D",
+        "TeamNo": "AEO022",
+        "TotalTeamGames": 59,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

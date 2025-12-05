@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007311",
+  "collectedAt": "2025-11-12 08:25:33",
+  "profile": {
+    "playerID": "0000007311",
+    "name": "WU Cheng Hen",
+    "nameFirst": "Cheng Hen",
+    "nameLast": "WU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "128",
+    "height": "186",
+    "weight": "84",
+    "born": "2004-09-07",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "WU Cheng Hen",
+        "PersKindCode": "D",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0P065488354402614270/128吳承翰2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "WU Cheng Hen",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P270702324975760583"
+        },
+        "Cdt": "2025-09-27T19:30:32",
+        "Mdt": "2025-09-27T19:30:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007311",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 74,
+        "TotalGames": 17,
+        "PitchStarting": 0,
+        "PitchCloser": 17,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 5,
+        "InningPitched": 15.1,
+        "Whip": 1.304,
+        "Era": 2.347,
+        "PlateAppearances": 61,
+        "PitchCnt": 251,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 4,
+        "GroundOut": 13,
+        "FlyOut": 13,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.204,
+        "Bbk": 0.785,
+        "K9": 8.217,
+        "B9": 5.869,
+        "H9": 5.869
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "WU Cheng Hen",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P270702331424320374"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007311",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 74,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 1,
+        "AssistCnt": 5,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.6666,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {}
+}

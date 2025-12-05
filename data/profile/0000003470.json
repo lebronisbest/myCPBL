@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003470",
+  "collectedAt": "2025-11-14 01:11:20",
+  "profile": {
+    "playerID": "0000003470",
+    "name": "YEN Pao Lo",
+    "nameFirst": "Pao Lo",
+    "nameLast": "YEN",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "168",
+    "weight": "75",
+    "born": "1988-01-11",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YEN Pao Lo",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YEN Pao Lo",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640412634697364"
+        },
+        "Cdt": "2024-11-20T17:47:20",
+        "Mdt": "2024-11-20T17:47:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003470",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 41,
+        "PlateAppearances": 105,
+        "HitCnt": 98,
+        "RunBattedINCnt": 12,
+        "ScoreCnt": 19,
+        "HittingCnt": 27,
+        "OneBaseHitCnt": 18,
+        "TwoBaseHitCnt": 7,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 0,
+        "TotalBases": 38,
+        "StrikeOutCnt": 21,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.3238,
+        "Slg": 0.3877,
+        "Avg": 0.2755,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 2,
+        "GroundOut": 24,
+        "FlyOut": 26,
+        "Goao": 0.923,
+        "Ops": 0.712,
+        "SB": 0.5,
+        "TA": 0.6266,
+        "Ssa": 373.51,
+        "Xbh": 9,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "YEN Pao Lo",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641396003495902"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003470",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 35,
+        "DefendStationName": "OF",
+        "DefendCnt": 33,
+        "PutoutCnt": 28,
+        "AssistCnt": 3,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9393,
+        "TotalYearGames": 34
+      }
+    ]
+  },
+  "splits": {}
+}

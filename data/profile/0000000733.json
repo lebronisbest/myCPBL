@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000733",
+  "collectedAt": "2025-11-12 08:34:01",
+  "profile": {
+    "playerID": "0000000733",
+    "name": "Ricardo Gomez",
+    "nameFirst": "Ricardo",
+    "nameLast": "Gomez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "45",
+    "height": "190",
+    "weight": "92",
+    "born": "1978-06-14",
+    "debut": "2011-08-21",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Ricardo Gomez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Ricardo Gomez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640287315910788"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000000733",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "PitchStarting": 6,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 43.0,
+        "Whip": 1.232,
+        "Era": 4.604,
+        "PlateAppearances": 182,
+        "PitchCnt": 676,
+        "HittingCnt": 46,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 34,
+        "WildPitchCnt": 0,
+        "BalkCnt": 1,
+        "RunCnt": 23,
+        "EarnedRunCnt": 22,
+        "GroundOut": 42,
+        "FlyOut": 50,
+        "Goao": 0.84,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2771,
+        "Bbk": 0.294,
+        "K9": 7.116,
+        "B9": 1.465,
+        "H9": 9.627
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Ricardo Gomez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641172136369422"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000000733",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 1,
+        "AssistCnt": 6,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2011": [
+          {
+            "SId": {
+              "Value": "0O325741551712659114"
+            },
+            "Cdt": "2024-11-20T20:35:55",
+            "Mdt": "2024-11-20T20:35:55",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2011",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000733",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 97,
+            "PitchCnt": 358,
+            "StrikeCnt": 236,
+            "BallCnt": 122,
+            "HittingCnt": 25,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 21,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 21,
+            "FlyOuts": 27,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2717,
+            "Whip": null,
+            "Goao": 0.7777
+          },
+          {
+            "SId": {
+              "Value": "0O325741557085133627"
+            },
+            "Cdt": "2024-11-20T20:35:55",
+            "Mdt": "2024-11-20T20:35:55",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2011",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000733",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 85,
+            "PitchCnt": 314,
+            "StrikeCnt": 208,
+            "BallCnt": 106,
+            "HittingCnt": 21,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 13,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 21,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2837,
+            "Whip": null,
+            "Goao": 0.913
+          }
+        ]
+      }
+    }
+  }
+}

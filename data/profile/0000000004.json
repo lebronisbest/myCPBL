@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000004",
+  "collectedAt": "2025-11-12 08:11:34",
+  "profile": {
+    "playerID": "0000000004",
+    "name": "YEH Hsien Wen",
+    "nameFirst": "Hsien Wen",
+    "nameLast": "YEH",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "179",
+    "weight": "80",
+    "born": "1974-04-08",
+    "debut": "2003-03-09",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "YEH Hsien Wen",
+        "PersKindCode": "A",
+        "TeamAbbrName": "AGANS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "YEH Hsien Wen",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214449674046438990"
+        },
+        "Cdt": "2021-08-02T12:29:26",
+        "Mdt": "2021-08-02T12:29:26",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000004",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 28,
+        "PitchStarting": 1,
+        "PitchCloser": 27,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 43.1,
+        "Whip": 2.238,
+        "Era": 7.684,
+        "PlateAppearances": 221,
+        "PitchCnt": 774,
+        "HittingCnt": 75,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 41,
+        "EarnedRunCnt": 37,
+        "GroundOut": 48,
+        "FlyOut": 64,
+        "Goao": 0.75,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3886,
+        "Bbk": 2.09,
+        "K9": 2.284,
+        "B9": 4.569,
+        "H9": 15.576
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "AGANS",
+        "Engname": "YEH Hsien Wen",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214446473338482037"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000004",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 0,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015148624429439052"
+            },
+            "Cdt": "2022-01-15T04:07:42",
+            "Mdt": "2022-01-15T04:07:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000004",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 169,
+            "PitchCnt": 579,
+            "StrikeCnt": 345,
+            "BallCnt": 234,
+            "HittingCnt": 53,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 40,
+            "FlyOuts": 51,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3533,
+            "Whip": null,
+            "Goao": 0.7843
+          },
+          {
+            "SId": {
+              "Value": "0M015148620791824566"
+            },
+            "Cdt": "2022-01-15T04:07:42",
+            "Mdt": "2022-01-15T04:07:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000004",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 52,
+            "PitchCnt": 195,
+            "StrikeCnt": 107,
+            "BallCnt": 88,
+            "HittingCnt": 22,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 8,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 8,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.5116,
+            "Whip": null,
+            "Goao": 0.6153
+          }
+        ]
+      }
+    }
+  }
+}

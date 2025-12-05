@@ -1,0 +1,246 @@
+{
+  "playerID": "0000004003",
+  "collectedAt": "2025-11-12 08:23:19",
+  "profile": {
+    "playerID": "0000004003",
+    "name": "Kevin Tolar",
+    "nameFirst": "Kevin",
+    "nameLast": "Tolar",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "51",
+    "height": "190",
+    "weight": "115",
+    "born": "1971-01-28",
+    "debut": "2007-06-13",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kevin Tolar",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782206082967780/S0000004003.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Kevin Tolar",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325640437666058456"
+        },
+        "Cdt": "2024-11-20T17:47:22",
+        "Mdt": "2024-11-20T17:47:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000004003",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 30,
+        "PitchStarting": 0,
+        "PitchCloser": 30,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 3,
+        "SaveOK": 9,
+        "SaveFail": 3,
+        "ReliefPointCnt": 0,
+        "InningPitched": 38.1,
+        "Whip": 1.382,
+        "Era": 2.817,
+        "PlateAppearances": 167,
+        "PitchCnt": 659,
+        "HittingCnt": 37,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 52,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 14,
+        "EarnedRunCnt": 12,
+        "GroundOut": 43,
+        "FlyOut": 17,
+        "Goao": 2.5294,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2551,
+        "Bbk": 0.346,
+        "K9": 12.208,
+        "B9": 3.756,
+        "H9": 8.686
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Kevin Tolar",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O325641190590823801"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000004003",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 30,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 1,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 30
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2007": [
+          {
+            "SId": {
+              "Value": "0O325764523470546429"
+            },
+            "Cdt": "2024-11-20T21:14:11",
+            "Mdt": "2024-11-20T21:14:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004003",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 139,
+            "PitchCnt": 520,
+            "StrikeCnt": 335,
+            "BallCnt": 185,
+            "HittingCnt": 33,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 12,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 41,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 38,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2704,
+            "Whip": null,
+            "Goao": 2.7142
+          },
+          {
+            "SId": {
+              "Value": "0O325764528742021933"
+            },
+            "Cdt": "2024-11-20T21:14:11",
+            "Mdt": "2024-11-20T21:14:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000004003",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 28,
+            "PitchCnt": 136,
+            "StrikeCnt": 87,
+            "BallCnt": 49,
+            "HittingCnt": 4,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 11,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1739,
+            "Whip": null,
+            "Goao": 1.6666
+          }
+        ]
+      }
+    }
+  }
+}

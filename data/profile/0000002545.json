@@ -1,0 +1,132 @@
+{
+  "playerID": "0000002545",
+  "collectedAt": "2025-11-14 09:18:35",
+  "profile": {
+    "playerID": "0000002545",
+    "name": "Takahiro Kanamori",
+    "nameFirst": "Takahiro",
+    "nameLast": "Kanamori",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "80",
+    "born": "1972-08-12",
+    "debut": "1998-03-08",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782051763670904/S0000002545.jpg",
+    "imagePath": "photos\\0000002545.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Takahiro Kanamori",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782051763670904/S0000002545.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Takahiro Kanamori",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449410609238903"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000002545",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 22,
+        "PitchStarting": 10,
+        "PitchCloser": 12,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 70.0,
+        "Whip": 1.571,
+        "Era": 3.085,
+        "PlateAppearances": 312,
+        "PitchCnt": 1180,
+        "HittingCnt": 76,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 34,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 7,
+        "StrikeOutCnt": 36,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 34,
+        "EarnedRunCnt": 24,
+        "GroundOut": 91,
+        "FlyOut": 68,
+        "Goao": 1.3382,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2867,
+        "Bbk": 1.138,
+        "K9": 4.628,
+        "B9": 4.371,
+        "H9": 9.771
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Takahiro Kanamori",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445947590881025"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002545",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 22,
+        "DefendStationName": "P",
+        "DefendCnt": 20,
+        "PutoutCnt": 3,
+        "AssistCnt": 17,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 22
+      }
+    ]
+  },
+  "splits": {}
+}

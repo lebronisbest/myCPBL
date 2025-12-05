@@ -1,0 +1,217 @@
+{
+  "playerID": "0000003777",
+  "collectedAt": "2025-11-12 08:23:12",
+  "profile": {
+    "playerID": "0000003777",
+    "name": "TSAO Ching Lai",
+    "nameFirst": "Ching Lai",
+    "nameLast": "TSAO",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "75",
+    "born": "1965-02-16",
+    "debut": "1990-03-31",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003777.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "TSAO Ching Lai",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "TSAO Ching Lai",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435033666769556"
+        },
+        "Cdt": "2021-08-02T12:05:02",
+        "Mdt": "2021-08-02T12:05:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000003777",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "PlateAppearances": 7,
+        "HitCnt": 7,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 3,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.4285,
+        "Slg": 0.4285,
+        "Avg": 0.4285,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.858,
+        "SB": 0.0,
+        "TA": 0.75,
+        "Ssa": 431.571,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "TSAO Ching Lai",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446689656520066"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000003777",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 90,
+        "TotalGames": 10,
+        "DefendStationName": "OF",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1990": [
+        {
+          "SId": {
+            "Value": "0M015242383633754657"
+          },
+          "Cdt": "2022-01-15T06:43:58",
+          "Mdt": "2022-01-15T06:43:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000003777",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 6,
+          "HitCnt": 6,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 2,
+          "FlyOuts": 0,
+          "Slg": 0.3333,
+          "Obp": 0.3333,
+          "Avg": 0.3333,
+          "Ops": 0.666,
+          "Goao": 0.0
+        },
+        {
+          "SId": {
+            "Value": "0M015242388905139161"
+          },
+          "Cdt": "2022-01-15T06:43:58",
+          "Mdt": "2022-01-15T06:43:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000003777",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 1.0,
+          "Obp": 1.0,
+          "Avg": 1.0,
+          "Ops": 2.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

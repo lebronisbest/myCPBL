@@ -1,0 +1,250 @@
+{
+  "playerID": "0000003823",
+  "collectedAt": "2025-11-12 08:43:56",
+  "profile": {
+    "playerID": "0000003823",
+    "name": "Sean Mulligan",
+    "nameFirst": "Sean",
+    "nameLast": "Mulligan",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "188",
+    "weight": "95",
+    "born": "1970-04-25",
+    "debut": "1998-06-19",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003823.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Sean Mulligan",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Sean Mulligan",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214435169792897150"
+        },
+        "Cdt": "2021-08-02T12:05:15",
+        "Mdt": "2021-08-02T12:05:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003823",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 22,
+        "PlateAppearances": 68,
+        "HitCnt": 59,
+        "RunBattedINCnt": 9,
+        "ScoreCnt": 7,
+        "HittingCnt": 18,
+        "OneBaseHitCnt": 12,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 3,
+        "TotalBases": 30,
+        "StrikeOutCnt": 9,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.388,
+        "Slg": 0.5084,
+        "Avg": 0.305,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 22,
+        "FlyOut": 11,
+        "Goao": 2.0,
+        "Ops": 0.896,
+        "SB": 0.0,
+        "TA": 0.8636,
+        "Ssa": 440.084,
+        "Xbh": 6,
+        "Bbk": 0.888
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Sean Mulligan",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446696790402443"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003823",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 12,
+        "DefendStationName": "OF",
+        "DefendCnt": 15,
+        "PutoutCnt": 14,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9333,
+        "TotalYearGames": 18
+      },
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Sean Mulligan",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446434378351003"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003823",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 105,
+        "TotalGames": 6,
+        "DefendStationName": "1B",
+        "DefendCnt": 57,
+        "PutoutCnt": 52,
+        "AssistCnt": 4,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 6,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9824,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015182400724050064"
+          },
+          "Cdt": "2022-01-15T05:04:00",
+          "Mdt": "2022-01-15T05:04:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003823",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 58,
+          "HitCnt": 50,
+          "RunBattedINCnt": 8,
+          "HittingCnt": 17,
+          "OneBaseHitCnt": 11,
+          "TwoBaseHitCnt": 3,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 3,
+          "TotalBases": 29,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 7,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 9,
+          "GroundOuts": 20,
+          "FlyOuts": 5,
+          "Slg": 0.58,
+          "Obp": 0.421,
+          "Avg": 0.34,
+          "Ops": 1.001,
+          "Goao": 4.0
+        },
+        {
+          "SId": {
+            "Value": "0M015182405096545578"
+          },
+          "Cdt": "2022-01-15T05:04:00",
+          "Mdt": "2022-01-15T05:04:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003823",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 10,
+          "HitCnt": 9,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 2,
+          "FlyOuts": 6,
+          "Slg": 0.1111,
+          "Obp": 0.2,
+          "Avg": 0.1111,
+          "Ops": 0.311,
+          "Goao": 0.3333
+        }
+      ]
+    }
+  }
+}

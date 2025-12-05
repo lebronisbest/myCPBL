@@ -1,0 +1,132 @@
+{
+  "playerID": "0000006747",
+  "collectedAt": "2025-11-14 09:20:12",
+  "profile": {
+    "playerID": "0000006747",
+    "name": "Dylan Unsworth",
+    "nameFirst": "Dylan",
+    "nameLast": "Unsworth",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "79",
+    "born": "1992-09-23",
+    "debut": "2021-11-06",
+    "nationality": "South Africa",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L287698474321580730/271276.jpg",
+    "imagePath": "photos\\0000006747.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Dylan Unsworth",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Guardians",
+        "AcntImgPath": "/files/atts/0L287698474321580730/271276.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Dylan Unsworth",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003397272690910765"
+        },
+        "Cdt": "2025-01-03T11:02:07",
+        "Mdt": "2025-01-03T11:02:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2021",
+        "Acnt": "0000006747",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 11.1,
+        "Whip": 1.147,
+        "Era": 2.382,
+        "PlateAppearances": 46,
+        "PitchCnt": 163,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 7,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 4,
+        "EarnedRunCnt": 3,
+        "GroundOut": 15,
+        "FlyOut": 8,
+        "Goao": 1.875,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.714,
+        "K9": 5.558,
+        "B9": 2.382,
+        "H9": 7.941
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Guardians",
+        "Engname": "Dylan Unsworth",
+        "TeamEngAbbrName": "Guardians",
+        "SId": {
+          "Value": "0P003398007108245238"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2021",
+        "Acnt": "0000006747",
+        "KindCode": "A",
+        "TeamNo": "AEO011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

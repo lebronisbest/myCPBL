@@ -1,0 +1,217 @@
+{
+  "playerID": "0000002570",
+  "collectedAt": "2025-11-12 08:16:03",
+  "profile": {
+    "playerID": "0000002570",
+    "name": "Leyva German",
+    "nameFirst": "Leyva",
+    "nameLast": "German",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "85",
+    "born": "1967-09-27",
+    "debut": "1999-08-17",
+    "nationality": "Mexico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782060293235434/S0000002570.jpg",
+    "imagePath": "photos\\0000002570.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Leyva German",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782060293235434/S0000002570.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Leyva German",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435138515518532"
+        },
+        "Cdt": "2021-08-02T12:05:12",
+        "Mdt": "2021-08-02T12:05:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000002570",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 7,
+        "PlateAppearances": 26,
+        "HitCnt": 22,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 3,
+        "HittingCnt": 5,
+        "OneBaseHitCnt": 5,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 5,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.32,
+        "Slg": 0.2272,
+        "Avg": 0.2272,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 9,
+        "FlyOut": 8,
+        "Goao": 1.125,
+        "Ops": 0.547,
+        "SB": 0.0,
+        "TA": 0.4705,
+        "Ssa": 232.272,
+        "Xbh": 0,
+        "Bbk": 3.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Leyva German",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214447026115548579"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002570",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 7,
+        "DefendStationName": "3B",
+        "DefendCnt": 23,
+        "PutoutCnt": 4,
+        "AssistCnt": 18,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9565,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015173551140522032"
+          },
+          "Cdt": "2022-01-15T04:49:15",
+          "Mdt": "2022-01-15T04:49:15",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002570",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 25,
+          "HitCnt": 21,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 9,
+          "FlyOuts": 8,
+          "Slg": 0.1904,
+          "Obp": 0.2916,
+          "Avg": 0.1904,
+          "Ops": 0.482,
+          "Goao": 1.125
+        },
+        {
+          "SId": {
+            "Value": "0M015173556413916556"
+          },
+          "Cdt": "2022-01-15T04:49:15",
+          "Mdt": "2022-01-15T04:49:15",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002570",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 1,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 1,
+          "OneBaseHitCnt": 1,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 1,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 0,
+          "FlyOuts": 0,
+          "Slg": 1.0,
+          "Obp": 1.0,
+          "Avg": 1.0,
+          "Ops": 2.0,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

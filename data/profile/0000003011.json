@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003011",
+  "collectedAt": "2025-11-12 08:41:54",
+  "profile": {
+    "playerID": "0000003011",
+    "name": "CHEN Tzu Min",
+    "nameFirst": "Tzu Min",
+    "nameLast": "CHEN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "20",
+    "height": "0",
+    "weight": "0",
+    "born": "",
+    "debut": "",
+    "nationality": "Individual Stats",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

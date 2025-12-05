@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007564",
+  "collectedAt": "2025-11-12 08:25:37",
+  "profile": {
+    "playerID": "0000007564",
+    "name": "Joe Wieland",
+    "nameFirst": "Joe",
+    "nameLast": "Wieland",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "43",
+    "height": "191",
+    "weight": "93",
+    "born": "1990-01-21",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "Joe Wieland",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0P122755959935503480/衛蘭德.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Joe Wieland",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P270714882573575112"
+        },
+        "Cdt": "2025-09-27T19:51:27",
+        "Mdt": "2025-09-27T19:51:27",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007564",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 69,
+        "TotalGames": 11,
+        "PitchStarting": 10,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 50.1,
+        "Whip": 1.112,
+        "Era": 3.218,
+        "PlateAppearances": 198,
+        "PitchCnt": 789,
+        "HittingCnt": 40,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 48,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 18,
+        "GroundOut": 49,
+        "FlyOut": 42,
+        "Goao": 1.1666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2247,
+        "Bbk": 0.395,
+        "K9": 8.582,
+        "B9": 2.86,
+        "H9": 7.152
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Joe Wieland",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P270714887931153508"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007564",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 69,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 12,
+        "PutoutCnt": 5,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

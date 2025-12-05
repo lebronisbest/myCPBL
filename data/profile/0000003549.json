@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003549",
+  "collectedAt": "2025-11-12 08:21:56",
+  "profile": {
+    "playerID": "0000003549",
+    "name": "HSU Che Wei",
+    "nameFirst": "Che Wei",
+    "nameLast": "HSU",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "168",
+    "weight": "70",
+    "born": "1986-08-04",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

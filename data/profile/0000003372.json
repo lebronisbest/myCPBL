@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003372",
+  "collectedAt": "2025-11-12 08:42:53",
+  "profile": {
+    "playerID": "0000003372",
+    "name": "CHANG Wei Chiao",
+    "nameFirst": "Wei Chiao",
+    "nameLast": "CHANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "79",
+    "born": "1989-09-09",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

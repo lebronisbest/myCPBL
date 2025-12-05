@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003866",
+  "collectedAt": "2025-11-14 09:19:31",
+  "profile": {
+    "playerID": "0000003866",
+    "name": "Kerry Knox",
+    "nameFirst": "Kerry",
+    "nameLast": "Knox",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "86",
+    "born": "1967-04-10",
+    "debut": "1997-07-08",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kerry Knox",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "Kerry Knox",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449557098805812"
+        },
+        "Cdt": "2021-08-02T12:29:14",
+        "Mdt": "2021-08-02T12:29:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003866",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "PitchStarting": 5,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 50.2,
+        "Whip": 1.5,
+        "Era": 4.618,
+        "PlateAppearances": 229,
+        "PitchCnt": 869,
+        "HittingCnt": 59,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 35,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 29,
+        "EarnedRunCnt": 26,
+        "GroundOut": 72,
+        "FlyOut": 42,
+        "Goao": 1.7142,
+        "SacrificeHitCnt": 7,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2935,
+        "Bbk": 0.6,
+        "K9": 6.217,
+        "B9": 3.019,
+        "H9": 10.48
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Kerry Knox",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446068274184539"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003866",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "DefendStationName": "P",
+        "DefendCnt": 21,
+        "PutoutCnt": 2,
+        "AssistCnt": 18,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9523,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {}
+}

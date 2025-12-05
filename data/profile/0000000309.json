@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000309",
+  "collectedAt": "2025-11-12 08:36:35",
+  "profile": {
+    "playerID": "0000000309",
+    "name": "Wilton Chavez",
+    "nameFirst": "Wilton",
+    "nameLast": "Chavez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "41",
+    "height": "186",
+    "weight": "83",
+    "born": "1978-06-13",
+    "debut": "2008-08-30",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Wilton Chavez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Wilton Chavez",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640317339549011"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000000309",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "PitchStarting": 7,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.2,
+        "Whip": 1.355,
+        "Era": 4.673,
+        "PlateAppearances": 150,
+        "PitchCnt": 533,
+        "HittingCnt": 36,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 22,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 22,
+        "EarnedRunCnt": 18,
+        "GroundOut": 47,
+        "FlyOut": 30,
+        "Goao": 1.5666,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2706,
+        "Bbk": 0.681,
+        "K9": 5.711,
+        "B9": 2.855,
+        "H9": 9.346
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Wilton Chavez",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640938326719387"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000000309",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 3,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2008": [
+          {
+            "SId": {
+              "Value": "0O325756524480747615"
+            },
+            "Cdt": "2024-11-20T21:00:51",
+            "Mdt": "2024-11-20T21:00:51",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000309",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 101,
+            "PitchCnt": 357,
+            "StrikeCnt": 226,
+            "BallCnt": 131,
+            "HittingCnt": 21,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 18,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 29,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2359,
+            "Whip": null,
+            "Goao": 1.2608
+          },
+          {
+            "SId": {
+              "Value": "0O325756529752132139"
+            },
+            "Cdt": "2024-11-20T21:00:51",
+            "Mdt": "2024-11-20T21:00:51",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2008",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000309",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 49,
+            "PitchCnt": 169,
+            "StrikeCnt": 96,
+            "BallCnt": 73,
+            "HittingCnt": 15,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 18,
+            "FlyOuts": 7,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3409,
+            "Whip": null,
+            "Goao": 2.5714
+          }
+        ]
+      }
+    }
+  }
+}

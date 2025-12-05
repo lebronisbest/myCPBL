@@ -1,0 +1,230 @@
+{
+  "playerID": "0000002710",
+  "collectedAt": "2025-11-12 08:40:01",
+  "profile": {},
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Mike DeMark",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Mike DeMark",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640421410839239"
+        },
+        "Cdt": "2024-11-20T17:47:22",
+        "Mdt": "2024-11-20T17:47:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2017",
+        "Acnt": "0000002710",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 21,
+        "PitchStarting": 0,
+        "PitchCloser": 21,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 6,
+        "SaveFail": 1,
+        "ReliefPointCnt": 3,
+        "InningPitched": 21.0,
+        "Whip": 1.38,
+        "Era": 3.0,
+        "PlateAppearances": 89,
+        "PitchCnt": 334,
+        "HittingCnt": 18,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 16,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 7,
+        "GroundOut": 28,
+        "FlyOut": 16,
+        "Goao": 1.75,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.24,
+        "Bbk": 0.687,
+        "K9": 6.857,
+        "B9": 4.714,
+        "H9": 7.714
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Mike DeMark",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641354837677734"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2017",
+        "Acnt": "0000002710",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 21,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 2,
+        "AssistCnt": 4,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 21
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2017": [
+          {
+            "SId": {
+              "Value": "0O325705871033320780"
+            },
+            "Cdt": "2024-11-20T19:36:26",
+            "Mdt": "2024-11-20T19:36:26",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2017",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002710",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 45,
+            "PitchCnt": 178,
+            "StrikeCnt": 112,
+            "BallCnt": 66,
+            "HittingCnt": 8,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2051,
+            "Whip": null,
+            "Goao": 0.9166
+          },
+          {
+            "SId": {
+              "Value": "0O325705872677209717"
+            },
+            "Cdt": "2024-11-20T19:36:26",
+            "Mdt": "2024-11-20T19:36:26",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2017",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002710",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 44,
+            "PitchCnt": 156,
+            "StrikeCnt": 95,
+            "BallCnt": 61,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 2,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 4,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2777,
+            "Whip": null,
+            "Goao": 4.25
+          }
+        ]
+      }
+    }
+  }
+}

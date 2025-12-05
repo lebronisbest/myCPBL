@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003390",
+  "collectedAt": "2025-11-12 08:21:08",
+  "profile": {
+    "playerID": "0000003390",
+    "name": "LIN Chih Kang",
+    "nameFirst": "Chih Kang",
+    "nameLast": "LIN",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "70",
+    "born": "1988-11-08",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

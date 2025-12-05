@@ -1,0 +1,246 @@
+{
+  "playerID": "0000003855",
+  "collectedAt": "2025-11-12 08:23:32",
+  "profile": {
+    "playerID": "0000003855",
+    "name": "Julian Heredia",
+    "nameFirst": "Julian",
+    "nameLast": "Heredia",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "190",
+    "weight": "76",
+    "born": "1969-09-22",
+    "debut": "1997-02-25",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Julian Heredia",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Julian Heredia",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449599442440853"
+        },
+        "Cdt": "2021-08-02T12:29:19",
+        "Mdt": "2021-08-02T12:29:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003855",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 28,
+        "PitchStarting": 21,
+        "PitchCloser": 7,
+        "CompleteGames": 5,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 8,
+        "Loses": 8,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 147.2,
+        "Whip": 1.374,
+        "Era": 3.839,
+        "PlateAppearances": 643,
+        "PitchCnt": 2354,
+        "HittingCnt": 147,
+        "HomeRunCnt": 17,
+        "BasesONBallsCnt": 56,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 8,
+        "StrikeOutCnt": 111,
+        "WildPitchCnt": 9,
+        "BalkCnt": 0,
+        "RunCnt": 76,
+        "EarnedRunCnt": 63,
+        "GroundOut": 174,
+        "FlyOut": 147,
+        "Goao": 1.1836,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2578,
+        "Bbk": 0.576,
+        "K9": 6.765,
+        "B9": 3.413,
+        "H9": 8.959
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Julian Heredia",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446067679696112"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003855",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 36,
+        "PutoutCnt": 9,
+        "AssistCnt": 24,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9166,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015200447256847462"
+            },
+            "Cdt": "2022-01-15T05:34:04",
+            "Mdt": "2022-01-15T05:34:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003855",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 470,
+            "PitchCnt": 1719,
+            "StrikeCnt": 1052,
+            "BallCnt": 667,
+            "HittingCnt": 109,
+            "HomeRunCnt": 12,
+            "SacrificeHitCnt": 4,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 40,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 7,
+            "StrikeOutCnt": 85,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 124,
+            "FlyOuts": 105,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2613,
+            "Whip": null,
+            "Goao": 1.1809
+          },
+          {
+            "SId": {
+              "Value": "0M015200442528231985"
+            },
+            "Cdt": "2022-01-15T05:34:04",
+            "Mdt": "2022-01-15T05:34:04",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000003855",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 173,
+            "PitchCnt": 624,
+            "StrikeCnt": 388,
+            "BallCnt": 236,
+            "HittingCnt": 38,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 16,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 26,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 50,
+            "FlyOuts": 42,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2483,
+            "Whip": null,
+            "Goao": 1.1904
+          }
+        ]
+      }
+    }
+  }
+}

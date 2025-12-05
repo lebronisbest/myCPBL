@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000254",
+  "collectedAt": "2025-11-14 01:09:27",
+  "profile": {
+    "playerID": "0000000254",
+    "name": "Glenn Disman",
+    "nameFirst": "Glenn",
+    "nameLast": "Disman",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "90",
+    "born": "1970-11-05",
+    "debut": "2001-03-09",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Glenn Disman",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "R",
+        "Engname": "Glenn Disman",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449341373687725"
+        },
+        "Cdt": "2021-08-02T12:28:54",
+        "Mdt": "2021-08-02T12:28:54",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2001",
+        "Acnt": "0000000254",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "PitchStarting": 6,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 56.1,
+        "Whip": 1.597,
+        "Era": 2.715,
+        "PlateAppearances": 251,
+        "PitchCnt": 974,
+        "HittingCnt": 48,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 42,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 40,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 20,
+        "EarnedRunCnt": 17,
+        "GroundOut": 78,
+        "FlyOut": 41,
+        "Goao": 1.9024,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2388,
+        "Bbk": 1.1,
+        "K9": 6.39,
+        "B9": 6.71,
+        "H9": 7.668
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Glenn Disman",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214445957598933516"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2001",
+        "Acnt": "0000000254",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 19,
+        "PutoutCnt": 3,
+        "AssistCnt": 13,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8421,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

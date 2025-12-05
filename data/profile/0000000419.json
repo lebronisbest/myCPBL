@@ -1,0 +1,217 @@
+{
+  "playerID": "0000000419",
+  "collectedAt": "2025-11-12 08:32:48",
+  "profile": {
+    "playerID": "0000000419",
+    "name": "Bernardo Brito",
+    "nameFirst": "Bernardo",
+    "nameLast": "Brito",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "90",
+    "born": "1963-12-03",
+    "debut": "1997-04-08",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000419.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Bernardo Brito",
+        "PersKindCode": "A",
+        "TeamAbbrName": "EAGLE",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Bernardo Brito",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214434852230875839"
+        },
+        "Cdt": "2021-08-02T12:04:44",
+        "Mdt": "2021-08-02T12:04:44",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000419",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 96,
+        "TotalGames": 4,
+        "PlateAppearances": 20,
+        "HitCnt": 18,
+        "RunBattedINCnt": 4,
+        "ScoreCnt": 2,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 8,
+        "StrikeOutCnt": 6,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3,
+        "Slg": 0.4444,
+        "Avg": 0.2222,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 2,
+        "FlyOut": 6,
+        "Goao": 0.3333,
+        "Ops": 0.744,
+        "SB": 0.0,
+        "TA": 0.7142,
+        "Ssa": 270.222,
+        "Xbh": 2,
+        "Bbk": 0.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "EAGLE",
+        "Engname": "Bernardo Brito",
+        "TeamEngAbbrName": "EAGLE",
+        "SId": {
+          "Value": "0L214446729056995093"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000419",
+        "KindCode": "A",
+        "TeamNo": "AFF011",
+        "TotalTeamGames": 96,
+        "TotalGames": 2,
+        "DefendStationName": "OF",
+        "DefendCnt": 3,
+        "PutoutCnt": 3,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015199377567757988"
+          },
+          "Cdt": "2022-01-15T05:32:17",
+          "Mdt": "2022-01-15T05:32:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000419",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 17,
+          "HitCnt": 17,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 8,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 1,
+          "FlyOuts": 6,
+          "Slg": 0.4705,
+          "Obp": 0.2352,
+          "Avg": 0.2352,
+          "Ops": 0.706,
+          "Goao": 0.1666
+        },
+        {
+          "SId": {
+            "Value": "0M015199372830141492"
+          },
+          "Cdt": "2022-01-15T05:32:17",
+          "Mdt": "2022-01-15T05:32:17",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000419",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 3,
+          "HitCnt": 1,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 1,
+          "FlyOuts": 0,
+          "Slg": 0.0,
+          "Obp": 0.6666,
+          "Avg": 0.0,
+          "Ops": 0.667,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

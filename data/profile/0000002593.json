@@ -1,0 +1,246 @@
+{
+  "playerID": "0000002593",
+  "collectedAt": "2025-11-12 08:16:08",
+  "profile": {
+    "playerID": "0000002593",
+    "name": "Maximo Nunez",
+    "nameFirst": "Maximo",
+    "nameLast": "Nunez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "93",
+    "born": "1973-09-15",
+    "debut": "2003-03-11",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Maximo Nunez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Maximo Nunez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449485749053586"
+        },
+        "Cdt": "2021-08-02T12:29:07",
+        "Mdt": "2021-08-02T12:29:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000002593",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "PitchStarting": 8,
+        "PitchCloser": 4,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 48.1,
+        "Whip": 1.448,
+        "Era": 3.91,
+        "PlateAppearances": 209,
+        "PitchCnt": 702,
+        "HittingCnt": 50,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 20,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 22,
+        "EarnedRunCnt": 21,
+        "GroundOut": 74,
+        "FlyOut": 46,
+        "Goao": 1.6086,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2777,
+        "Bbk": 1.052,
+        "K9": 3.537,
+        "B9": 3.724,
+        "H9": 9.31
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Maximo Nunez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445986483430973"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000002593",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 2,
+        "AssistCnt": 8,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2003": [
+          {
+            "SId": {
+              "Value": "0M015145173392643640"
+            },
+            "Cdt": "2022-01-15T04:01:57",
+            "Mdt": "2022-01-15T04:01:57",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002593",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 160,
+            "PitchCnt": 537,
+            "StrikeCnt": 332,
+            "BallCnt": 205,
+            "HittingCnt": 32,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 7,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 15,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 16,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 59,
+            "FlyOuts": 38,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2335,
+            "Whip": null,
+            "Goao": 1.5526
+          },
+          {
+            "SId": {
+              "Value": "0M015145179664037154"
+            },
+            "Cdt": "2022-01-15T04:01:57",
+            "Mdt": "2022-01-15T04:01:57",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2003",
+            "KindCode": "A",
+            "PitcherAcnt": "0000002593",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 49,
+            "PitchCnt": 159,
+            "StrikeCnt": 98,
+            "BallCnt": 61,
+            "HittingCnt": 18,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 8,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4186,
+            "Whip": null,
+            "Goao": 1.875
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "playerID": "0000007309",
+  "collectedAt": "2025-11-12 08:25:33",
+  "profile": {
+    "playerID": "0000007309",
+    "name": "LIU Yao Hao",
+    "nameFirst": "Yao Hao",
+    "nameLast": "LIU",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "125",
+    "height": "183",
+    "weight": "75",
+    "born": "2006-04-08",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000077",
+  "collectedAt": "2025-11-14 09:16:46",
+  "profile": {
+    "playerID": "0000000077",
+    "name": "Gary Rath",
+    "nameFirst": "Gary",
+    "nameLast": "Rath",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "84",
+    "born": "1973-01-10",
+    "debut": "2007-03-17",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781865253397411/S0000000077.jpg",
+    "imagePath": "photos\\0000000077.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gary Rath",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781865253397411/S0000000077.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Gary Rath",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640355040715288"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000077",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 26,
+        "PitchStarting": 23,
+        "PitchCloser": 3,
+        "CompleteGames": 1,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 12,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 143.1,
+        "Whip": 1.36,
+        "Era": 3.516,
+        "PlateAppearances": 619,
+        "PitchCnt": 2307,
+        "HittingCnt": 160,
+        "HomeRunCnt": 10,
+        "BasesONBallsCnt": 35,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 117,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 69,
+        "EarnedRunCnt": 56,
+        "GroundOut": 202,
+        "FlyOut": 100,
+        "Goao": 2.02,
+        "SacrificeHitCnt": 12,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.2846,
+        "Bbk": 0.341,
+        "K9": 7.346,
+        "B9": 2.197,
+        "H9": 10.046
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Gary Rath",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641166655110846"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000077",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 26,
+        "DefendStationName": "P",
+        "DefendCnt": 39,
+        "PutoutCnt": 6,
+        "AssistCnt": 31,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 4,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9487,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {}
+}

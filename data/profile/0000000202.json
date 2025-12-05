@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000202",
+  "collectedAt": "2025-11-14 09:17:05",
+  "profile": {
+    "playerID": "0000000202",
+    "name": "Byung Hoon Kam",
+    "nameFirst": "Byung",
+    "nameLast": "Hoon Kam",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "70",
+    "born": "1971-05-25",
+    "debut": "1994-04-08",
+    "nationality": "South Korea",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Byung Hoon Kam",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Byung Hoon Kam",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214449434713624896"
+        },
+        "Cdt": "2021-08-02T12:29:03",
+        "Mdt": "2021-08-02T12:29:03",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000202",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "PitchStarting": 3,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 18.1,
+        "Whip": 1.8,
+        "Era": 6.872,
+        "PlateAppearances": 86,
+        "PitchCnt": 326,
+        "HittingCnt": 19,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 0,
+        "BalkCnt": 1,
+        "RunCnt": 14,
+        "EarnedRunCnt": 14,
+        "GroundOut": 19,
+        "FlyOut": 23,
+        "Goao": 0.826,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2794,
+        "Bbk": 1.272,
+        "K9": 5.4,
+        "B9": 6.872,
+        "H9": 9.327
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Byung Hoon Kam",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446035314469440"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000202",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 0,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

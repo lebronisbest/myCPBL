@@ -1,0 +1,311 @@
+{
+  "playerID": "0000002531",
+  "collectedAt": "2025-11-12 08:15:53",
+  "profile": {
+    "playerID": "0000002531",
+    "name": "Fredinand Rodriguez",
+    "nameFirst": "Fredinand",
+    "nameLast": "Rodriguez",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "86",
+    "born": "1966-04-14",
+    "debut": "1997-02-23",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782059306074804/S0000002531.jpg",
+    "imagePath": "photos\\0000002531.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Fredinand Rodriguez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782059306074804/S0000002531.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Fredinand Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435332484828548"
+        },
+        "Cdt": "2021-08-02T12:05:33",
+        "Mdt": "2021-08-02T12:05:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000002531",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 92,
+        "PlateAppearances": 385,
+        "HitCnt": 314,
+        "RunBattedINCnt": 77,
+        "ScoreCnt": 83,
+        "HittingCnt": 113,
+        "OneBaseHitCnt": 63,
+        "TwoBaseHitCnt": 22,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 27,
+        "TotalBases": 218,
+        "StrikeOutCnt": 67,
+        "StealBaseOKCnt": 5,
+        "Obp": 0.4713,
+        "Slg": 0.6942,
+        "Avg": 0.3598,
+        "DoublePlayBatCnt": 8,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 64,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 3,
+        "GroundOut": 77,
+        "FlyOut": 60,
+        "Goao": 1.2833,
+        "Ops": 1.165,
+        "SB": 0.625,
+        "TA": 1.3867,
+        "Ssa": 1502.872,
+        "Xbh": 50,
+        "Bbk": 1.014
+      }
+    ],
+    "B": [
+      {
+        "Name": "Fredinand Rodriguez",
+        "PersKindCode": "B",
+        "TeamAbbrName": "Red",
+        "AcntImgPath": "/files/atts/0L087782059306074804/S0000002531.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Fredinand Rodriguez",
+        "TeamEngAbbrName": "Red",
+        "SId": {
+          "Value": "0L214435215381928697"
+        },
+        "Cdt": "2021-08-02T12:05:21",
+        "Mdt": "2021-08-02T12:05:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000002531",
+        "KindCode": "B",
+        "TeamNo": "ZZZ004",
+        "TotalTeamGames": 1,
+        "TotalGames": 1,
+        "PlateAppearances": 4,
+        "HitCnt": 4,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 2,
+        "Goao": 0.5,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Fredinand Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446781941574855"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002531",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 84,
+        "DefendStationName": "OF",
+        "DefendCnt": 93,
+        "PutoutCnt": 80,
+        "AssistCnt": 5,
+        "ErrorCnt": 8,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9139,
+        "TotalYearGames": 87
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Fredinand Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446254153847184"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002531",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 6,
+        "DefendStationName": "1B",
+        "DefendCnt": 55,
+        "PutoutCnt": 52,
+        "AssistCnt": 0,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9454,
+        "TotalYearGames": 87
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015196308584074382"
+          },
+          "Cdt": "2022-01-15T05:27:09",
+          "Mdt": "2022-01-15T05:27:09",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000002531",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 313,
+          "HitCnt": 254,
+          "RunBattedINCnt": 63,
+          "HittingCnt": 97,
+          "OneBaseHitCnt": 56,
+          "TwoBaseHitCnt": 20,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 20,
+          "TotalBases": 179,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 54,
+          "IntentionalBasesONBallsCnt": 3,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 53,
+          "GroundOuts": 55,
+          "FlyOuts": 52,
+          "Slg": 0.7047,
+          "Obp": 0.4903,
+          "Avg": 0.3818,
+          "Ops": 1.195,
+          "Goao": 1.0576
+        },
+        {
+          "SId": {
+            "Value": "0M015196304856569896"
+          },
+          "Cdt": "2022-01-15T05:27:09",
+          "Mdt": "2022-01-15T05:27:09",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000002531",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 72,
+          "HitCnt": 60,
+          "RunBattedINCnt": 14,
+          "HittingCnt": 16,
+          "OneBaseHitCnt": 7,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 7,
+          "TotalBases": 39,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 10,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 2,
+          "StrikeOutCnt": 14,
+          "GroundOuts": 22,
+          "FlyOuts": 8,
+          "Slg": 0.65,
+          "Obp": 0.3888,
+          "Avg": 0.2666,
+          "Ops": 1.039,
+          "Goao": 2.75
+        }
+      ]
+    }
+  }
+}

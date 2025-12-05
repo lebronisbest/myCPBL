@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003564",
+  "collectedAt": "2025-11-12 08:22:00",
+  "profile": {
+    "playerID": "0000003564",
+    "name": "CHIANG Chun Chieh",
+    "nameFirst": "Chun Chieh",
+    "nameLast": "CHIANG",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "102",
+    "born": "1988-07-14",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

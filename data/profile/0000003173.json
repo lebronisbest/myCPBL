@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003173",
+  "collectedAt": "2025-11-12 08:20:36",
+  "profile": {
+    "playerID": "0000003173",
+    "name": "WANG Chun Min",
+    "nameFirst": "Chun Min",
+    "nameLast": "WANG",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "8",
+    "height": "173",
+    "weight": "83",
+    "born": "1988-01-18",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

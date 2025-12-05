@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003381",
+  "collectedAt": "2025-11-12 08:21:21",
+  "profile": {
+    "playerID": "0000003381",
+    "name": "WU Chi",
+    "nameFirst": "Chi",
+    "nameLast": "WU",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "88",
+    "height": "176",
+    "weight": "77",
+    "born": "1987-03-25",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

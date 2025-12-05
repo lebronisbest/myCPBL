@@ -1,0 +1,246 @@
+{
+  "playerID": "0000006126",
+  "collectedAt": "2025-11-12 08:24:14",
+  "profile": {
+    "playerID": "0000006126",
+    "name": "Logan Darnell",
+    "nameFirst": "Logan",
+    "nameLast": "Darnell",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "75",
+    "height": "188",
+    "weight": "100",
+    "born": "1989-02-02",
+    "debut": "2020-05-24",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Logan Darnell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Logan Darnell",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003396628726660225"
+        },
+        "Cdt": "2025-01-03T11:01:02",
+        "Mdt": "2025-01-03T11:01:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2020",
+        "Acnt": "0000006126",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "PitchStarting": 7,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 39.1,
+        "Whip": 1.983,
+        "Era": 8.008,
+        "PlateAppearances": 191,
+        "PitchCnt": 666,
+        "HittingCnt": 70,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 36,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 37,
+        "EarnedRunCnt": 35,
+        "GroundOut": 46,
+        "FlyOut": 29,
+        "Goao": 1.5862,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3846,
+        "Bbk": 0.222,
+        "K9": 8.237,
+        "B9": 1.83,
+        "H9": 16.016
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Logan Darnell",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0P003397488915490948"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2020",
+        "Acnt": "0000006126",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 10,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2020": [
+          {
+            "SId": {
+              "Value": "0P003459264805779907"
+            },
+            "Cdt": "2025-01-03T12:45:25",
+            "Mdt": "2025-01-03T12:45:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2020",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006126",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 101,
+            "PitchCnt": 363,
+            "StrikeCnt": 245,
+            "BallCnt": 118,
+            "HittingCnt": 40,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 16,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 17,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4166,
+            "Whip": null,
+            "Goao": 1.4117
+          },
+          {
+            "SId": {
+              "Value": "0P003459269177164411"
+            },
+            "Cdt": "2025-01-03T12:45:25",
+            "Mdt": "2025-01-03T12:45:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2020",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006126",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 90,
+            "PitchCnt": 302,
+            "StrikeCnt": 224,
+            "BallCnt": 78,
+            "HittingCnt": 30,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 20,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 24,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3488,
+            "Whip": null,
+            "Goao": 2.0
+          }
+        ]
+      }
+    }
+  }
+}

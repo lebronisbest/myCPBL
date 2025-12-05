@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003515",
+  "collectedAt": "2025-11-12 08:21:47",
+  "profile": {
+    "playerID": "0000003515",
+    "name": "SU Che Min",
+    "nameFirst": "Che Min",
+    "nameLast": "SU",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "80",
+    "born": "1990-05-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

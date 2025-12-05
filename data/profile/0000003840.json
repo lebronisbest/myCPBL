@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003840",
+  "collectedAt": "2025-11-14 09:19:28",
+  "profile": {
+    "playerID": "0000003840",
+    "name": "Kenny Marrero",
+    "nameFirst": "Kenny",
+    "nameLast": "Marrero",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "197",
+    "weight": "96",
+    "born": "1970-05-13",
+    "debut": "1999-05-06",
+    "nationality": "Puerto Rico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kenny Marrero",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kenny Marrero",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449412319116515"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003840",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 15,
+        "PitchStarting": 1,
+        "PitchCloser": 14,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 32.1,
+        "Whip": 1.515,
+        "Era": 7.515,
+        "PlateAppearances": 148,
+        "PitchCnt": 528,
+        "HittingCnt": 41,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 20,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 33,
+        "EarnedRunCnt": 27,
+        "GroundOut": 50,
+        "FlyOut": 27,
+        "Goao": 1.8518,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.3059,
+        "Bbk": 0.5,
+        "K9": 5.567,
+        "B9": 2.226,
+        "H9": 11.412
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Kenny Marrero",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446174314417481"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003840",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 93,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 2,
+        "AssistCnt": 3,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

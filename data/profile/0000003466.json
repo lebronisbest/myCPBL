@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003466",
+  "collectedAt": "2025-11-12 08:21:34",
+  "profile": {
+    "playerID": "0000003466",
+    "name": "MA Hsueh Ping",
+    "nameFirst": "Hsueh Ping",
+    "nameLast": "MA",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "78",
+    "born": "1985-10-31",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "MA Hsueh Ping",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "MA Hsueh Ping",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640281135615311"
+        },
+        "Cdt": "2024-11-20T17:47:08",
+        "Mdt": "2024-11-20T17:47:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003466",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 17,
+        "PitchStarting": 1,
+        "PitchCloser": 16,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 2,
+        "InningPitched": 20.1,
+        "Whip": 1.081,
+        "Era": 1.77,
+        "PlateAppearances": 80,
+        "PitchCnt": 283,
+        "HittingCnt": 14,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 9,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 4,
+        "GroundOut": 34,
+        "FlyOut": 14,
+        "Goao": 2.4285,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2028,
+        "Bbk": 1.0,
+        "K9": 3.983,
+        "B9": 3.54,
+        "H9": 6.196
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "MA Hsueh Ping",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641375783700440"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003466",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 53,
+        "TotalGames": 17,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 5,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 17
+      }
+    ]
+  },
+  "splits": {}
+}

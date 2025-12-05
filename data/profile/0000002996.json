@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002996",
+  "collectedAt": "2025-11-12 08:19:00",
+  "profile": {
+    "playerID": "0000002996",
+    "name": "LI Tsung Jung",
+    "nameFirst": "Tsung Jung",
+    "nameLast": "LI",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "75",
+    "born": "1984-10-30",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LI Tsung Jung",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "LI Tsung Jung",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640259833779716"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002996",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.0,
+        "Whip": 5.0,
+        "Era": 31.5,
+        "PlateAppearances": 17,
+        "PitchCnt": 72,
+        "HittingCnt": 2,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 7,
+        "GroundOut": 2,
+        "FlyOut": 5,
+        "Goao": 0.4,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.25,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 36.0,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "LI Tsung Jung",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641072438945556"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002996",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 35,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

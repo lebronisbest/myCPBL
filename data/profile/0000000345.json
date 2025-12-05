@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000345",
+  "collectedAt": "2025-11-12 08:36:35",
+  "profile": {
+    "playerID": "0000000345",
+    "name": "Esmerling Vasquez",
+    "nameFirst": "Esmerling",
+    "nameLast": "Vasquez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "45",
+    "height": "184",
+    "weight": "94",
+    "born": "1983-11-07",
+    "debut": "2014-03-23",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Esmerling Vasquez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/files/atts/0L087781917886403665/S0000000345.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Esmerling Vasquez",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640337174441776"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000000345",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "PitchStarting": 5,
+        "PitchCloser": 21,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 4,
+        "SaveFail": 0,
+        "ReliefPointCnt": 4,
+        "InningPitched": 50.2,
+        "Whip": 1.361,
+        "Era": 2.842,
+        "PlateAppearances": 218,
+        "PitchCnt": 820,
+        "HittingCnt": 51,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 35,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 16,
+        "GroundOut": 66,
+        "FlyOut": 45,
+        "Goao": 1.4666,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2698,
+        "Bbk": 0.628,
+        "K9": 6.217,
+        "B9": 3.197,
+        "H9": 9.059
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "Esmerling Vasquez",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325641320264537277"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000000345",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 26,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 3,
+        "AssistCnt": 10,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8666,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2014": [
+          {
+            "SId": {
+              "Value": "0O325726253621088006"
+            },
+            "Cdt": "2024-11-20T20:10:24",
+            "Mdt": "2024-11-20T20:10:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2014",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000345",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 124,
+            "PitchCnt": 491,
+            "StrikeCnt": 300,
+            "BallCnt": 191,
+            "HittingCnt": 27,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 12,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 23,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 39,
+            "FlyOuts": 23,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2477,
+            "Whip": null,
+            "Goao": 1.6956
+          },
+          {
+            "SId": {
+              "Value": "0O325726258993473519"
+            },
+            "Cdt": "2024-11-20T20:10:24",
+            "Mdt": "2024-11-20T20:10:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2014",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000345",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 94,
+            "PitchCnt": 329,
+            "StrikeCnt": 204,
+            "BallCnt": 125,
+            "HittingCnt": 24,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 3,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 12,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 27,
+            "FlyOuts": 22,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3,
+            "Whip": null,
+            "Goao": 1.2272
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003475",
+  "collectedAt": "2025-11-12 08:21:37",
+  "profile": {
+    "playerID": "0000003475",
+    "name": "LIN Ken Wei",
+    "nameFirst": "Ken Wei",
+    "nameLast": "LIN",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1986-03-26",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIN Ken Wei",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "LIN Ken Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640366779774748"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003475",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 18,
+        "PlateAppearances": 63,
+        "HitCnt": 59,
+        "RunBattedINCnt": 12,
+        "ScoreCnt": 4,
+        "HittingCnt": 17,
+        "OneBaseHitCnt": 13,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 0,
+        "TotalBases": 22,
+        "StrikeOutCnt": 11,
+        "StealBaseOKCnt": 5,
+        "Obp": 0.3333,
+        "Slg": 0.3728,
+        "Avg": 0.2881,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 22,
+        "FlyOut": 9,
+        "Goao": 2.4444,
+        "Ops": 0.706,
+        "SB": 0.8333,
+        "TA": 0.7272,
+        "Ssa": 370.135,
+        "Xbh": 4,
+        "Bbk": 0.363
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "LIN Ken Wei",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641355383504270"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003475",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 16,
+        "DefendStationName": "OF",
+        "DefendCnt": 35,
+        "PutoutCnt": 33,
+        "AssistCnt": 0,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9428,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {}
+}

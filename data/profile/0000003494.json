@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003494",
+  "collectedAt": "2025-11-12 08:21:41",
+  "profile": {
+    "playerID": "0000003494",
+    "name": "YANG Cheng Ta",
+    "nameFirst": "Cheng Ta",
+    "nameLast": "YANG",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "71",
+    "born": "1987-02-10",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YANG Cheng Ta",
+        "PersKindCode": "D",
+        "TeamAbbrName": "兄弟二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YANG Cheng Ta",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640408394360112"
+        },
+        "Cdt": "2024-11-20T17:47:19",
+        "Mdt": "2024-11-20T17:47:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000003494",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "PlateAppearances": 11,
+        "HitCnt": 11,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 1,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 2,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.1818,
+        "Slg": 0.1818,
+        "Avg": 0.1818,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 7,
+        "FlyOut": 1,
+        "Goao": 7.0,
+        "Ops": 0.364,
+        "SB": 0.0,
+        "TA": 0.2,
+        "Ssa": 188.818,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "兄弟二軍",
+        "Engname": "YANG Cheng Ta",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640996571142158"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000003494",
+        "KindCode": "D",
+        "TeamNo": "ACC022",
+        "TotalTeamGames": 60,
+        "TotalGames": 3,
+        "DefendStationName": "OF",
+        "DefendCnt": 6,
+        "PutoutCnt": 4,
+        "AssistCnt": 1,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8333,
+        "TotalYearGames": 1
+      }
+    ]
+  },
+  "splits": {}
+}

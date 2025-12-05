@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007238",
+  "collectedAt": "2025-11-12 08:25:22",
+  "profile": {
+    "playerID": "0000007238",
+    "name": "Reymin GUDUAN",
+    "nameFirst": "Reymin",
+    "nameLast": "GUDUAN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "39",
+    "height": "193",
+    "weight": "92",
+    "born": "1992-03-16",
+    "debut": "2024-04-03",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Reymin GUDUAN",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/files/atts/0O086381796834134019/39.png",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Reymin GUDUAN",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P003397420061064253"
+        },
+        "Cdt": "2025-01-03T11:02:22",
+        "Mdt": "2025-01-03T11:02:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007238",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 31,
+        "PitchStarting": 0,
+        "PitchCloser": 31,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 10,
+        "SaveFail": 1,
+        "ReliefPointCnt": 3,
+        "InningPitched": 30.2,
+        "Whip": 1.565,
+        "Era": 5.576,
+        "PlateAppearances": 136,
+        "PitchCnt": 462,
+        "HittingCnt": 37,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 28,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 19,
+        "GroundOut": 44,
+        "FlyOut": 14,
+        "Goao": 3.1428,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3008,
+        "Bbk": 0.464,
+        "K9": 8.217,
+        "B9": 3.228,
+        "H9": 10.858
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "Reymin GUDUAN",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P003397971268353475"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007238",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 31,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 31
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2024": [
+          {
+            "SId": {
+              "Value": "0P003405718959757369"
+            },
+            "Cdt": "2025-01-03T11:16:11",
+            "Mdt": "2025-01-03T11:16:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007238",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 89,
+            "PitchCnt": 310,
+            "StrikeCnt": 203,
+            "BallCnt": 107,
+            "HittingCnt": 22,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 18,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 33,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2682,
+            "Whip": null,
+            "Goao": 3.6666
+          },
+          {
+            "SId": {
+              "Value": "0P003405714221242872"
+            },
+            "Cdt": "2025-01-03T11:16:11",
+            "Mdt": "2025-01-03T11:16:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2024",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007238",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 47,
+            "PitchCnt": 152,
+            "StrikeCnt": 105,
+            "BallCnt": 47,
+            "HittingCnt": 15,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 11,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3658,
+            "Whip": null,
+            "Goao": 2.2
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000467",
+  "collectedAt": "2025-11-14 09:17:34",
+  "profile": {
+    "playerID": "0000000467",
+    "name": "Richard Thompson",
+    "nameFirst": "Richard",
+    "nameLast": "Thompson",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "191",
+    "weight": "97",
+    "born": "1958-11-01",
+    "debut": "1993-05-12",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Richard Thompson",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Richard Thompson",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449382385142603"
+        },
+        "Cdt": "2021-08-02T12:28:58",
+        "Mdt": "2021-08-02T12:28:58",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000467",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 7,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 38.0,
+        "Whip": 1.631,
+        "Era": 5.921,
+        "PlateAppearances": 177,
+        "PitchCnt": 614,
+        "HittingCnt": 48,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 16,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 30,
+        "EarnedRunCnt": 25,
+        "GroundOut": 63,
+        "FlyOut": 33,
+        "Goao": 1.909,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3137,
+        "Bbk": 1.062,
+        "K9": 3.789,
+        "B9": 3.315,
+        "H9": 11.368
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Richard Thompson",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446433248884658"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000467",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 1,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

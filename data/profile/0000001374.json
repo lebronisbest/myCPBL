@@ -1,0 +1,25 @@
+{
+  "playerID": "0000001374",
+  "collectedAt": "2025-11-12 08:32:46",
+  "profile": {
+    "playerID": "0000001374",
+    "name": "CHEN Yu Jen",
+    "nameFirst": "Yu Jen",
+    "nameLast": "CHEN",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "165",
+    "weight": "70",
+    "born": "1991-01-23",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

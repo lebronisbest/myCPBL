@@ -1,0 +1,282 @@
+{
+  "playerID": "0000002540",
+  "collectedAt": "2025-11-12 08:15:54",
+  "profile": {
+    "playerID": "0000002540",
+    "name": "Ramon Caraballo",
+    "nameFirst": "Ramon",
+    "nameLast": "Caraballo",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "171",
+    "weight": "70",
+    "born": "1969-05-23",
+    "debut": "1997-07-03",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Ramon Caraballo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Ramon Caraballo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435345146401247"
+        },
+        "Cdt": "2021-08-02T12:05:33",
+        "Mdt": "2021-08-02T12:05:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000002540",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 38,
+        "PlateAppearances": 123,
+        "HitCnt": 105,
+        "RunBattedINCnt": 16,
+        "ScoreCnt": 23,
+        "HittingCnt": 34,
+        "OneBaseHitCnt": 22,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 1,
+        "TotalBases": 51,
+        "StrikeOutCnt": 14,
+        "StealBaseOKCnt": 8,
+        "Obp": 0.4227,
+        "Slg": 0.4857,
+        "Avg": 0.3238,
+        "DoublePlayBatCnt": 3,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 15,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 33,
+        "FlyOut": 24,
+        "Goao": 1.375,
+        "Ops": 0.909,
+        "SB": 0.8888,
+        "TA": 1.04,
+        "Ssa": 474.809,
+        "Xbh": 12,
+        "Bbk": 1.285
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Ramon Caraballo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446532875280055"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002540",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 33,
+        "DefendStationName": "2B",
+        "DefendCnt": 130,
+        "PutoutCnt": 46,
+        "AssistCnt": 81,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 14,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9769,
+        "TotalYearGames": 37
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Ramon Caraballo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446980620341248"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002540",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 4,
+        "DefendStationName": "3B",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 4,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.75,
+        "TotalYearGames": 37
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Ramon Caraballo",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446477418715009"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000002540",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 96,
+        "TotalGames": 1,
+        "DefendStationName": "OF",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 37
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015196410890441173"
+          },
+          "Cdt": "2022-01-15T05:27:21",
+          "Mdt": "2022-01-15T05:27:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000002540",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 100,
+          "HitCnt": 83,
+          "RunBattedINCnt": 13,
+          "HittingCnt": 26,
+          "OneBaseHitCnt": 16,
+          "TwoBaseHitCnt": 6,
+          "ThreeBaseHitCnt": 3,
+          "HomeRunCnt": 1,
+          "TotalBases": 41,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 14,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 3,
+          "StrikeOutCnt": 9,
+          "GroundOuts": 26,
+          "FlyOuts": 22,
+          "Slg": 0.4939,
+          "Obp": 0.43,
+          "Avg": 0.3132,
+          "Ops": 0.924,
+          "Goao": 1.1818
+        },
+        {
+          "SId": {
+            "Value": "0M015196416162835687"
+          },
+          "Cdt": "2022-01-15T05:27:21",
+          "Mdt": "2022-01-15T05:27:21",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000002540",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 23,
+          "HitCnt": 22,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 8,
+          "OneBaseHitCnt": 6,
+          "TwoBaseHitCnt": 2,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 10,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 5,
+          "GroundOuts": 7,
+          "FlyOuts": 2,
+          "Slg": 0.4545,
+          "Obp": 0.3913,
+          "Avg": 0.3636,
+          "Ops": 0.846,
+          "Goao": 3.5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "playerID": "0000002629",
+  "collectedAt": "2025-11-12 08:16:19",
+  "profile": {
+    "playerID": "0000002629",
+    "name": "Luis Ugueto",
+    "nameFirst": "Luis",
+    "nameLast": "Ugueto",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "90",
+    "born": "1979-02-15",
+    "debut": "2006-03-21",
+    "nationality": "Venezuela",
+    "bats": "",
+    "throws": "",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782061281496963/S0000002629.jpg",
+    "imagePath": "photos\\0000002629.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Luis Ugueto",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782061281496963/S0000002629.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Luis Ugueto",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640302223797249"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000002629",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 72,
+        "PlateAppearances": 298,
+        "HitCnt": 272,
+        "RunBattedINCnt": 31,
+        "ScoreCnt": 29,
+        "HittingCnt": 65,
+        "OneBaseHitCnt": 54,
+        "TwoBaseHitCnt": 5,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 5,
+        "TotalBases": 87,
+        "StrikeOutCnt": 54,
+        "StealBaseOKCnt": 6,
+        "Obp": 0.303,
+        "Slg": 0.3198,
+        "Avg": 0.2389,
+        "DoublePlayBatCnt": 8,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 5,
+        "GroundOut": 93,
+        "FlyOut": 61,
+        "Goao": 1.5245,
+        "Ops": 0.623,
+        "SB": 0.5454,
+        "TA": 0.5409,
+        "Ssa": 580.97,
+        "Xbh": 11,
+        "Bbk": 0.462
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Luis Ugueto",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641073508238918"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000002629",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 100,
+        "TotalGames": 72,
+        "DefendStationName": "SS",
+        "DefendCnt": 384,
+        "PutoutCnt": 110,
+        "AssistCnt": 257,
+        "ErrorCnt": 17,
+        "JoinDoublePlayCnt": 47,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9557,
+        "TotalYearGames": 72
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2006": [
+        {
+          "SId": {
+            "Value": "0O325770392961108172"
+          },
+          "Cdt": "2024-11-20T21:23:58",
+          "Mdt": "2024-11-20T21:23:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000002629",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 266,
+          "HitCnt": 245,
+          "RunBattedINCnt": 30,
+          "HittingCnt": 62,
+          "OneBaseHitCnt": 52,
+          "TwoBaseHitCnt": 5,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 4,
+          "TotalBases": 81,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 16,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 4,
+          "StrikeOutCnt": 48,
+          "GroundOuts": 88,
+          "FlyOuts": 48,
+          "Slg": 0.3306,
+          "Obp": 0.3094,
+          "Avg": 0.253,
+          "Ops": 0.64,
+          "Goao": 1.8333
+        },
+        {
+          "SId": {
+            "Value": "0O325770397233692686"
+          },
+          "Cdt": "2024-11-20T21:23:58",
+          "Mdt": "2024-11-20T21:23:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2006",
+          "KindCode": "A",
+          "HitterAcnt": "0000002629",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 32,
+          "HitCnt": 27,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 5,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 5,
+          "FlyOuts": 13,
+          "Slg": 0.2222,
+          "Obp": 0.25,
+          "Avg": 0.1111,
+          "Ops": 0.472,
+          "Goao": 0.3846
+        }
+      ]
+    }
+  }
+}

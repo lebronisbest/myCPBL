@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000540",
+  "collectedAt": "2025-11-14 09:17:40",
+  "profile": {
+    "playerID": "0000000540",
+    "name": "Kim Duck Chil",
+    "nameFirst": "Kim",
+    "nameLast": "Duck Chil",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "189",
+    "weight": "90",
+    "born": "1970-08-24",
+    "debut": "1999-07-14",
+    "nationality": "South Korea",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kim Duck Chil",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kim Duck Chil",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449692625754272"
+        },
+        "Cdt": "2021-08-02T12:29:29",
+        "Mdt": "2021-08-02T12:29:29",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000540",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 16,
+        "PitchStarting": 3,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 1,
+        "SaveOK": 2,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 46.0,
+        "Whip": 1.152,
+        "Era": 3.13,
+        "PlateAppearances": 189,
+        "PitchCnt": 641,
+        "HittingCnt": 48,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 34,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 20,
+        "EarnedRunCnt": 16,
+        "GroundOut": 43,
+        "FlyOut": 56,
+        "Goao": 0.7678,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2711,
+        "Bbk": 0.235,
+        "K9": 6.652,
+        "B9": 0.978,
+        "H9": 9.391
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Kim Duck Chil",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446490849851355"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000540",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 16,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 5,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {}
+}

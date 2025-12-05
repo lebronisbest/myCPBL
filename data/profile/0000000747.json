@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000747",
+  "collectedAt": "2025-11-12 08:34:05",
+  "profile": {
+    "playerID": "0000000747",
+    "name": "Roman Colon",
+    "nameFirst": "Roman",
+    "nameLast": "Colon",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "39",
+    "height": "198",
+    "weight": "112",
+    "born": "1979-08-13",
+    "debut": "2014-03-30",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Roman Colon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781981559475555/S0000000747.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Roman Colon",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640328119738689"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000000747",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 2,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 3,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 25.0,
+        "Whip": 1.36,
+        "Era": 2.52,
+        "PlateAppearances": 109,
+        "PitchCnt": 351,
+        "HittingCnt": 23,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 13,
+        "EarnedRunCnt": 7,
+        "GroundOut": 34,
+        "FlyOut": 26,
+        "Goao": 1.3076,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2446,
+        "Bbk": 0.857,
+        "K9": 5.04,
+        "B9": 3.96,
+        "H9": 8.28
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Roman Colon",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641287334630431"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000000747",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 2,
+        "AssistCnt": 6,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2014": [
+          {
+            "SId": {
+              "Value": "0O325725052759882569"
+            },
+            "Cdt": "2024-11-20T20:08:25",
+            "Mdt": "2024-11-20T20:08:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2014",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000747",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 65,
+            "PitchCnt": 208,
+            "StrikeCnt": 137,
+            "BallCnt": 71,
+            "HittingCnt": 18,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 14,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3103,
+            "Whip": null,
+            "Goao": 1.2142
+          },
+          {
+            "SId": {
+              "Value": "0O325725057021276073"
+            },
+            "Cdt": "2024-11-20T20:08:25",
+            "Mdt": "2024-11-20T20:08:25",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2014",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000747",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 44,
+            "PitchCnt": 143,
+            "StrikeCnt": 81,
+            "BallCnt": 62,
+            "HittingCnt": 5,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 4,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 17,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1388,
+            "Whip": null,
+            "Goao": 1.4166
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000615",
+  "collectedAt": "2025-11-14 09:17:51",
+  "profile": {
+    "playerID": "0000000615",
+    "name": "Albert Bustillos",
+    "nameFirst": "Albert",
+    "nameLast": "Bustillos",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "106",
+    "born": "1968-04-08",
+    "debut": "1997-04-26",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781950143498956/S0000000615.jpg",
+    "imagePath": "photos\\0000000615.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Albert Bustillos",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/files/atts/0L087781950143498956/S0000000615.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Albert Bustillos",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449626659387460"
+        },
+        "Cdt": "2021-08-02T12:29:22",
+        "Mdt": "2021-08-02T12:29:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000615",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 24,
+        "PitchStarting": 20,
+        "PitchCloser": 4,
+        "CompleteGames": 3,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 9,
+        "Loses": 8,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 119.0,
+        "Whip": 1.386,
+        "Era": 3.63,
+        "PlateAppearances": 520,
+        "PitchCnt": 1943,
+        "HittingCnt": 120,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 45,
+        "IntentionalBasesONBallsCnt": 6,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 87,
+        "WildPitchCnt": 4,
+        "BalkCnt": 1,
+        "RunCnt": 57,
+        "EarnedRunCnt": 48,
+        "GroundOut": 156,
+        "FlyOut": 109,
+        "Goao": 1.4311,
+        "SacrificeHitCnt": 10,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.2625,
+        "Bbk": 0.551,
+        "K9": 6.579,
+        "B9": 3.403,
+        "H9": 9.075
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Albert Bustillos",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446185606569875"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000615",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 96,
+        "TotalGames": 24,
+        "DefendStationName": "P",
+        "DefendCnt": 36,
+        "PutoutCnt": 10,
+        "AssistCnt": 25,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9722,
+        "TotalYearGames": 24
+      }
+    ]
+  },
+  "splits": {}
+}

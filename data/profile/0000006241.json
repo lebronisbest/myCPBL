@@ -1,0 +1,123 @@
+{
+  "playerID": "0000006241",
+  "collectedAt": "2025-11-12 08:24:24",
+  "profile": {
+    "playerID": "0000006241",
+    "name": "LIN, JIA-FONG",
+    "nameFirst": "JIA-FONG",
+    "nameLast": "LIN,",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "67",
+    "height": "173",
+    "weight": "82",
+    "born": "1997-09-10",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "LIN, JIA-FONG",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L088833269774265191/林家鋒.JPG",
+        "IsAvgQualify": null,
+        "Engname": "LIN, JIA-FONG",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397118280365367"
+        },
+        "Cdt": "2025-01-03T11:01:51",
+        "Mdt": "2025-01-03T11:01:51",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2021",
+        "Acnt": "0000006241",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 68,
+        "TotalGames": 18,
+        "PlateAppearances": 31,
+        "HitCnt": 20,
+        "RunBattedINCnt": 3,
+        "ScoreCnt": 3,
+        "HittingCnt": 2,
+        "OneBaseHitCnt": 1,
+        "TwoBaseHitCnt": 1,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 3,
+        "StrikeOutCnt": 8,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.387,
+        "Slg": 0.15,
+        "Avg": 0.1,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 6,
+        "Goao": 0.8333,
+        "Ops": 0.537,
+        "SB": 1.0,
+        "TA": 0.7777,
+        "Ssa": 118.0,
+        "Xbh": 1,
+        "Bbk": 1.25
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "LIN, JIA-FONG",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397767528833473"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2021",
+        "Acnt": "0000006241",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 68,
+        "TotalGames": 16,
+        "DefendStationName": "C",
+        "DefendCnt": 66,
+        "PutoutCnt": 55,
+        "AssistCnt": 9,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 7,
+        "StealCnt": 4,
+        "CSPct": 0.6363,
+        "Fpct": 0.9696,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {}
+}

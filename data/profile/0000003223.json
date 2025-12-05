@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003223",
+  "collectedAt": "2025-11-12 08:20:48",
+  "profile": {
+    "playerID": "0000003223",
+    "name": "CHEN Chih Yao",
+    "nameFirst": "Chih Yao",
+    "nameLast": "CHEN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "37",
+    "height": "182",
+    "weight": "92",
+    "born": "1989-01-13",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "CHEN Chih Yao",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "CHEN Chih Yao",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640543903575456"
+        },
+        "Cdt": "2024-11-20T17:47:33",
+        "Mdt": "2024-11-20T17:47:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000003223",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 24,
+        "PitchStarting": 4,
+        "PitchCloser": 20,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 50.2,
+        "Whip": 1.638,
+        "Era": 3.552,
+        "PlateAppearances": 228,
+        "PitchCnt": 830,
+        "HittingCnt": 58,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 25,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 24,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 32,
+        "EarnedRunCnt": 20,
+        "GroundOut": 56,
+        "FlyOut": 65,
+        "Goao": 0.8615,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.29,
+        "Bbk": 1.041,
+        "K9": 4.263,
+        "B9": 4.44,
+        "H9": 10.302
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "CHEN Chih Yao",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641027677960494"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000003223",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 60,
+        "TotalGames": 24,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 3,
+        "AssistCnt": 10,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 24
+      }
+    ]
+  },
+  "splits": {}
+}

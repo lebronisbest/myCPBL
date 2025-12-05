@@ -1,0 +1,132 @@
+{
+  "playerID": "0000002650",
+  "collectedAt": "2025-11-14 09:18:47",
+  "profile": {
+    "playerID": "0000002650",
+    "name": "Chris Gissell",
+    "nameFirst": "Chris",
+    "nameLast": "Gissell",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "195",
+    "weight": "97",
+    "born": "1978-01-04",
+    "debut": "2009-03-29",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782073548082063/S0000002650.jpg",
+    "imagePath": "photos\\0000002650.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Chris Gissell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782073548082063/S0000002650.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Chris Gissell",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640336505409937"
+        },
+        "Cdt": "2024-11-20T17:47:12",
+        "Mdt": "2024-11-20T17:47:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000002650",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "PitchStarting": 14,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 74.1,
+        "Whip": 1.426,
+        "Era": 4.479,
+        "PlateAppearances": 328,
+        "PitchCnt": 1151,
+        "HittingCnt": 85,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 21,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 61,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 46,
+        "EarnedRunCnt": 37,
+        "GroundOut": 78,
+        "FlyOut": 82,
+        "Goao": 0.9512,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2842,
+        "Bbk": 0.36,
+        "K9": 7.385,
+        "B9": 2.542,
+        "H9": 10.291
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Chris Gissell",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641413400253807"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000002650",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 1,
+        "AssistCnt": 10,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

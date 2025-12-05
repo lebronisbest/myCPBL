@@ -1,0 +1,311 @@
+{
+  "playerID": "0000000569",
+  "collectedAt": "2025-11-12 08:33:25",
+  "profile": {
+    "playerID": "0000000569",
+    "name": "Dario Nunez",
+    "nameFirst": "Dario",
+    "nameLast": "Nunez",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "81",
+    "born": "1965-12-29",
+    "debut": "1990-03-17",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000000569.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Dario Nunez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Dario Nunez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435233910498481"
+        },
+        "Cdt": "2021-08-02T12:05:22",
+        "Mdt": "2021-08-02T12:05:22",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000569",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 75,
+        "PlateAppearances": 283,
+        "HitCnt": 268,
+        "RunBattedINCnt": 25,
+        "ScoreCnt": 25,
+        "HittingCnt": 64,
+        "OneBaseHitCnt": 52,
+        "TwoBaseHitCnt": 8,
+        "ThreeBaseHitCnt": 3,
+        "HomeRunCnt": 1,
+        "TotalBases": 81,
+        "StrikeOutCnt": 33,
+        "StealBaseOKCnt": 6,
+        "Obp": 0.2688,
+        "Slg": 0.3022,
+        "Avg": 0.2388,
+        "DoublePlayBatCnt": 8,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StealBaseFailCnt": 4,
+        "GroundOut": 137,
+        "FlyOut": 38,
+        "Goao": 3.6052,
+        "Ops": 0.571,
+        "SB": 0.6,
+        "TA": 0.4537,
+        "Ssa": 464.805,
+        "Xbh": 12,
+        "Bbk": 0.333
+      }
+    ],
+    "B": [
+      {
+        "Name": "Dario Nunez",
+        "PersKindCode": "B",
+        "TeamAbbrName": "White",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Dario Nunez",
+        "TeamEngAbbrName": "White",
+        "SId": {
+          "Value": "0L214435701704996592"
+        },
+        "Cdt": "2021-08-02T12:06:09",
+        "Mdt": "2021-08-02T12:06:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000569",
+        "KindCode": "B",
+        "TeamNo": "ZZZ005",
+        "TotalTeamGames": 3,
+        "TotalGames": 2,
+        "PlateAppearances": 3,
+        "HitCnt": 3,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 2,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Dario Nunez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446097350998130"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000569",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 74,
+        "DefendStationName": "SS",
+        "DefendCnt": 426,
+        "PutoutCnt": 134,
+        "AssistCnt": 270,
+        "ErrorCnt": 22,
+        "JoinDoublePlayCnt": 43,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9483,
+        "TotalYearGames": 75
+      },
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Dario Nunez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446920118421333"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000569",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "3B",
+        "DefendCnt": 4,
+        "PutoutCnt": 1,
+        "AssistCnt": 3,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 75
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1990": [
+        {
+          "SId": {
+            "Value": "0M015242812250982350"
+          },
+          "Cdt": "2022-01-15T06:44:40",
+          "Mdt": "2022-01-15T06:44:40",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000000569",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 248,
+          "HitCnt": 235,
+          "RunBattedINCnt": 21,
+          "HittingCnt": 55,
+          "OneBaseHitCnt": 45,
+          "TwoBaseHitCnt": 7,
+          "ThreeBaseHitCnt": 3,
+          "HomeRunCnt": 0,
+          "TotalBases": 68,
+          "SacrificeHitCnt": 4,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 5,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 4,
+          "StrikeOutCnt": 27,
+          "GroundOuts": 121,
+          "FlyOuts": 36,
+          "Slg": 0.2893,
+          "Obp": 0.2622,
+          "Avg": 0.234,
+          "Ops": 0.551,
+          "Goao": 3.3611
+        },
+        {
+          "SId": {
+            "Value": "0M015242817522377864"
+          },
+          "Cdt": "2022-01-15T06:44:40",
+          "Mdt": "2022-01-15T06:44:40",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1990",
+          "KindCode": "A",
+          "HitterAcnt": "0000000569",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 35,
+          "HitCnt": 33,
+          "RunBattedINCnt": 4,
+          "HittingCnt": 9,
+          "OneBaseHitCnt": 7,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 13,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 16,
+          "FlyOuts": 2,
+          "Slg": 0.3939,
+          "Obp": 0.3142,
+          "Avg": 0.2727,
+          "Ops": 0.708,
+          "Goao": 8.0
+        }
+      ]
+    }
+  }
+}

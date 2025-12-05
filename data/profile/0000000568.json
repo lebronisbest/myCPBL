@@ -1,0 +1,193 @@
+{
+  "playerID": "0000000568",
+  "collectedAt": "2025-11-14 09:17:46",
+  "profile": {
+    "playerID": "0000000568",
+    "name": "Valerio Perez",
+    "nameFirst": "Valerio",
+    "nameLast": "Perez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "184",
+    "weight": "86",
+    "born": "1960-01-28",
+    "debut": "1990-03-18",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Valerio Perez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Valerio Perez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214435544551240153"
+        },
+        "Cdt": "2021-08-02T12:05:53",
+        "Mdt": "2021-08-02T12:05:53",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000568",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 1,
+        "PlateAppearances": 0,
+        "HitCnt": 0,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 0,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 0,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {
+    "A": [
+      {
+        "Name": "Valerio Perez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Valerio Perez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214449729477560707"
+        },
+        "Cdt": "2021-08-02T12:29:32",
+        "Mdt": "2021-08-02T12:29:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1990",
+        "Acnt": "0000000568",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "PitchStarting": 18,
+        "PitchCloser": 10,
+        "CompleteGames": 9,
+        "ShoutOut": 1,
+        "NoBaseBalled": 2,
+        "Wins": 7,
+        "Loses": 8,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 155.2,
+        "Whip": 1.117,
+        "Era": 3.064,
+        "PlateAppearances": 635,
+        "PitchCnt": 1942,
+        "HittingCnt": 152,
+        "HomeRunCnt": 8,
+        "BasesONBallsCnt": 22,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 52,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 67,
+        "EarnedRunCnt": 53,
+        "GroundOut": 252,
+        "FlyOut": 156,
+        "Goao": 1.6153,
+        "SacrificeHitCnt": 13,
+        "SacrificeFlyCnt": 5,
+        "PK": 0.0,
+        "Avg": 0.2558,
+        "Bbk": 0.442,
+        "K9": 3.006,
+        "B9": 1.271,
+        "H9": 8.788
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Valerio Perez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0L214446405775341152"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1990",
+        "Acnt": "0000000568",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 90,
+        "TotalGames": 28,
+        "DefendStationName": "P",
+        "DefendCnt": 56,
+        "PutoutCnt": 11,
+        "AssistCnt": 43,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9642,
+        "TotalYearGames": 28
+      }
+    ]
+  },
+  "splits": {}
+}

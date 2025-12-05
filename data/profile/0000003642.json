@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003642",
+  "collectedAt": "2025-11-14 01:11:31",
+  "profile": {
+    "playerID": "0000003642",
+    "name": "HUANG Wei Lin",
+    "nameFirst": "Wei Lin",
+    "nameLast": "HUANG",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "67",
+    "born": "1993-11-17",
+    "debut": "",
+    "nationality": "Individual Stats",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "HUANG Wei Lin",
+        "PersKindCode": "D",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "HUANG Wei Lin",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640422351898315"
+        },
+        "Cdt": "2024-11-20T17:47:21",
+        "Mdt": "2024-11-20T17:47:21",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000003642",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 66,
+        "TotalGames": 4,
+        "PitchStarting": 0,
+        "PitchCloser": 4,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 7.1,
+        "Whip": 3.136,
+        "Era": 14.727,
+        "PlateAppearances": 47,
+        "PitchCnt": 170,
+        "HittingCnt": 21,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 4,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 18,
+        "EarnedRunCnt": 12,
+        "GroundOut": 9,
+        "FlyOut": 9,
+        "Goao": 1.0,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.5,
+        "Bbk": 1.0,
+        "K9": 4.909,
+        "B9": 2.454,
+        "H9": 25.772
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "HUANG Wei Lin",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641128438021416"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000003642",
+        "KindCode": "D",
+        "TeamNo": "ADD022",
+        "TotalTeamGames": 66,
+        "TotalGames": 4,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 1,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 4
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,172 @@
+{
+  "playerID": "0000000037",
+  "collectedAt": "2025-11-12 08:29:49",
+  "profile": {
+    "playerID": "0000000037",
+    "name": "Rafael Alvarez",
+    "nameFirst": "Rafael",
+    "nameLast": "Alvarez",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "176",
+    "weight": "80",
+    "born": "1977-01-22",
+    "debut": "2004-03-04",
+    "nationality": "Venezuela",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Rafael Alvarez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Rafael Alvarez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0L214435292977571806"
+        },
+        "Cdt": "2021-08-02T12:05:29",
+        "Mdt": "2021-08-02T12:05:29",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000037",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "PlateAppearances": 19,
+        "HitCnt": 17,
+        "RunBattedINCnt": 1,
+        "ScoreCnt": 1,
+        "HittingCnt": 3,
+        "OneBaseHitCnt": 2,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 1,
+        "TotalBases": 6,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2631,
+        "Slg": 0.3529,
+        "Avg": 0.1764,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 6,
+        "FlyOut": 5,
+        "Goao": 1.2,
+        "Ops": 0.616,
+        "SB": 1.0,
+        "TA": 0.5625,
+        "Ssa": 207.47,
+        "Xbh": 1,
+        "Bbk": 0.666
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Rafael Alvarez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0L214446749741600508"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000037",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "2004": [
+        {
+          "SId": {
+            "Value": "0M015140412343998729"
+          },
+          "Cdt": "2022-01-15T03:54:01",
+          "Mdt": "2022-01-15T03:54:01",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "2004",
+          "KindCode": "A",
+          "HitterAcnt": "0000000037",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 19,
+          "HitCnt": 17,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 3,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 1,
+          "TotalBases": 6,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 6,
+          "FlyOuts": 5,
+          "Slg": 0.3529,
+          "Obp": 0.2631,
+          "Avg": 0.1764,
+          "Ops": 0.616,
+          "Goao": 1.2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000495",
+  "collectedAt": "2025-11-14 01:09:50",
+  "profile": {
+    "playerID": "0000000495",
+    "name": "Brandley Moore",
+    "nameFirst": "Brandley",
+    "nameLast": "Moore",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "85",
+    "born": "1964-06-21",
+    "debut": "1994-03-18",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Brandley Moore",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Brandley Moore",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449580846061674"
+        },
+        "Cdt": "2021-08-02T12:29:18",
+        "Mdt": "2021-08-02T12:29:18",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1994",
+        "Acnt": "0000000495",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "PitchStarting": 0,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 1.1,
+        "Whip": 3.75,
+        "Era": 20.25,
+        "PlateAppearances": 9,
+        "PitchCnt": 30,
+        "HittingCnt": 2,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 1,
+        "FlyOut": 3,
+        "Goao": 0.3333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.4,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 20.25,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Brandley Moore",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446361774970474"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1994",
+        "Acnt": "0000000495",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 2,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 2
+      }
+    ]
+  },
+  "splits": {}
+}

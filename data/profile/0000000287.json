@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000287",
+  "collectedAt": "2025-11-12 08:29:53",
+  "profile": {
+    "playerID": "0000000287",
+    "name": "Adam Thomas",
+    "nameFirst": "Adam",
+    "nameLast": "Thomas",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "10",
+    "height": "190",
+    "weight": "100",
+    "born": "1979-05-22",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

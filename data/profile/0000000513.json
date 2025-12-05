@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000513",
+  "collectedAt": "2025-11-12 08:33:10",
+  "profile": {
+    "playerID": "0000000513",
+    "name": "Gil Perez",
+    "nameFirst": "Gil",
+    "nameLast": "Perez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "81",
+    "born": "1972-09-01",
+    "debut": "1997-03-28",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Gil Perez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Gil Perez",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449603607686674"
+        },
+        "Cdt": "2021-08-02T12:29:19",
+        "Mdt": "2021-08-02T12:29:19",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000513",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "PitchStarting": 3,
+        "PitchCloser": 15,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 39.0,
+        "Whip": 1.743,
+        "Era": 6.0,
+        "PlateAppearances": 180,
+        "PitchCnt": 665,
+        "HittingCnt": 50,
+        "HomeRunCnt": 7,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 22,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 33,
+        "EarnedRunCnt": 26,
+        "GroundOut": 47,
+        "FlyOut": 42,
+        "Goao": 1.119,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3205,
+        "Bbk": 0.863,
+        "K9": 5.076,
+        "B9": 4.153,
+        "H9": 11.538
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Gil Perez",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214445955422924922"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000513",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 18,
+        "DefendStationName": "P",
+        "DefendCnt": 9,
+        "PutoutCnt": 0,
+        "AssistCnt": 8,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8888,
+        "TotalYearGames": 18
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015192241829663345"
+            },
+            "Cdt": "2022-01-15T05:20:24",
+            "Mdt": "2022-01-15T05:20:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000513",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 136,
+            "PitchCnt": 494,
+            "StrikeCnt": 305,
+            "BallCnt": 189,
+            "HittingCnt": 32,
+            "HomeRunCnt": 5,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 17,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 37,
+            "FlyOuts": 36,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2689,
+            "Whip": null,
+            "Goao": 1.0277
+          },
+          {
+            "SId": {
+              "Value": "0M015192246191148859"
+            },
+            "Cdt": "2022-01-15T05:20:24",
+            "Mdt": "2022-01-15T05:20:24",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000513",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 44,
+            "PitchCnt": 167,
+            "StrikeCnt": 95,
+            "BallCnt": 72,
+            "HittingCnt": 18,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 10,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4864,
+            "Whip": null,
+            "Goao": 1.6666
+          }
+        ]
+      }
+    }
+  }
+}

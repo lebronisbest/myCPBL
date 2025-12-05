@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003916",
+  "collectedAt": "2025-11-14 01:11:47",
+  "profile": {
+    "playerID": "0000003916",
+    "name": "James Andrew",
+    "nameFirst": "James",
+    "nameLast": "Andrew",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "98",
+    "born": "1967-09-02",
+    "debut": "1998-07-03",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "James Andrew",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782196108020647/S0000003916.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "James Andrew",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832349506005310"
+        },
+        "Cdt": "2024-09-06T23:07:14",
+        "Mdt": "2024-09-06T23:07:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003916",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 1.0,
+        "Whip": 7.0,
+        "Era": 36.0,
+        "PlateAppearances": 11,
+        "PitchCnt": 42,
+        "HittingCnt": 1,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 4,
+        "GroundOut": 3,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2,
+        "Bbk": 6.0,
+        "K9": 9.0,
+        "B9": 54.0,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "James Andrew",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832351455871801"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003916",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000137",
+  "collectedAt": "2025-11-12 08:31:43",
+  "profile": {
+    "playerID": "0000000137",
+    "name": "James Houser",
+    "nameFirst": "James",
+    "nameLast": "Houser",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "45",
+    "height": "193",
+    "weight": "93",
+    "born": "1984-12-15",
+    "debut": "",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "James Houser",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Lamigo二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "James Houser",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640310080396698"
+        },
+        "Cdt": "2024-11-20T17:47:10",
+        "Mdt": "2024-11-20T17:47:10",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2014",
+        "Acnt": "0000000137",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 58,
+        "TotalGames": 7,
+        "PitchStarting": 4,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 28.0,
+        "Whip": 1.142,
+        "Era": 2.571,
+        "PlateAppearances": 116,
+        "PitchCnt": 444,
+        "HittingCnt": 25,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 27,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 10,
+        "EarnedRunCnt": 8,
+        "GroundOut": 31,
+        "FlyOut": 24,
+        "Goao": 1.2916,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2403,
+        "Bbk": 0.333,
+        "K9": 8.678,
+        "B9": 2.25,
+        "H9": 8.035
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Lamigo二軍",
+        "Engname": "James Houser",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641351655886334"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2014",
+        "Acnt": "0000000137",
+        "KindCode": "D",
+        "TeamNo": "AJK022",
+        "TotalTeamGames": 58,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 0,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {}
+}

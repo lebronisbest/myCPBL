@@ -1,0 +1,123 @@
+{
+  "playerID": "0000001377",
+  "collectedAt": "2025-11-12 08:34:59",
+  "profile": {
+    "playerID": "0000001377",
+    "name": "CHAO Wei Sheng",
+    "nameFirst": "Wei Sheng",
+    "nameLast": "CHAO",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "0",
+    "height": "175",
+    "weight": "68",
+    "born": "1991-10-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "CHAO Wei Sheng ",
+        "PersKindCode": "D",
+        "TeamAbbrName": "興農二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHAO Wei Sheng ",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640333056638056"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2011",
+        "Acnt": "0000001377",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 13,
+        "PlateAppearances": 47,
+        "HitCnt": 43,
+        "RunBattedINCnt": 5,
+        "ScoreCnt": 4,
+        "HittingCnt": 14,
+        "OneBaseHitCnt": 10,
+        "TwoBaseHitCnt": 4,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 18,
+        "StrikeOutCnt": 7,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3829,
+        "Slg": 0.4186,
+        "Avg": 0.3255,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 10,
+        "FlyOut": 12,
+        "Goao": 0.8333,
+        "Ops": 0.802,
+        "SB": 1.0,
+        "TA": 0.7666,
+        "Ssa": 368.581,
+        "Xbh": 4,
+        "Bbk": 0.571
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "興農二軍",
+        "Engname": "CHAO Wei Sheng ",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641295493136875"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2011",
+        "Acnt": "0000001377",
+        "KindCode": "D",
+        "TeamNo": "AEG022",
+        "TotalTeamGames": 60,
+        "TotalGames": 10,
+        "DefendStationName": "OF",
+        "DefendCnt": 29,
+        "PutoutCnt": 24,
+        "AssistCnt": 4,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9655,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

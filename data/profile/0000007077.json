@@ -1,0 +1,131 @@
+{
+  "playerID": "0000007077",
+  "collectedAt": "2025-11-12 08:25:16",
+  "profile": {
+    "playerID": "0000007077",
+    "name": "KUO Wen Yi",
+    "nameFirst": "Wen Yi",
+    "nameLast": "KUO",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "75",
+    "height": "178",
+    "weight": "90",
+    "born": "2000-11-09",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "KUO Wen Yi",
+        "PersKindCode": "D",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0N265549338980889377/75郭玟毅2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "KUO Wen Yi",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397439407872135"
+        },
+        "Cdt": "2025-01-03T11:02:23",
+        "Mdt": "2025-01-03T11:02:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2024",
+        "Acnt": "0000007077",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 76,
+        "TotalGames": 11,
+        "PitchStarting": 0,
+        "PitchCloser": 11,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 2,
+        "InningPitched": 10.1,
+        "Whip": 1.741,
+        "Era": 6.096,
+        "PlateAppearances": 48,
+        "PitchCnt": 178,
+        "HittingCnt": 10,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 5,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 7,
+        "EarnedRunCnt": 7,
+        "GroundOut": 10,
+        "FlyOut": 13,
+        "Goao": 0.7692,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2702,
+        "Bbk": 2.0,
+        "K9": 4.354,
+        "B9": 6.967,
+        "H9": 8.709
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "KUO Wen Yi",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397746464336174"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2024",
+        "Acnt": "0000007077",
+        "KindCode": "D",
+        "TeamNo": "AJL022",
+        "TotalTeamGames": 76,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 1,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

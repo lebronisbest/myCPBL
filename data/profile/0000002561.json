@@ -1,0 +1,250 @@
+{
+  "playerID": "0000002561",
+  "collectedAt": "2025-11-12 08:16:01",
+  "profile": {
+    "playerID": "0000002561",
+    "name": "Luis Rodriguez",
+    "nameFirst": "Luis",
+    "nameLast": "Rodriguez",
+    "position": "Shortstop",
+    "team": "",
+    "playerNumber": "",
+    "height": "177",
+    "weight": "75",
+    "born": "1970-08-15",
+    "debut": "1999-03-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782053208014948/S0000002561.jpg",
+    "imagePath": "photos\\0000002561.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Luis Rodriguez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782053208014948/S0000002561.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Luis Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435695152688337"
+        },
+        "Cdt": "2021-08-02T12:06:08",
+        "Mdt": "2021-08-02T12:06:08",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000002561",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 58,
+        "PlateAppearances": 221,
+        "HitCnt": 200,
+        "RunBattedINCnt": 14,
+        "ScoreCnt": 33,
+        "HittingCnt": 61,
+        "OneBaseHitCnt": 51,
+        "TwoBaseHitCnt": 5,
+        "ThreeBaseHitCnt": 4,
+        "HomeRunCnt": 1,
+        "TotalBases": 77,
+        "StrikeOutCnt": 25,
+        "StealBaseOKCnt": 13,
+        "Obp": 0.3548,
+        "Slg": 0.385,
+        "Avg": 0.305,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 1,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StealBaseFailCnt": 6,
+        "GroundOut": 73,
+        "FlyOut": 46,
+        "Goao": 1.5869,
+        "Ops": 0.74,
+        "SB": 0.6842,
+        "TA": 0.731,
+        "Ssa": 472.0,
+        "Xbh": 10,
+        "Bbk": 0.64
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Luis Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445975229389907"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002561",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 52,
+        "DefendStationName": "SS",
+        "DefendCnt": 233,
+        "PutoutCnt": 70,
+        "AssistCnt": 152,
+        "ErrorCnt": 11,
+        "JoinDoublePlayCnt": 29,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9527,
+        "TotalYearGames": 58
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Luis Rodriguez",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446764085084655"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000002561",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 93,
+        "TotalGames": 10,
+        "DefendStationName": "2B",
+        "DefendCnt": 40,
+        "PutoutCnt": 19,
+        "AssistCnt": 21,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 5,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 58
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1999": [
+        {
+          "SId": {
+            "Value": "0M015173305362880786"
+          },
+          "Cdt": "2022-01-15T04:48:49",
+          "Mdt": "2022-01-15T04:48:49",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002561",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 167,
+          "HitCnt": 152,
+          "RunBattedINCnt": 13,
+          "HittingCnt": 44,
+          "OneBaseHitCnt": 34,
+          "TwoBaseHitCnt": 5,
+          "ThreeBaseHitCnt": 4,
+          "HomeRunCnt": 1,
+          "TotalBases": 60,
+          "SacrificeHitCnt": 4,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 7,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 3,
+          "StrikeOutCnt": 17,
+          "GroundOuts": 57,
+          "FlyOuts": 39,
+          "Slg": 0.3947,
+          "Obp": 0.3312,
+          "Avg": 0.2894,
+          "Ops": 0.726,
+          "Goao": 1.4615
+        },
+        {
+          "SId": {
+            "Value": "0M015173300634275290"
+          },
+          "Cdt": "2022-01-15T04:48:49",
+          "Mdt": "2022-01-15T04:48:49",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1999",
+          "KindCode": "A",
+          "HitterAcnt": "0000002561",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 54,
+          "HitCnt": 48,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 17,
+          "OneBaseHitCnt": 17,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 17,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 16,
+          "FlyOuts": 7,
+          "Slg": 0.3541,
+          "Obp": 0.4259,
+          "Avg": 0.3541,
+          "Ops": 0.78,
+          "Goao": 2.2857
+        }
+      ]
+    }
+  }
+}

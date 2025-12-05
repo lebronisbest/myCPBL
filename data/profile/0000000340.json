@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000340",
+  "collectedAt": "2025-11-14 09:17:22",
+  "profile": {
+    "playerID": "0000000340",
+    "name": "Nick Green",
+    "nameFirst": "Nick",
+    "nameLast": "Green",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "193",
+    "weight": "91",
+    "born": "1984-08-20",
+    "debut": "2013-08-30",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Nick Green",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Rhinos",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Nick Green",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640544524225721"
+        },
+        "Cdt": "2024-11-20T17:47:33",
+        "Mdt": "2024-11-20T17:47:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000000340",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "PitchStarting": 7,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 1,
+        "InningPitched": 46.1,
+        "Whip": 1.424,
+        "Era": 3.69,
+        "PlateAppearances": 198,
+        "PitchCnt": 680,
+        "HittingCnt": 56,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 23,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 20,
+        "EarnedRunCnt": 19,
+        "GroundOut": 56,
+        "FlyOut": 50,
+        "Goao": 1.12,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3076,
+        "Bbk": 0.565,
+        "K9": 4.467,
+        "B9": 1.942,
+        "H9": 10.877
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Rhinos",
+        "Engname": "Nick Green",
+        "TeamEngAbbrName": "Rhinos",
+        "SId": {
+          "Value": "0O325640968730442494"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000000340",
+        "KindCode": "A",
+        "TeamNo": "AEM011",
+        "TotalTeamGames": 120,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 0,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

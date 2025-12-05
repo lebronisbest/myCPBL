@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003532",
+  "collectedAt": "2025-11-12 08:21:52",
+  "profile": {
+    "playerID": "0000003532",
+    "name": "HO Cheng Yeh",
+    "nameFirst": "Cheng Yeh",
+    "nameLast": "HO",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "178",
+    "weight": "80",
+    "born": "1990-11-01",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

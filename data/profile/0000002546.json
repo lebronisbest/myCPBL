@@ -1,0 +1,282 @@
+{
+  "playerID": "0000002546",
+  "collectedAt": "2025-11-12 08:15:56",
+  "profile": {
+    "playerID": "0000002546",
+    "name": "Takamasa Matsui",
+    "nameFirst": "Takamasa",
+    "nameLast": "Matsui",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1966-08-20",
+    "debut": "1998-03-06",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Takamasa Matsui",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/files/atts/0L087782056035054417/S0000002546.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Takamasa Matsui",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214435036671558060"
+        },
+        "Cdt": "2021-08-02T12:05:02",
+        "Mdt": "2021-08-02T12:05:02",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000002546",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 58,
+        "PlateAppearances": 139,
+        "HitCnt": 118,
+        "RunBattedINCnt": 19,
+        "ScoreCnt": 14,
+        "HittingCnt": 34,
+        "OneBaseHitCnt": 26,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 1,
+        "HomeRunCnt": 1,
+        "TotalBases": 45,
+        "StrikeOutCnt": 17,
+        "StealBaseOKCnt": 4,
+        "Obp": 0.3741,
+        "Slg": 0.3813,
+        "Avg": 0.2881,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 45,
+        "FlyOut": 25,
+        "Goao": 1.8,
+        "Ops": 0.755,
+        "SB": 1.0,
+        "TA": 0.779,
+        "Ssa": 448.135,
+        "Xbh": 8,
+        "Bbk": 1.058
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Takamasa Matsui",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214445890583175055"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002546",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 34,
+        "DefendStationName": "1B",
+        "DefendCnt": 221,
+        "PutoutCnt": 205,
+        "AssistCnt": 11,
+        "ErrorCnt": 5,
+        "JoinDoublePlayCnt": 18,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9773,
+        "TotalYearGames": 47
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Takamasa Matsui",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446851972210830"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002546",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 11,
+        "DefendStationName": "C",
+        "DefendCnt": 64,
+        "PutoutCnt": 51,
+        "AssistCnt": 13,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 9,
+        "StealCnt": 10,
+        "CSPct": 0.4736,
+        "Fpct": 1.0,
+        "TotalYearGames": 47
+      },
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Takamasa Matsui",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446949176196488"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000002546",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 105,
+        "TotalGames": 5,
+        "DefendStationName": "3B",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 47
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0M015184900033380547"
+          },
+          "Cdt": "2022-01-15T05:08:10",
+          "Mdt": "2022-01-15T05:08:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000002546",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 115,
+          "HitCnt": 102,
+          "RunBattedINCnt": 17,
+          "HittingCnt": 32,
+          "OneBaseHitCnt": 24,
+          "TwoBaseHitCnt": 6,
+          "ThreeBaseHitCnt": 1,
+          "HomeRunCnt": 1,
+          "TotalBases": 43,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 10,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 17,
+          "GroundOuts": 35,
+          "FlyOuts": 20,
+          "Slg": 0.4215,
+          "Obp": 0.3739,
+          "Avg": 0.3137,
+          "Ops": 0.796,
+          "Goao": 1.75
+        },
+        {
+          "SId": {
+            "Value": "0M015184905205764051"
+          },
+          "Cdt": "2022-01-15T05:08:10",
+          "Mdt": "2022-01-15T05:08:10",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000002546",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 24,
+          "HitCnt": 16,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 2,
+          "OneBaseHitCnt": 2,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 2,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 0,
+          "GroundOuts": 10,
+          "FlyOuts": 5,
+          "Slg": 0.125,
+          "Obp": 0.375,
+          "Avg": 0.125,
+          "Ops": 0.5,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

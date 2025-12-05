@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007547",
+  "collectedAt": "2025-11-12 08:25:35",
+  "profile": {
+    "playerID": "0000007547",
+    "name": "Spenser WATKINS",
+    "nameFirst": "Spenser",
+    "nameLast": "WATKINS",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "32",
+    "height": "188",
+    "weight": "88",
+    "born": "1992-08-27",
+    "debut": "2025-04-03",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Spenser WATKINS",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TSG Hawks",
+        "AcntImgPath": "/files/atts/0P072572837838545085/32石萬金2025.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Spenser WATKINS",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549947445107934"
+        },
+        "Cdt": "2025-10-08T15:16:33",
+        "Mdt": "2025-10-08T15:16:33",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007547",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "PitchStarting": 15,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 4,
+        "Loses": 7,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 75.2,
+        "Whip": 1.651,
+        "Era": 5.114,
+        "PlateAppearances": 354,
+        "PitchCnt": 1360,
+        "HittingCnt": 97,
+        "HomeRunCnt": 10,
+        "BasesONBallsCnt": 28,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 55,
+        "WildPitchCnt": 7,
+        "BalkCnt": 0,
+        "RunCnt": 54,
+        "EarnedRunCnt": 43,
+        "GroundOut": 93,
+        "FlyOut": 76,
+        "Goao": 1.2236,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3079,
+        "Bbk": 0.6,
+        "K9": 6.541,
+        "B9": 3.33,
+        "H9": 11.537
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TSG Hawks",
+        "Engname": "Spenser WATKINS",
+        "TeamEngAbbrName": "TSG Hawks",
+        "SId": {
+          "Value": "0P281549969794856710"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2025",
+        "Acnt": "0000007547",
+        "KindCode": "A",
+        "TeamNo": "AKP011",
+        "TotalTeamGames": 120,
+        "TotalGames": 15,
+        "DefendStationName": "P",
+        "DefendCnt": 17,
+        "PutoutCnt": 6,
+        "AssistCnt": 11,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 15
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2025": [
+          {
+            "SId": {
+              "Value": "0P281555574410579987"
+            },
+            "Cdt": "2025-10-08T15:25:56",
+            "Mdt": "2025-10-08T15:25:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2025",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007547",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 153,
+            "PitchCnt": 542,
+            "StrikeCnt": 366,
+            "BallCnt": 176,
+            "HittingCnt": 44,
+            "HomeRunCnt": 4,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 7,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 24,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 46,
+            "FlyOuts": 29,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3165,
+            "Whip": null,
+            "Goao": 1.5862
+          },
+          {
+            "SId": {
+              "Value": "0P281555570782963490"
+            },
+            "Cdt": "2025-10-08T15:25:56",
+            "Mdt": "2025-10-08T15:25:56",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2025",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007547",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 201,
+            "PitchCnt": 815,
+            "StrikeCnt": 514,
+            "BallCnt": 301,
+            "HittingCnt": 53,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 21,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 31,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 47,
+            "FlyOuts": 47,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3011,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

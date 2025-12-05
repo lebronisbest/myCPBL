@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003547",
+  "collectedAt": "2025-11-12 08:21:56",
+  "profile": {
+    "playerID": "0000003547",
+    "name": "YANG Jen Hao",
+    "nameFirst": "Jen Hao",
+    "nameLast": "YANG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "165",
+    "weight": "70",
+    "born": "1990-05-22",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

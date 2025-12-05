@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002461",
+  "collectedAt": "2025-11-14 01:10:38",
+  "profile": {
+    "playerID": "0000002461",
+    "name": "Cecilio Guante",
+    "nameFirst": "Cecilio",
+    "nameLast": "Guante",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "97",
+    "born": "1960-02-01",
+    "debut": "1992-06-17",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Cecilio Guante",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Cecilio Guante",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214449538103698627"
+        },
+        "Cdt": "2021-08-02T12:29:12",
+        "Mdt": "2021-08-02T12:29:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1992",
+        "Acnt": "0000002461",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 20,
+        "PitchStarting": 0,
+        "PitchCloser": 20,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 0,
+        "SaveOK": 9,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 34.1,
+        "Whip": 1.019,
+        "Era": 2.359,
+        "PlateAppearances": 137,
+        "PitchCnt": 550,
+        "HittingCnt": 27,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 33,
+        "WildPitchCnt": 2,
+        "BalkCnt": 1,
+        "RunCnt": 13,
+        "EarnedRunCnt": 9,
+        "GroundOut": 32,
+        "FlyOut": 36,
+        "Goao": 0.8888,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2125,
+        "Bbk": 0.272,
+        "K9": 8.65,
+        "B9": 2.097,
+        "H9": 7.077
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Cecilio Guante",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0L214446216476009139"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1992",
+        "Acnt": "0000002461",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 90,
+        "TotalGames": 20,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 3,
+        "AssistCnt": 4,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 20
+      }
+    ]
+  },
+  "splits": {}
+}

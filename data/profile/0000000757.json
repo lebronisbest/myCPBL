@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000757",
+  "collectedAt": "2025-11-14 09:18:05",
+  "profile": {
+    "playerID": "0000000757",
+    "name": "Mike McClendon",
+    "nameFirst": "Mike",
+    "nameLast": "McClendon",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "195",
+    "weight": "103",
+    "born": "1985-04-03",
+    "debut": "2015-06-02",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781983540940572/S0000000757.jpg",
+    "imagePath": "photos\\0000000757.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Mike McClendon",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0L087781983540940572/S0000000757.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Mike McClendon",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325640331408446542"
+        },
+        "Cdt": "2024-11-20T17:47:13",
+        "Mdt": "2024-11-20T17:47:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2015",
+        "Acnt": "0000000757",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 19,
+        "PitchStarting": 18,
+        "PitchCloser": 1,
+        "CompleteGames": 2,
+        "ShoutOut": 1,
+        "NoBaseBalled": 1,
+        "Wins": 10,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 131.0,
+        "Whip": 1.335,
+        "Era": 3.916,
+        "PlateAppearances": 553,
+        "PitchCnt": 1723,
+        "HittingCnt": 159,
+        "HomeRunCnt": 13,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 83,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 63,
+        "EarnedRunCnt": 57,
+        "GroundOut": 190,
+        "FlyOut": 102,
+        "Goao": 1.8627,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2994,
+        "Bbk": 0.228,
+        "K9": 5.702,
+        "B9": 1.099,
+        "H9": 10.923
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Mike McClendon",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0O325641366713402723"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2015",
+        "Acnt": "0000000757",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 19,
+        "DefendStationName": "P",
+        "DefendCnt": 24,
+        "PutoutCnt": 8,
+        "AssistCnt": 16,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 19
+      }
+    ]
+  },
+  "splits": {}
+}

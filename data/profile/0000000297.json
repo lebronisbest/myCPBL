@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000297",
+  "collectedAt": "2025-11-14 09:17:18",
+  "profile": {
+    "playerID": "0000000297",
+    "name": "Takekiyo Kouji",
+    "nameFirst": "Takekiyo",
+    "nameLast": "Kouji",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "82",
+    "born": "1974-11-12",
+    "debut": "2006-08-04",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Takekiyo Kouji",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Takekiyo Kouji",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640327528667108"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2006",
+        "Acnt": "0000000297",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "PitchStarting": 6,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 44.2,
+        "Whip": 1.186,
+        "Era": 3.626,
+        "PlateAppearances": 185,
+        "PitchCnt": 625,
+        "HittingCnt": 43,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 10,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 19,
+        "EarnedRunCnt": 18,
+        "GroundOut": 46,
+        "FlyOut": 63,
+        "Goao": 0.7301,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2574,
+        "Bbk": 0.736,
+        "K9": 3.828,
+        "B9": 2.014,
+        "H9": 8.664
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Takekiyo Kouji",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640839814831831"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2006",
+        "Acnt": "0000000297",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 100,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 1,
+        "AssistCnt": 7,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000006813",
+  "collectedAt": "2025-11-12 08:24:45",
+  "profile": {
+    "playerID": "0000006813",
+    "name": "LAN Yi Cheng",
+    "nameFirst": "Yi Cheng",
+    "nameLast": "LAN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "47",
+    "height": "190",
+    "weight": "90",
+    "born": "1998-05-17",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "D": [
+      {
+        "Name": "LAN Yi Cheng",
+        "PersKindCode": "D",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0N062555245836557048/47藍翊誠2024.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "LAN Yi Cheng",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003396749111179426"
+        },
+        "Cdt": "2025-01-03T11:01:13",
+        "Mdt": "2025-01-03T11:01:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000006813",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 79,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 2.0,
+        "Whip": 4.5,
+        "Era": 36.0,
+        "PlateAppearances": 15,
+        "PitchCnt": 61,
+        "HittingCnt": 3,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 6,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 0,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 8,
+        "EarnedRunCnt": 8,
+        "GroundOut": 4,
+        "FlyOut": 1,
+        "Goao": 4.0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.375,
+        "Bbk": 0.0,
+        "K9": 0.0,
+        "B9": 27.0,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "LAN Yi Cheng",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0P003397673638510760"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000006813",
+        "KindCode": "D",
+        "TeamNo": "AAA022",
+        "TotalTeamGames": 79,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

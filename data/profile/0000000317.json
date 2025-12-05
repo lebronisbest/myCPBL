@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000317",
+  "collectedAt": "2025-11-12 08:36:35",
+  "profile": {
+    "playerID": "0000000317",
+    "name": "Takatsu Shingo",
+    "nameFirst": "Takatsu",
+    "nameLast": "Shingo",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "22",
+    "height": "183",
+    "weight": "81",
+    "born": "1968-11-25",
+    "debut": "2010-03-23",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Takatsu Shingo",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Takatsu Shingo",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325640250573051377"
+        },
+        "Cdt": "2024-11-20T17:47:04",
+        "Mdt": "2024-11-20T17:47:04",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2010",
+        "Acnt": "0000000317",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 40,
+        "PitchStarting": 0,
+        "PitchCloser": 40,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 26,
+        "SaveFail": 6,
+        "ReliefPointCnt": 2,
+        "InningPitched": 43.0,
+        "Whip": 0.86,
+        "Era": 1.883,
+        "PlateAppearances": 168,
+        "PitchCnt": 672,
+        "HittingCnt": 29,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 32,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 13,
+        "EarnedRunCnt": 9,
+        "GroundOut": 53,
+        "FlyOut": 44,
+        "Goao": 1.2045,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.1883,
+        "Bbk": 0.312,
+        "K9": 6.697,
+        "B9": 1.674,
+        "H9": 6.069
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Takatsu Shingo",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0O325641090812092079"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2010",
+        "Acnt": "0000000317",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 120,
+        "TotalGames": 40,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 2,
+        "AssistCnt": 9,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 40
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2010": [
+          {
+            "SId": {
+              "Value": "0O325746736664213231"
+            },
+            "Cdt": "2024-11-20T20:44:33",
+            "Mdt": "2024-11-20T20:44:33",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000317",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 120,
+            "PitchCnt": 477,
+            "StrikeCnt": 309,
+            "BallCnt": 168,
+            "HittingCnt": 22,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 19,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 39,
+            "FlyOuts": 34,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1981,
+            "Whip": null,
+            "Goao": 1.147
+          },
+          {
+            "SId": {
+              "Value": "0O325746731936708745"
+            },
+            "Cdt": "2024-11-20T20:44:33",
+            "Mdt": "2024-11-20T20:44:33",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2010",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000317",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 48,
+            "PitchCnt": 195,
+            "StrikeCnt": 131,
+            "BallCnt": 64,
+            "HittingCnt": 7,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 13,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 10,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1627,
+            "Whip": null,
+            "Goao": 1.4
+          }
+        ]
+      }
+    }
+  }
+}

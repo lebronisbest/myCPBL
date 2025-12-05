@@ -1,0 +1,216 @@
+{
+  "playerID": "0000003860",
+  "collectedAt": "2025-11-12 08:23:32",
+  "profile": {
+    "playerID": "0000003860",
+    "name": "Brian Traxler",
+    "nameFirst": "Brian",
+    "nameLast": "Traxler",
+    "position": "Left-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "120",
+    "born": "1967-09-26",
+    "debut": "1998-07-18",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Brian Traxler",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782173219394081/S0000003860.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Brian Traxler",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832344563218789"
+        },
+        "Cdt": "2024-09-06T23:07:13",
+        "Mdt": "2024-09-06T23:07:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003860",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 43,
+        "PlateAppearances": 149,
+        "HitCnt": 129,
+        "RunBattedINCnt": 21,
+        "ScoreCnt": 17,
+        "HittingCnt": 37,
+        "OneBaseHitCnt": 29,
+        "TwoBaseHitCnt": 6,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 49,
+        "StrikeOutCnt": 22,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.3783,
+        "Slg": 0.3798,
+        "Avg": 0.2868,
+        "DoublePlayBatCnt": 5,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 42,
+        "FlyOut": 29,
+        "Goao": 1.4482,
+        "Ops": 0.758,
+        "SB": 0.0,
+        "TA": 0.6938,
+        "Ssa": 480.821,
+        "Xbh": 8,
+        "Bbk": 0.863
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Brian Traxler",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832350794740926"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003860",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 38,
+        "DefendStationName": "1B",
+        "DefendCnt": 303,
+        "PutoutCnt": 287,
+        "AssistCnt": 12,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 24,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9867,
+        "TotalYearGames": 38
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0O250833331255375214"
+          },
+          "Cdt": "2024-09-06T23:08:52",
+          "Mdt": "2024-09-06T23:08:52",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003860",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 123,
+          "HitCnt": 108,
+          "RunBattedINCnt": 20,
+          "HittingCnt": 32,
+          "OneBaseHitCnt": 24,
+          "TwoBaseHitCnt": 6,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 44,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 15,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 16,
+          "GroundOuts": 31,
+          "FlyOuts": 29,
+          "Slg": 0.4074,
+          "Obp": 0.3821,
+          "Avg": 0.2962,
+          "Ops": 0.789,
+          "Goao": 1.0689
+        },
+        {
+          "SId": {
+            "Value": "0O250833336527769728"
+          },
+          "Cdt": "2024-09-06T23:08:52",
+          "Mdt": "2024-09-06T23:08:52",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003860",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 26,
+          "HitCnt": 21,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 5,
+          "OneBaseHitCnt": 5,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 1,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 3,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 1,
+          "StrikeOutCnt": 6,
+          "GroundOuts": 11,
+          "FlyOuts": 0,
+          "Slg": 0.238,
+          "Obp": 0.36,
+          "Avg": 0.238,
+          "Ops": 0.598,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

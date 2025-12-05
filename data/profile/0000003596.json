@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003596",
+  "collectedAt": "2025-11-12 08:22:08",
+  "profile": {
+    "playerID": "0000003596",
+    "name": "SU Chien Ta",
+    "nameFirst": "Chien Ta",
+    "nameLast": "SU",
+    "position": "Right-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "180",
+    "weight": "100",
+    "born": "1983-06-17",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

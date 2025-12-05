@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000516",
+  "collectedAt": "2025-11-12 08:36:37",
+  "profile": {
+    "playerID": "0000000516",
+    "name": "Joe Cnote",
+    "nameFirst": "Joe",
+    "nameLast": "Cnote",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "185",
+    "weight": "84",
+    "born": "1968-01-22",
+    "debut": "1997-05-01",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Joe Cnote",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Joe Cnote",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449476927422359"
+        },
+        "Cdt": "2021-08-02T12:29:07",
+        "Mdt": "2021-08-02T12:29:07",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000516",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 8,
+        "PitchStarting": 7,
+        "PitchCloser": 1,
+        "CompleteGames": 1,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 45.1,
+        "Whip": 1.522,
+        "Era": 5.161,
+        "PlateAppearances": 204,
+        "PitchCnt": 753,
+        "HittingCnt": 50,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 19,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 25,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 34,
+        "EarnedRunCnt": 26,
+        "GroundOut": 65,
+        "FlyOut": 42,
+        "Goao": 1.5476,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2857,
+        "Bbk": 0.88,
+        "K9": 4.963,
+        "B9": 3.772,
+        "H9": 9.926
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Joe Cnote",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446438145869918"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000516",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 96,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 3,
+        "AssistCnt": 6,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8181,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1997": [
+          {
+            "SId": {
+              "Value": "0M015192307128680998"
+            },
+            "Cdt": "2022-01-15T05:20:29",
+            "Mdt": "2022-01-15T05:20:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000516",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 154,
+            "PitchCnt": 547,
+            "StrikeCnt": 336,
+            "BallCnt": 211,
+            "HittingCnt": 37,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 5,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 22,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 50,
+            "FlyOuts": 30,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2803,
+            "Whip": null,
+            "Goao": 1.6666
+          },
+          {
+            "SId": {
+              "Value": "0M015192302490074402"
+            },
+            "Cdt": "2022-01-15T05:20:29",
+            "Mdt": "2022-01-15T05:20:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1997",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000516",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 50,
+            "PitchCnt": 203,
+            "StrikeCnt": 115,
+            "BallCnt": 88,
+            "HittingCnt": 13,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 12,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3023,
+            "Whip": null,
+            "Goao": 1.25
+          }
+        ]
+      }
+    }
+  }
+}

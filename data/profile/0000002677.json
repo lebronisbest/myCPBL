@@ -1,0 +1,131 @@
+{
+  "playerID": "0000002677",
+  "collectedAt": "2025-11-14 09:18:50",
+  "profile": {
+    "playerID": "0000002677",
+    "name": "Randy Keisler",
+    "nameFirst": "Randy",
+    "nameLast": "Keisler",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "102",
+    "born": "1976-02-24",
+    "debut": "2013-06-02",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Randy Keisler",
+        "PersKindCode": "A",
+        "TeamAbbrName": "U-Lions",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Randy Keisler",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325640528434274389"
+        },
+        "Cdt": "2024-11-20T17:47:32",
+        "Mdt": "2024-11-20T17:47:32",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2013",
+        "Acnt": "0000002677",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "PitchStarting": 5,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 23.1,
+        "Whip": 1.885,
+        "Era": 5.014,
+        "PlateAppearances": 110,
+        "PitchCnt": 407,
+        "HittingCnt": 32,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 12,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 12,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 18,
+        "EarnedRunCnt": 13,
+        "GroundOut": 32,
+        "FlyOut": 22,
+        "Goao": 1.4545,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3265,
+        "Bbk": 1.0,
+        "K9": 4.628,
+        "B9": 4.628,
+        "H9": 12.342
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "U-Lions",
+        "Engname": "Randy Keisler",
+        "TeamEngAbbrName": "U-Lions",
+        "SId": {
+          "Value": "0O325641118003683677"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2013",
+        "Acnt": "0000002677",
+        "KindCode": "A",
+        "TeamNo": "ADD011",
+        "TotalTeamGames": 120,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 1,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

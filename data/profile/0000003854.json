@@ -1,0 +1,283 @@
+{
+  "playerID": "0000003854",
+  "collectedAt": "2025-11-12 08:23:31",
+  "profile": {
+    "playerID": "0000003854",
+    "name": "Troy Afenir",
+    "nameFirst": "Troy",
+    "nameLast": "Afenir",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "95",
+    "born": "1963-09-21",
+    "debut": "1997-06-17",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg",
+    "imagePath": "photos\\0000003854.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Troy Afenir",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Troy Afenir",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214435402745911966"
+        },
+        "Cdt": "2021-08-02T12:05:39",
+        "Mdt": "2021-08-02T12:05:39",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003854",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 34,
+        "PlateAppearances": 95,
+        "HitCnt": 90,
+        "RunBattedINCnt": 11,
+        "ScoreCnt": 11,
+        "HittingCnt": 24,
+        "OneBaseHitCnt": 15,
+        "TwoBaseHitCnt": 5,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 4,
+        "TotalBases": 41,
+        "StrikeOutCnt": 25,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.2826,
+        "Slg": 0.4555,
+        "Avg": 0.2666,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 21,
+        "FlyOut": 23,
+        "Goao": 0.913,
+        "Ops": 0.739,
+        "SB": 1.0,
+        "TA": 0.6716,
+        "Ssa": 442.666,
+        "Xbh": 9,
+        "Bbk": 0.08
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Troy Afenir",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446827362226529"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003854",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 20,
+        "DefendStationName": "C",
+        "DefendCnt": 129,
+        "PutoutCnt": 121,
+        "AssistCnt": 7,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 2,
+        "CaughtStealingCnt": 2,
+        "StealCnt": 21,
+        "CSPct": 0.0869,
+        "Fpct": 0.9922,
+        "TotalYearGames": 27
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Troy Afenir",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446225653761338"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003854",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 5,
+        "DefendStationName": "1B",
+        "DefendCnt": 24,
+        "PutoutCnt": 22,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 4,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 27
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Troy Afenir",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446691923505357"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003854",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 5,
+        "DefendStationName": "OF",
+        "DefendCnt": 3,
+        "PutoutCnt": 3,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 27
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015200408930192834"
+          },
+          "Cdt": "2022-01-15T05:34:00",
+          "Mdt": "2022-01-15T05:34:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003854",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 88,
+          "HitCnt": 83,
+          "RunBattedINCnt": 10,
+          "HittingCnt": 20,
+          "OneBaseHitCnt": 12,
+          "TwoBaseHitCnt": 4,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 4,
+          "TotalBases": 36,
+          "SacrificeHitCnt": 3,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 2,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 24,
+          "GroundOuts": 21,
+          "FlyOuts": 21,
+          "Slg": 0.4337,
+          "Obp": 0.2588,
+          "Avg": 0.2409,
+          "Ops": 0.693,
+          "Goao": 1.0
+        },
+        {
+          "SId": {
+            "Value": "0M015200404202687358"
+          },
+          "Cdt": "2022-01-15T05:34:00",
+          "Mdt": "2022-01-15T05:34:00",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003854",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 7,
+          "HitCnt": 7,
+          "RunBattedINCnt": 1,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 3,
+          "TwoBaseHitCnt": 1,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 5,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 0,
+          "FlyOuts": 2,
+          "Slg": 0.7142,
+          "Obp": 0.5714,
+          "Avg": 0.5714,
+          "Ops": 1.285,
+          "Goao": 0.0
+        }
+      ]
+    }
+  }
+}

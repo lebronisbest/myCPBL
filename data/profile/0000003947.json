@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003947",
+  "collectedAt": "2025-11-14 09:19:45",
+  "profile": {
+    "playerID": "0000003947",
+    "name": "Toshiyuki Hesaka",
+    "nameFirst": "Toshiyuki",
+    "nameLast": "Hesaka",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "80",
+    "born": "1974-07-15",
+    "debut": "2003-03-23",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Toshiyuki Hesaka",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Toshiyuki Hesaka",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449471580593378"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000003947",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "PitchStarting": 1,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 10.0,
+        "Whip": 2.7,
+        "Era": 9.0,
+        "PlateAppearances": 57,
+        "PitchCnt": 215,
+        "HittingCnt": 20,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 13,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 12,
+        "EarnedRunCnt": 10,
+        "GroundOut": 11,
+        "FlyOut": 6,
+        "Goao": 1.8333,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.4081,
+        "Bbk": 0.538,
+        "K9": 11.7,
+        "B9": 6.3,
+        "H9": 18.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Toshiyuki Hesaka",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446233268154972"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000003947",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 100,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {}
+}

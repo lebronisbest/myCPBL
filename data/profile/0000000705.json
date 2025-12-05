@@ -1,0 +1,25 @@
+{
+  "playerID": "0000000705",
+  "collectedAt": "2025-11-12 08:29:58",
+  "profile": {
+    "playerID": "0000000705",
+    "name": "Jorge Perez",
+    "nameFirst": "Jorge",
+    "nameLast": "Perez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "18",
+    "height": "185",
+    "weight": "108",
+    "born": "1979-03-20",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

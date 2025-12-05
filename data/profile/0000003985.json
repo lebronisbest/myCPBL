@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003985",
+  "collectedAt": "2025-11-12 08:24:05",
+  "profile": {
+    "playerID": "0000003985",
+    "name": "Carlos Belliard",
+    "nameFirst": "Carlos",
+    "nameLast": "Belliard",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "183",
+    "weight": "106",
+    "born": "1972-11-04",
+    "debut": "",
+    "nationality": "Dominican Republic",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

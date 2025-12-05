@@ -1,0 +1,132 @@
+{
+  "playerID": "0000003884",
+  "collectedAt": "2025-11-14 09:19:36",
+  "profile": {
+    "playerID": "0000003884",
+    "name": "Carlos Mirabal",
+    "nameFirst": "Carlos",
+    "nameLast": "Mirabal",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "87",
+    "born": "1973-04-24",
+    "debut": "1999-03-18",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087782181661101576/S0000003884.jpg",
+    "imagePath": "photos\\0000003884.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Carlos Mirabal",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782181661101576/S0000003884.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Carlos Mirabal",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214449572941081625"
+        },
+        "Cdt": "2021-08-02T12:29:16",
+        "Mdt": "2021-08-02T12:29:16",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000003884",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 91,
+        "TotalGames": 43,
+        "PitchStarting": 2,
+        "PitchCloser": 41,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 1,
+        "SaveOK": 13,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 91.2,
+        "Whip": 0.96,
+        "Era": 1.865,
+        "PlateAppearances": 356,
+        "PitchCnt": 1159,
+        "HittingCnt": 68,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 20,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 62,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 23,
+        "EarnedRunCnt": 19,
+        "GroundOut": 156,
+        "FlyOut": 48,
+        "Goao": 3.25,
+        "SacrificeHitCnt": 6,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2073,
+        "Bbk": 0.354,
+        "K9": 6.087,
+        "B9": 1.963,
+        "H9": 6.676
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Carlos Mirabal",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214445931466919748"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000003884",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 91,
+        "TotalGames": 43,
+        "DefendStationName": "P",
+        "DefendCnt": 43,
+        "PutoutCnt": 17,
+        "AssistCnt": 26,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 3,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 43
+      }
+    ]
+  },
+  "splits": {}
+}

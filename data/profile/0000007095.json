@@ -1,0 +1,246 @@
+{
+  "playerID": "0000007095",
+  "collectedAt": "2025-11-12 08:25:20",
+  "profile": {
+    "playerID": "0000007095",
+    "name": "Kyle McGowin",
+    "nameFirst": "Kyle",
+    "nameLast": "McGowin",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "25",
+    "height": "191",
+    "weight": "91",
+    "born": "1991-11-27",
+    "debut": "2023-10-08",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kyle McGowin",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kyle McGowin",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003396658325153340"
+        },
+        "Cdt": "2025-01-03T11:01:05",
+        "Mdt": "2025-01-03T11:01:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000007095",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "PitchStarting": 3,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 12.0,
+        "Whip": 1.666,
+        "Era": 7.5,
+        "PlateAppearances": 58,
+        "PitchCnt": 212,
+        "HittingCnt": 18,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 10,
+        "EarnedRunCnt": 10,
+        "GroundOut": 13,
+        "FlyOut": 9,
+        "Goao": 1.4444,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3272,
+        "Bbk": 0.2,
+        "K9": 11.25,
+        "B9": 1.5,
+        "H9": 13.5
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Kyle McGowin",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397040156833733"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000007095",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2023": [
+          {
+            "SId": {
+              "Value": "0P003418940866332252"
+            },
+            "Cdt": "2025-01-03T11:38:13",
+            "Mdt": "2025-01-03T11:38:13",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007095",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 32,
+            "PitchCnt": 112,
+            "StrikeCnt": 75,
+            "BallCnt": 37,
+            "HittingCnt": 13,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 7,
+            "FlyOuts": 2,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4333,
+            "Whip": null,
+            "Goao": 3.5
+          },
+          {
+            "SId": {
+              "Value": "0P003418945138727766"
+            },
+            "Cdt": "2025-01-03T11:38:13",
+            "Mdt": "2025-01-03T11:38:13",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000007095",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 26,
+            "PitchCnt": 98,
+            "StrikeCnt": 65,
+            "BallCnt": 33,
+            "HittingCnt": 5,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 1,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 7,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2,
+            "Whip": null,
+            "Goao": 0.8571
+          }
+        ]
+      }
+    }
+  }
+}

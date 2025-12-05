@@ -1,0 +1,88 @@
+{
+  "playerID": "0000007282",
+  "collectedAt": "2025-11-14 09:32:19",
+  "profile": {
+    "playerID": "0000007282",
+    "name": "CHEN Jiu Teng",
+    "nameFirst": "Jiu Teng",
+    "nameLast": "CHEN",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "173",
+    "weight": "80",
+    "born": "2004-12-20",
+    "debut": "2025-08-24",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0P064568745675158503/陳九登2025.jpg",
+    "imagePath": "photos\\0000007282.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "CHEN Jiu Teng",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0P064568745675158503/陳九登2025.jpg",
+        "IsAvgQualify": null,
+        "Engname": "CHEN Jiu Teng",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P281549954298389346"
+        },
+        "Cdt": "2025-10-08T15:16:34",
+        "Mdt": "2025-10-08T15:16:34",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2025",
+        "Acnt": "0000007282",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 2,
+        "PlateAppearances": 2,
+        "HitCnt": 2,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 0,
+        "HittingCnt": 0,
+        "OneBaseHitCnt": 0,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 0,
+        "StrikeOutCnt": 1,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.0,
+        "Slg": 0.0,
+        "Avg": 0.0,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 1,
+        "FlyOut": 0,
+        "Goao": 0.0,
+        "Ops": 0.0,
+        "SB": 0.0,
+        "TA": 0.0,
+        "Ssa": 0.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

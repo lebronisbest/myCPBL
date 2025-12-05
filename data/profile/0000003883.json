@@ -1,0 +1,189 @@
+{
+  "playerID": "0000003883",
+  "collectedAt": "2025-11-12 08:43:58",
+  "profile": {},
+  "batting": {
+    "A": [
+      {
+        "Name": "Mauricio Gonzalez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Mauricio Gonzalez",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214435417422297243"
+        },
+        "Cdt": "2021-08-02T12:05:41",
+        "Mdt": "2021-08-02T12:05:41",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000003883",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 5,
+        "PlateAppearances": 16,
+        "HitCnt": 16,
+        "RunBattedINCnt": 0,
+        "ScoreCnt": 2,
+        "HittingCnt": 4,
+        "OneBaseHitCnt": 4,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 4,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.25,
+        "Slg": 0.25,
+        "Avg": 0.25,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 0,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 5,
+        "FlyOut": 4,
+        "Goao": 1.25,
+        "Ops": 0.5,
+        "SB": 0.0,
+        "TA": 0.3333,
+        "Ssa": 254.0,
+        "Xbh": 0,
+        "Bbk": 0.0
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Mauricio Gonzalez",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214446849413548134"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003883",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 4,
+        "DefendStationName": "2B",
+        "DefendCnt": 14,
+        "PutoutCnt": 4,
+        "AssistCnt": 9,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9285,
+        "TotalYearGames": 5
+      },
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Mauricio Gonzalez",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0L214445915843091231"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000003883",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 96,
+        "TotalGames": 1,
+        "DefendStationName": "SS",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015200982509117079"
+          },
+          "Cdt": "2022-01-15T05:34:58",
+          "Mdt": "2022-01-15T05:34:58",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000003883",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 16,
+          "HitCnt": 16,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 4,
+          "OneBaseHitCnt": 4,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 4,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 0,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 3,
+          "GroundOuts": 5,
+          "FlyOuts": 4,
+          "Slg": 0.25,
+          "Obp": 0.25,
+          "Avg": 0.25,
+          "Ops": 0.5,
+          "Goao": 1.25
+        }
+      ]
+    }
+  }
+}

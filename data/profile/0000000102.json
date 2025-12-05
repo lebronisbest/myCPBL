@@ -1,0 +1,132 @@
+{
+  "playerID": "0000000102",
+  "collectedAt": "2025-11-14 09:16:50",
+  "profile": {
+    "playerID": "0000000102",
+    "name": "Victor Zambrano",
+    "nameFirst": "Victor",
+    "nameLast": "Zambrano",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "86",
+    "born": "1975-08-06",
+    "debut": "2009-09-01",
+    "nationality": "Venezuela",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781870055346455/S0000000102.jpg",
+    "imagePath": "photos\\0000000102.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Victor Zambrano",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0L087781870055346455/S0000000102.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Victor Zambrano",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640312558238427"
+        },
+        "Cdt": "2024-11-20T17:47:11",
+        "Mdt": "2024-11-20T17:47:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2009",
+        "Acnt": "0000000102",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "PitchStarting": 5,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 2,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 26.2,
+        "Whip": 1.875,
+        "Era": 5.399,
+        "PlateAppearances": 132,
+        "PitchCnt": 457,
+        "HittingCnt": 42,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 5,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 2,
+        "BalkCnt": 1,
+        "RunCnt": 26,
+        "EarnedRunCnt": 16,
+        "GroundOut": 35,
+        "FlyOut": 27,
+        "Goao": 1.2962,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3652,
+        "Bbk": 0.866,
+        "K9": 5.062,
+        "B9": 2.7,
+        "H9": 14.175
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Victor Zambrano",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641009650309822"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2009",
+        "Acnt": "0000000102",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 3,
+        "AssistCnt": 5,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {}
+}

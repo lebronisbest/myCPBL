@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000872",
+  "collectedAt": "2025-11-12 08:34:33",
+  "profile": {
+    "playerID": "0000000872",
+    "name": "Kim Jebin",
+    "nameFirst": "Kim",
+    "nameLast": "Jebin",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "29",
+    "height": "180",
+    "weight": "90",
+    "born": "1982-03-31",
+    "debut": "2007-04-12",
+    "nationality": "South Korea",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Kim Jebin",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/files/atts/0L087782005781483624/S0000000872.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Kim Jebin",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640349498406023"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2007",
+        "Acnt": "0000000872",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "PitchStarting": 6,
+        "PitchCloser": 1,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 27.2,
+        "Whip": 1.951,
+        "Era": 5.204,
+        "PlateAppearances": 142,
+        "PitchCnt": 535,
+        "HittingCnt": 37,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 17,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 15,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 23,
+        "EarnedRunCnt": 16,
+        "GroundOut": 41,
+        "FlyOut": 27,
+        "Goao": 1.5185,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3109,
+        "Bbk": 1.4,
+        "K9": 4.879,
+        "B9": 5.53,
+        "H9": 12.036
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Kim Jebin",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325641401159553062"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2007",
+        "Acnt": "0000000872",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 7,
+        "DefendStationName": "P",
+        "DefendCnt": 11,
+        "PutoutCnt": 3,
+        "AssistCnt": 7,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.909,
+        "TotalYearGames": 7
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2007": [
+          {
+            "SId": {
+              "Value": "0O325764824968679255"
+            },
+            "Cdt": "2024-11-20T21:14:42",
+            "Mdt": "2024-11-20T21:14:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000872",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 112,
+            "PitchCnt": 421,
+            "StrikeCnt": 253,
+            "BallCnt": 168,
+            "HittingCnt": 26,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 13,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 4,
+            "StrikeOutCnt": 10,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 36,
+            "FlyOuts": 22,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2795,
+            "Whip": null,
+            "Goao": 1.6363
+          },
+          {
+            "SId": {
+              "Value": "0O325764829230164768"
+            },
+            "Cdt": "2024-11-20T21:14:42",
+            "Mdt": "2024-11-20T21:14:42",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2007",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000872",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 30,
+            "PitchCnt": 113,
+            "StrikeCnt": 64,
+            "BallCnt": 49,
+            "HittingCnt": 11,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 5,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 5,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.423,
+            "Whip": null,
+            "Goao": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

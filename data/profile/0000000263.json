@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000263",
+  "collectedAt": "2025-11-14 09:17:12",
+  "profile": {
+    "playerID": "0000000263",
+    "name": "Daniel Mota",
+    "nameFirst": "Daniel",
+    "nameLast": "Mota",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "88",
+    "born": "1974-09-28",
+    "debut": "2002-07-11",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Daniel Mota",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Daniel Mota",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214449419103630585"
+        },
+        "Cdt": "2021-08-02T12:29:00",
+        "Mdt": "2021-08-02T12:29:00",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2002",
+        "Acnt": "0000000263",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 3,
+        "PitchStarting": 0,
+        "PitchCloser": 3,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 4.1,
+        "Whip": 2.076,
+        "Era": 6.23,
+        "PlateAppearances": 21,
+        "PitchCnt": 72,
+        "HittingCnt": 7,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 3,
+        "WildPitchCnt": 0,
+        "BalkCnt": 1,
+        "RunCnt": 3,
+        "EarnedRunCnt": 3,
+        "GroundOut": 5,
+        "FlyOut": 4,
+        "Goao": 1.25,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.4666,
+        "Bbk": 0.666,
+        "K9": 6.23,
+        "B9": 4.153,
+        "H9": 14.538
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Daniel Mota",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446312816408878"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2002",
+        "Acnt": "0000000263",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 90,
+        "TotalGames": 3,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 3
+      }
+    ]
+  },
+  "splits": {}
+}

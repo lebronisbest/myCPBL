@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000005",
+  "collectedAt": "2025-11-14 09:16:34",
+  "profile": {
+    "playerID": "0000000005",
+    "name": "AN Chih Hui",
+    "nameFirst": "Chih Hui",
+    "nameLast": "AN",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "181",
+    "weight": "100",
+    "born": "1977-01-31",
+    "debut": "2003-03-08",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "AN Chih Hui",
+        "PersKindCode": "A",
+        "TeamAbbrName": "AGANS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "AN Chih Hui",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214449519093707776"
+        },
+        "Cdt": "2021-08-02T12:29:11",
+        "Mdt": "2021-08-02T12:29:11",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000005",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "PitchStarting": 0,
+        "PitchCloser": 13,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 24.2,
+        "Whip": 1.864,
+        "Era": 9.121,
+        "PlateAppearances": 120,
+        "PitchCnt": 389,
+        "HittingCnt": 35,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 11,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 6,
+        "BalkCnt": 0,
+        "RunCnt": 25,
+        "EarnedRunCnt": 25,
+        "GroundOut": 15,
+        "FlyOut": 45,
+        "Goao": 0.3333,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 6,
+        "PK": 0.0,
+        "Avg": 0.3535,
+        "Bbk": 1.272,
+        "K9": 4.013,
+        "B9": 4.013,
+        "H9": 12.77
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "AGANS",
+        "Engname": "AN Chih Hui",
+        "TeamEngAbbrName": "AGANS",
+        "SId": {
+          "Value": "0L214446178888361274"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000005",
+        "KindCode": "A",
+        "TeamNo": "AJJ011",
+        "TotalTeamGames": 100,
+        "TotalGames": 13,
+        "DefendStationName": "P",
+        "DefendCnt": 2,
+        "PutoutCnt": 0,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 13
+      }
+    ]
+  },
+  "splits": {}
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000817",
+  "collectedAt": "2025-11-14 01:10:14",
+  "profile": {
+    "playerID": "0000000817",
+    "name": "Shad Williams",
+    "nameFirst": "Shad",
+    "nameLast": "Williams",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "182",
+    "weight": "88",
+    "born": "1971-03-10",
+    "debut": "2003-08-10",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Shad Williams",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Shad Williams",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449662313321746"
+        },
+        "Cdt": "2021-08-02T12:29:25",
+        "Mdt": "2021-08-02T12:29:25",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000817",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "PitchStarting": 8,
+        "PitchCloser": 1,
+        "CompleteGames": 2,
+        "ShoutOut": 0,
+        "NoBaseBalled": 1,
+        "Wins": 1,
+        "Loses": 6,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 52.1,
+        "Whip": 1.337,
+        "Era": 5.159,
+        "PlateAppearances": 228,
+        "PitchCnt": 764,
+        "HittingCnt": 54,
+        "HomeRunCnt": 4,
+        "BasesONBallsCnt": 16,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 29,
+        "WildPitchCnt": 2,
+        "BalkCnt": 0,
+        "RunCnt": 36,
+        "EarnedRunCnt": 30,
+        "GroundOut": 68,
+        "FlyOut": 58,
+        "Goao": 1.1724,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.2647,
+        "Bbk": 0.655,
+        "K9": 4.987,
+        "B9": 2.751,
+        "H9": 9.286
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Shad Williams",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446415634591124"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000817",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 9,
+        "DefendStationName": "P",
+        "DefendCnt": 15,
+        "PutoutCnt": 3,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 9
+      }
+    ]
+  },
+  "splits": {}
+}

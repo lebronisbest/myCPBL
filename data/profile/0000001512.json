@@ -1,0 +1,123 @@
+{
+  "playerID": "0000001512",
+  "collectedAt": "2025-11-12 08:35:05",
+  "profile": {
+    "playerID": "0000001512",
+    "name": "HUNG Tzu Chieh",
+    "nameFirst": "Tzu Chieh",
+    "nameLast": "HUNG",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "82",
+    "height": "173",
+    "weight": "75",
+    "born": "1994-02-11",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "HUNG Tzu Chieh",
+        "PersKindCode": "D",
+        "TeamAbbrName": "義大二軍",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "HUNG Tzu Chieh",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640441022158475"
+        },
+        "Cdt": "2024-11-20T17:47:23",
+        "Mdt": "2024-11-20T17:47:23",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2016",
+        "Acnt": "0000001512",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 65,
+        "TotalGames": 20,
+        "PlateAppearances": 48,
+        "HitCnt": 47,
+        "RunBattedINCnt": 7,
+        "ScoreCnt": 4,
+        "HittingCnt": 12,
+        "OneBaseHitCnt": 10,
+        "TwoBaseHitCnt": 2,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 14,
+        "StrikeOutCnt": 10,
+        "StealBaseOKCnt": 0,
+        "Obp": 0.2708,
+        "Slg": 0.2978,
+        "Avg": 0.2553,
+        "DoublePlayBatCnt": 2,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 1,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 12,
+        "FlyOut": 13,
+        "Goao": 0.923,
+        "Ops": 0.569,
+        "SB": 0.0,
+        "TA": 0.3947,
+        "Ssa": 304.319,
+        "Xbh": 2,
+        "Bbk": 0.1
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "義大二軍",
+        "Engname": "HUNG Tzu Chieh",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640839013050929"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2016",
+        "Acnt": "0000001512",
+        "KindCode": "D",
+        "TeamNo": "AEM022",
+        "TotalTeamGames": 65,
+        "TotalGames": 10,
+        "DefendStationName": "1B",
+        "DefendCnt": 58,
+        "PutoutCnt": 56,
+        "AssistCnt": 2,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 4,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {}
+}

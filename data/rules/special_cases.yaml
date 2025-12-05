@@ -1,0 +1,74 @@
+---
+# priority: 숫자가 클수록 먼저 적용 (특수 → 일반 순으로 추가)
+# 기존 규칙은 건드리지 않고 새로운 특수 규칙만 위에 쌓는 것을 목표로 합니다.
+
+# 1) WP/PB는 현재 주자 상태를 기반으로 한 베이스씩 자동 진루로 재구성
+- id: wp_reconstruct_from_state
+  priority: 100
+  when:
+    base_event: "WP"
+  then:
+    action: "reconstruct_from_state"
+
+- id: pb_reconstruct_from_state
+  priority: 100
+  when:
+    base_event: "PB"
+  then:
+    action: "reconstruct_from_state"
+
+# 2) 우익수 평플라이 안타 + 3루 주자 득점 + 1루 주자 2루 (2루 주자 언급 없음)
+- id: rf_line_single_rbi_first_to_second
+  priority: 900
+  when:
+    keywords: ["右外野平飛球", "一壘安打", "1分打點", "三壘跑者", "上二壘"]
+  then:
+    set_event: "S9.3-H;1-2"
+
+# 2-1) 투수가 1루 송구 실책으로 3루 주자 득점, 1루 주자 2루 진루 (2루 주자 언급 없음)
+- id: p_throw1_error_r3_scores_r1_to2
+  priority: 900
+  when:
+    keywords: ["投手", "傳一壘手失誤", "三壘跑者"]
+  then:
+    set_event: "WP.3-H;1-2"
+
+# 3) 좌익수 안타, 3루 주자 득점 + 2루 주자 3루만 명시된 경우 1루 주자 2루로 보정
+- id: lf_single_rbi_first_force
+  priority: 850
+  when:
+    keywords: ["左外野", "一壘安打", "三壘跑者", "上三壘"]
+  then:
+    append_advances: "1-2"
+
+# 3-1) 중견수 플라이성 안타 + 1타점 + 주자 1→2, 2→3, 3→H
+- id: cf_fly_single_rbi_loaded
+  priority: 950
+  when:
+    keywords: ["中外野高飛球", "一壘安打", "1分打點", "三壘跑者", "上三壘", "上二壘"]
+  then:
+    set_event: "S8.3-H;2-3;1-2"
+
+# 5) 내야 땅볼(3→1 아웃)인데 1루주자 2루, 2루주자 3루 모두 언급된 경우
+- id: inf_groundout_both_advances
+  priority: 900
+  when:
+    keywords: ["內野滾地球", "刺殺出局", "一壘跑者", "上二壘", "二壘跑者", "上三壘"]
+  then:
+    set_event: "53/G.2-3;1-2"
+
+# 6) 1루 방향 내야안타 + 2루→3루, 1루→2루가 명시된 경우
+- id: infield_single_first_base_both_adv
+  priority: 900
+  when:
+    keywords: ["內野滾地球", "一壘方向內野安打", "一壘跑者", "上二壘", "二壘跑者", "上三壘"]
+  then:
+    set_event: "S3.2-3;1-2"
+
+# 4) 강제 진루가 명확한 볼넷/사구인데 진루 정보가 없을 때 추가
+- id: force_walk_advances
+  priority: 800
+  when:
+    base_event: "W"
+  then:
+    action: "append_force_advances"

@@ -1,0 +1,246 @@
+{
+  "playerID": "0000006842",
+  "collectedAt": "2025-11-12 08:24:48",
+  "profile": {
+    "playerID": "0000006842",
+    "name": "Michael MARIOT",
+    "nameFirst": "Michael",
+    "nameLast": "MARIOT",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "25",
+    "height": "183",
+    "weight": "90",
+    "born": "1988-10-20",
+    "debut": "2022-08-21",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Michael MARIOT",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Brothers",
+        "AcntImgPath": "/files/atts/0M234420931238878826/麥力德.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Michael MARIOT",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003396818048161238"
+        },
+        "Cdt": "2025-01-03T11:01:20",
+        "Mdt": "2025-01-03T11:01:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2022",
+        "Acnt": "0000006842",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "PitchStarting": 3,
+        "PitchCloser": 2,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 3,
+        "SaveOK": 0,
+        "SaveFail": 1,
+        "ReliefPointCnt": 0,
+        "InningPitched": 18.1,
+        "Whip": 1.472,
+        "Era": 2.945,
+        "PlateAppearances": 82,
+        "PitchCnt": 323,
+        "HittingCnt": 25,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 2,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 11,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 6,
+        "GroundOut": 27,
+        "FlyOut": 15,
+        "Goao": 1.8,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 2,
+        "PK": 0.0,
+        "Avg": 0.3333,
+        "Bbk": 0.363,
+        "K9": 5.4,
+        "B9": 0.981,
+        "H9": 12.272
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Brothers",
+        "Engname": "Michael MARIOT",
+        "TeamEngAbbrName": "Brothers",
+        "SId": {
+          "Value": "0P003397082860603693"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2022",
+        "Acnt": "0000006842",
+        "KindCode": "A",
+        "TeamNo": "ACN011",
+        "TotalTeamGames": 120,
+        "TotalGames": 5,
+        "DefendStationName": "P",
+        "DefendCnt": 7,
+        "PutoutCnt": 0,
+        "AssistCnt": 5,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.7142,
+        "TotalYearGames": 5
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2022": [
+          {
+            "SId": {
+              "Value": "0P003436379265376683"
+            },
+            "Cdt": "2025-01-03T12:07:17",
+            "Mdt": "2025-01-03T12:07:17",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2022",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006842",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 41,
+            "PitchCnt": 153,
+            "StrikeCnt": 103,
+            "BallCnt": 50,
+            "HittingCnt": 10,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 15,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2702,
+            "Whip": null,
+            "Goao": 2.5
+          },
+          {
+            "SId": {
+              "Value": "0P003436374537860196"
+            },
+            "Cdt": "2025-01-03T12:07:17",
+            "Mdt": "2025-01-03T12:07:17",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2022",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006842",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 41,
+            "PitchCnt": 162,
+            "StrikeCnt": 98,
+            "BallCnt": 64,
+            "HittingCnt": 15,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 3,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 12,
+            "FlyOuts": 9,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3947,
+            "Whip": null,
+            "Goao": 1.3333
+          }
+        ]
+      }
+    }
+  }
+}

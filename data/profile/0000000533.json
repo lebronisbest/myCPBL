@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000533",
+  "collectedAt": "2025-11-12 08:33:15",
+  "profile": {
+    "playerID": "0000000533",
+    "name": "Matthew Turner",
+    "nameFirst": "Matthew",
+    "nameLast": "Turner",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "197",
+    "weight": "105",
+    "born": "1967-02-18",
+    "debut": "1999-03-20",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Matthew Turner",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/files/atts/0L087781942006682363/S0000000533.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Matthew Turner",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449600919926814"
+        },
+        "Cdt": "2021-08-02T12:29:20",
+        "Mdt": "2021-08-02T12:29:20",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1999",
+        "Acnt": "0000000533",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 33,
+        "PitchStarting": 0,
+        "PitchCloser": 33,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 3,
+        "Loses": 0,
+        "SaveOK": 15,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 46.2,
+        "Whip": 1.135,
+        "Era": 1.928,
+        "PlateAppearances": 186,
+        "PitchCnt": 619,
+        "HittingCnt": 45,
+        "HomeRunCnt": 3,
+        "BasesONBallsCnt": 8,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 33,
+        "WildPitchCnt": 3,
+        "BalkCnt": 0,
+        "RunCnt": 11,
+        "EarnedRunCnt": 10,
+        "GroundOut": 70,
+        "FlyOut": 27,
+        "Goao": 2.5925,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2616,
+        "Bbk": 0.333,
+        "K9": 6.364,
+        "B9": 1.542,
+        "H9": 8.678
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Matthew Turner",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214445940670114097"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1999",
+        "Acnt": "0000000533",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 92,
+        "TotalGames": 33,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 2,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 33
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1999": [
+          {
+            "SId": {
+              "Value": "0M015169748610327359"
+            },
+            "Cdt": "2022-01-15T04:42:53",
+            "Mdt": "2022-01-15T04:42:53",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000533",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 134,
+            "PitchCnt": 431,
+            "StrikeCnt": 297,
+            "BallCnt": 134,
+            "HittingCnt": 29,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 6,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 25,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 50,
+            "FlyOuts": 21,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2357,
+            "Whip": null,
+            "Goao": 2.3809
+          },
+          {
+            "SId": {
+              "Value": "0M015169743972712862"
+            },
+            "Cdt": "2022-01-15T04:42:53",
+            "Mdt": "2022-01-15T04:42:53",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1999",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000533",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 52,
+            "PitchCnt": 187,
+            "StrikeCnt": 120,
+            "BallCnt": 67,
+            "HittingCnt": 16,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 2,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 8,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 20,
+            "FlyOuts": 6,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3265,
+            "Whip": null,
+            "Goao": 3.3333
+          }
+        ]
+      }
+    }
+  }
+}

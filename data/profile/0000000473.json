@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000473",
+  "collectedAt": "2025-11-12 08:29:55",
+  "profile": {
+    "playerID": "0000000473",
+    "name": "Munenao Kogawa",
+    "nameFirst": "Munenao",
+    "nameLast": "Kogawa",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "178",
+    "weight": "82",
+    "born": "1962-05-23",
+    "debut": "1992-03-25",
+    "nationality": "Japan",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Munenao Kogawa ",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Munenao Kogawa ",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214449716565506508"
+        },
+        "Cdt": "2021-08-02T12:29:31",
+        "Mdt": "2021-08-02T12:29:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1992",
+        "Acnt": "0000000473",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 6,
+        "PitchStarting": 1,
+        "PitchCloser": 5,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 9.1,
+        "Whip": 1.714,
+        "Era": 5.785,
+        "PlateAppearances": 41,
+        "PitchCnt": 134,
+        "HittingCnt": 13,
+        "HomeRunCnt": 0,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StrikeOutCnt": 1,
+        "WildPitchCnt": 0,
+        "BalkCnt": 0,
+        "RunCnt": 6,
+        "EarnedRunCnt": 6,
+        "GroundOut": 10,
+        "FlyOut": 14,
+        "Goao": 0.7142,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.3611,
+        "Bbk": 3.0,
+        "K9": 0.964,
+        "B9": 2.892,
+        "H9": 12.535
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Munenao Kogawa ",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0L214446095501119200"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1992",
+        "Acnt": "0000000473",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 90,
+        "TotalGames": 6,
+        "DefendStationName": "P",
+        "DefendCnt": 1,
+        "PutoutCnt": 0,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 6
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1992": [
+          {
+            "SId": {
+              "Value": "0M015231298398748933"
+            },
+            "Cdt": "2022-01-15T06:25:29",
+            "Mdt": "2022-01-15T06:25:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1992",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000473",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 33,
+            "PitchCnt": 112,
+            "StrikeCnt": 67,
+            "BallCnt": 45,
+            "HittingCnt": 12,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 1,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 6,
+            "FlyOuts": 11,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.4137,
+            "Whip": null,
+            "Goao": 0.5454
+          },
+          {
+            "SId": {
+              "Value": "0M015231293660233446"
+            },
+            "Cdt": "2022-01-15T06:25:29",
+            "Mdt": "2022-01-15T06:25:29",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1992",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000473",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 8,
+            "PitchCnt": 19,
+            "StrikeCnt": 16,
+            "BallCnt": 3,
+            "HittingCnt": 1,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 0,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 0,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 4,
+            "FlyOuts": 3,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.1428,
+            "Whip": null,
+            "Goao": 1.3333
+          }
+        ]
+      }
+    }
+  }
+}

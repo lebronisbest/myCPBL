@@ -1,0 +1,674 @@
+content,en,event_group,play_type,sub_type,hit_location,fs1,fs2,fs3,fs4,batter_from,batter_to,batter_out,runner_1b_from,runner_1b_to,runner_1b_out,runner_2b_from,runner_2b_to,runner_2b_out,runner_3b_from,runner_3b_to,runner_3b_out,err1_pos,err2_pos,err3_pos,is_double_play,is_sacrifice
+壞球。,Ball.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 1人出局。,"Hit a left field fly ball; batter out, catch by the left fielder. One out.",pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出界外球。,Foul ball.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 2人出局。,"Hit an infield fly ball; batter out, caught by the second baseman. Two outs.",pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+好球沒揮棒。,Called strike; batter did not swing.,no_play,,,,,,,,B,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 3人出局。,"Hit a right field fly ball; batter out, caught by the right fielder. Three outs.",pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。,Swinging strike.,no_play,,,,,,,,B,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 1人出局。,Ground ball to the infield; batter out at first base.,pa_play,ground_out,,GM,6,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：王奕凱=>江忠城。,Pitcher change: Wang Yikai to Jiang Zhongcheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代跑：胡金龍=>陳重廷。,Pinch runner: Chen Zhong-ting for Hu Jinlong.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。二壘殘壘。,Swing and miss. Batter out - strikeout. 3 outs recorded. Runner on second base remains.,pa_play,strikeout,,,,,,,B,,true,,,false,2,,false,,,false,,,,false,false
+更換守備：陳重廷-=>二壘手。,Defensive change: Chen Zhong-ting to second base.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：布雷克=>林子崴。,Pitcher change: Blake to Lin Zi-wei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。,Hit to left field for a fly ball; batter out on a fly ball catch by left fielder. 3 outs.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：江忠城=>李振昌。,Pitcher change: Jiang Zhongcheng to Li Zhenchang.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 2人出局。,Hit to right field for a fly ball; batter out on a fly ball catch by right fielder. 2 outs.,pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 3人出局。,Ground ball to the infield; batter - shortstop. Throw to first base for the out.,pa_play,ground_out,,GM,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：邱浩鈞=>劉軒荅。,Pitcher change: Chiu Hao-chun to Liu Xuan-da.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，一壘手 接球失誤上一壘。,"Ground ball to the infield; first baseman misplays the ball, batter reaches on error to first.",pa_play,error,,GM,3,,,,B,1,false,,,false,,,false,,,false,3,,,false,false
+更換代跑：許基宏=>張仁瑋。,Pinch runner: Xu Ji-hong to Zhang Ren-wei.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者張仁瑋-游擊手  傳二壘手封殺出局 3人出局。一壘殘壘。,"Ground ball to the infield; runner on first (Zhang Ren-wei) advances on the relay to second, but second baseman tags him out; three outs recorded; one on first remains.",pa_play,fielders_choice,,GM,6,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+比賽結束,Game over.,game_end,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出游擊方向內野安打。 二壘跑者邱智呈 上三壘。,"Ground ball to the infield, infield single toward the shortstop direction. The second base runner Chiu Zhi-Cheng advances to third.",pa_play,single,,GM,6,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。1分打點。 三壘跑者邱智呈回本壘得分。 一壘跑者陳傑憲 上二壘。,"A right-field line drive single. RBI. Third baseman Chiu Zhi-Cheng scores from third. The baserunner on first, Chen Jie-Hsien, advances to second.",pa_play,single,,FR,9,,,,B,1,false,1,2,false,,,false,3,H,false,,,,false,false
+教練暫停,Timeout by the coach.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 內野高飛球出局。 2人出局。,Hit a pop fly to the infield; batter is out on a pop out to the third baseman.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。一、二壘殘壘。,Ground ball to the infield; batter is out on a fielder's choice—throw to first. 3 outs recorded. Runners left on first and second.,pa_play,ground_out,,GM,5,3,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+擊出內野滾地球，擊出二壘方向內野安打。,Ground ball to the infield; batter hits an infield single toward the second-base direction.,pa_play,single,,GM,4,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者王威晨出局-盜壘刺 1人出局。,Ball. Lead-off runner Wang Wei-Chen caught stealing; 1 out.,runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+擊出右外野平飛球，二壘安打 。,Right-field line drive; double.,pa_play,double,,FR,9,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者陳重廷 上二壘。,Ball four. Base on balls. Runner on first base (Chen Chong-ting) advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 飛球接殺出局。 3人出局。一、二壘殘壘。,"Fly ball to the infield, batter- third baseman. Fly ball out. 3 outs. Runners on first and second remain.",pa_play,fly_out,,P,5,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+"更換選手：游擊手-陳聖平=>游擊手-林泓弦。
+更換投手：鄭鈞仁=>邱浩鈞。",Substitution: Shortstop Chen Sheng-ping replaced by Lin Hong-xian. Pitcher Zheng Jun-ren replaced by Qiu Hao-jun.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 1人出局。,Fly ball to center field; batter - center fielder. Fly ball caught for out. 1 out.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 3人出局。,Fly ball to center field; batter - center fielder. Fly ball caught for out. 3 outs.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：伍立辰=>陳冠穎。,Substitution: Wu Li-chen -> Chen Guan-ying (pitcher).,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手 自踩壘包出局。 1人出局。,Ground out to the infield; batter-runner on the first base touched the bag for the out.,pa_play,ground_out,,GM,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-捕手 飛球接殺出局。 2人出局。,Infield pop-up to the infield; batter - catcher. Pop out. 2 outs.,pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 1人出局。,Hit an infield pop-up; batter out on a fly ball caught by the second baseman. 1 out.,pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false
+投手牽制一壘跑者,Pitcher attempts to pick off the runner at first base.,runner_play,pickoff,,,,,,,,,false,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者林岱安-二壘手  傳游擊手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,Ground ball to the infield; 1B runner Lin Taian to 2nd; shortstop to first for the double play; batter is out.,pa_play,ground_out,,GM,4,6,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+擊出左外野高飛球，二壘安打 。,Hit a double to left field.,pa_play,double,,L,7,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 1人出局。,Ground ball to the infield; batter out on a throw to first by the third baseman.,pa_play,ground_out,,GM,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 2人出局。,Swing and miss. Batter struck out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出左外野平飛球， 打者-左外野手 飛球接殺出局。 3人出局。二壘殘壘。,Hit a line drive to left field; batter out on a line drive caught by the left fielder. 3 outs. Runner left on second base.,pa_play,line_out,,L,7,,,,B,,true,,,false,2,,false,,,false,,,,false,false
+擊出左外野平飛球，二壘安打 。,Hit a line drive to left field for a double.,pa_play,double,,L,7,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 2人出局。,Ground ball to the infield; batter out at first on a throw from the second baseman to the first baseman. Two outs.,pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 3人出局。,Ground ball to the infield; batter out at first on a throw from the second baseman to the first baseman. Three outs.,pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 1人出局。,Swung and missed. Batter struck out. One out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野滾地球，一壘安打 。,Ground ball to center field; batter singles.,pa_play,single,,GM,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者潘傑楷-游擊手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,Ground ball to the infield; 1B runner Pan Jie-kai — shortstop; throw to second base for the force out. Two outs. Batter out - double play. Three outs.,pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 1人出局。,Fly ball to right field; batter out—flyout by the right fielder.,pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振/遭捕手傳一壘刺殺出局。 2人出局。,Swing and miss; batter struck out; catcher throws to first for the out (uncaught third strike).,pa_play,strikeout,,,2,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。,Swing and miss; batter struck out. Three outs.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。,"Ball. Four balls, walk.",pa_play,walk,,,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者陳俊秀-三壘手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,"Ground ball to the infield. The runner on first, Chen Junxiu, is retired at second on a fielder's choice by the second baseman. Two outs. Batter out - double play. Three outs. Runner on second remains.",pa_play,ground_out,,GM,4,6,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+擊出左外野滾地球，一壘安打 。,"Ground ball to the left side, single.",pa_play,single,,GL,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者林岱安出局-野手接球自踩壘包(二壘) 2人出局。 打者出局-雙殺打。 3人出局。,"Ground ball to the infield. Runner on first, Lin Dai-an, is retired at second on a fielder's choice. Two outs. Batter out - double play. Three outs.",pa_play,ground_out,,GM,4,6,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 2人出局。,Fly ball to the infield; batter out - foul fly caught by the third baseman. Two outs.,pa_play,fly_out,,L,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+好球沒揮棒。 打者出局-三振出局。 1人出局。,Called strike three. Batter out on strikeout. One out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。,Hit a line drive to the right field for a single.,pa_play,single,,L,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。 一壘跑者蘇智傑 上二壘。,"Hit a line drive to left field for a single. Runner on first, Su Zhi-jie, advances to second.",pa_play,single,,FL,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出二壘方向內野安打。 二壘跑者蘇智傑 上三壘。 一壘跑者陳傑憲 上二壘。,Grounded out to the infield; then an infield single to the second-base direction. 2B Su Zhi-jie advances to 3B. 1B runner Chen Jie-xian advances to 2B.,pa_play,single,,GM,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。2分打點。 三壘跑者蘇智傑回本壘得分。 二壘跑者陳傑憲回本壘得分。 一壘跑者林安可 上二壘。,"Hit a fly ball to right field for a single, driving in two runs. 3B Su Zhi-jie scores; 2B Chen Jie-xian scores. 1B Lin An-ke advances to 2B.",pa_play,single,,FR,,,,,B,1,false,1,2,false,2,H,false,3,H,false,,,,false,false
+更換投手：德保拉=>王奕凱。,Pitcher change: De Paula -> Wang Yi-kai.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 二壘跑者林安可 上三壘。趁傳上壘。 一壘跑者潘傑楷 因游擊手 失誤上二壘。,"Fielder's choice; batter reaches 1B. 2B Lin An-ke advances to 3B. 1B Pan Jie-kai advances to 2B due to shortstop error.",pa_play,fielders_choice,,GM,,,,,B,1,false,1,2,false,2,3,false,,,false,6,,,false,false
+擊出左外野高飛球，一壘安打 。1分打點。 三壘跑者林安可回本壘得分。 二壘跑者潘傑楷 上三壘。 一壘跑者林培緯 上二壘。,"Hit a fly ball to left field, a single. 1 RBI. 3B Lin An-ke scores. 2B Pan Jie-kai to 3B. 1B Lin Pei-lin to 2B.",pa_play,single,,FL,,,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false
+擊出內野高飛球， 打者-游擊手 內野高飛球出局。 2人出局。,Hit to the infield; batter pops out to the shortstop. 2 outs.,pa_play,pop_out,,P,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換代打：林祖傑=>胡金龍。,Pinch hitter: Lin Zu-jie -> Hu Jin-long.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。3分打點。 三壘跑者潘傑楷回本壘得分。 二壘跑者林培緯回本壘得分。 一壘跑者陳聖平回本壘得分。,Center field; double; 3 RBI. Pan Jie-kai scores. Lin Pei-lin scores. Chen Sheng-ping scores.,pa_play,double,,FM,,,,,B,2,false,1,H,false,2,H,false,3,H,false,,,,false,false
+擊出右外野高飛球，全壘打。1分打點。,Hit a right-field fly ball for a home run. 1 RBI.,pa_play,home_run,,FR,,,,,B,H,false,,,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-三壘手 飛球接殺出局。 3人出局。一壘殘壘。,"Hit an infield line drive, batter-3B, line out.",pa_play,line_out,,L,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+"更換守備：邱智呈-右外野手=>左外野手。
+更換選手：左外野手-蘇智傑=>右外野手-朱迦恩。
+更換投手：林子崴=>鄭鈞仁。",Defensive substitutions: Qiu Zhiteng moved from right field to left field; Su Zhijie moved from left field to right field; Pitcher Lin Zhiwei to Zheng Junren.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-捕手 界外飛球接殺出局。 1人出局。,"Hit an infield pop-up; batter catcher, pop-out.",pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野平飛球，一壘安打 。,Hit a line-drive to center field for a single.,pa_play,single,,L,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者陳俊秀-三壘手  傳二壘手封殺出局 3人出局。一壘殘壘。,Hit an infield ground ball; batter reaches on fielder's choice. Runner Chen Junxiu forced out at 2nd (5-4).,pa_play,fielders_choice,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+更換投手：李振昌=>伍立辰。,Pitching change: Li Zhenchang to Wu Lichen.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 1人出局。,"Hit an infield ground ball; batter-2B, throw to 1B for the out. 1 out.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：呂彥青=>蔡齊哲。,Pitching change: Lu Yánqīng to Cai Qizhe.,substitution,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 內野高飛球出局。 2人出局。,Hit an infield pop fly; batter out on an infield fly by the second baseman. 2 outs.,pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-捕手  傳一壘手刺殺出局。 3人出局。一、二、三壘殘壘。,"Ground out to the infield. Batter- catcher. Throw to first base for the out. 3 outs recorded. Runners on first, second, and third remain on base.",pa_play,ground_out,,GM,2,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手 傳游擊手  傳一壘手 刺殺出局。 2人出局。,"Ground out to the infield. Batter- pitcher; throw to shortstop, then to first base for the out.",pa_play,ground_out,,GM,1,6,3,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 3人出局。一壘殘壘。,Ground out to the infield. Batter- shortstop; throw to first base for the out. 3 outs recorded. One runner left on first.,pa_play,ground_out,,GM,6,3,,,B,,true,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手接球觸殺出局。 2人出局。,Ground out to the infield. Batter- third baseman; throw to first for the out. 2 outs recorded.,pa_play,ground_out,,GM,5,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。(富邦悍將重播輔助判決-改判) 3人出局。一壘殘壘。,Ground out to the infield. Batter- third baseman; throw to first for the out. (Replay: overturned on review) 3 outs recorded. One runner left on first.,pa_play,ground_out,,GM,5,3,,,B,,true,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者申皓瑋-三壘手  傳二壘手封殺出局 1人出局。趁傳上壘。,Ground out to the infield. Runner on first (Shen Hao-wei) advances to second; batter reaches first on the throw. 1 out recorded.,pa_play,ground_out,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者張育成-游擊手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,Ground out to the infield. Runner on first (Zhang Yu-cheng) out at second; batter out at first; 3 outs recorded.,pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+更換投手：游霆崴=>廖任磊。,Pitcher change: You Ting-wei to Liao Renlei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：許基宏=>張仁瑋。,Pinch-hitter substitution: Xu Ji-hong replaced by Zhang Renwei.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+"更換選手：二壘手-黃韋盛=>二壘手-岳東華。
+更換守備：張仁瑋-=>指定打擊。
+更換投手：王凱程=>呂彥青。",Multiple substitutions: 2B Huang Weisheng was replaced by Yue Donghua; Zhang Renwei becomes designated hitter; pitcher Wang Kaicheng was replaced by Lü Yanqing.,substitution,,player_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野平飛球，一壘安打 。 一壘跑者申皓瑋 上二壘。,"Line drive to left field for a single. Runner on first, Shen Haowei, advances to second.",pa_play,single,,L,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 內野高飛球出局。 1人出局。,Hit an infield pop-out; batter out (caught by the second baseman). 1 out.,pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。1分打點。 二壘跑者申皓瑋回本壘得分。 一壘跑者張育成 上二壘。,Line drive to left field for a single. 1 RBI. Shen Haowei scores from second. Zhang Yucheng advances to second.,pa_play,single,,FL,,,,,B,1,false,1,2,false,2,H,false,,,false,,,,false,false
+擊出中外野平飛球，一壘安打 。 二壘跑者張育成 上三壘。 一壘跑者戴培峰 上二壘。,"Center field line drive for a single. Runner on second, Zhang Yucheng, advances to third. Runner on first, Dai Peifeng, advances to second.",pa_play,single,,FM,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+更換代打：周佳樂=>蔡佳諺。,Pinch-hitter substitution: Zhou Jiale replaced by Cai Jian-an.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。2分打點。 三壘跑者張育成回本壘得分。 二壘跑者戴培峰回本壘得分。 一壘跑者董子恩 上二壘。,Line drive to left field for a single. 2 RBIs. Zhang Yucheng scores from third; Dai Peifeng scores from second. Dong Zien advances from first to second.,pa_play,single,,FL,,,,,B,1,false,1,2,false,2,H,false,3,H,false,,,,false,false
+擦棒被捕球 打者出局-三振出局。 1人出局。,Foul tip caught by the catcher. Batter is out - strikeout. 1 out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振/遭捕手傳一壘刺殺出局。 1人出局。,Swing and miss. Batter out - strikeout / catcher to first base for a tag out. 1 out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手  傳投手刺殺出局。 2人出局。,Ground ball to the infield; batter out at first; throw to the pitcher to record the out.,pa_play,ground_out,,GM,3,1,,,B,1,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出投手方向內野安打。(富邦悍將重播輔助判決-改判),Ground ball to the infield; batter singles toward the pitcher. (Fubon Guardians replay decision – overturned).,pa_play,single,,GM,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。 一壘跑者張育成 上二壘。,Right-field line drive for a single. Runner on first Zhang Yu-cheng advances to second.,pa_play,single,,L,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 2人出局。 一壘跑者戴培峰 上二壘。 二壘跑者張育成 上三壘。,Ground out to the infield; batter out at first. Two outs recorded. Runner on first Dai Pei-feng advances to second. Runner on second Zhang Yu-cheng advances to third.,pa_play,ground_out,,GM,5,3,,,B,1,true,1,2,false,2,3,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。二、三壘殘壘。,Ground out to the infield; batter out at first. Three outs recorded. Runners on second and third remain.,pa_play,ground_out,,GM,5,3,,,B,1,true,,,false,2,,false,3,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。,Ground out to the infield; batter out at first. Three outs recorded.,pa_play,ground_out,,GM,5,3,,,B,1,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者出局-犧牲飛球出局。1分打點。 2人出局。 二壘跑者江坤宇 上三壘。 三壘跑者曾頌恩回本壘得分。,Hit a fly ball to center field; batter is out on a sacrifice fly. 1 RBI. 2 outs. Runner on 2B Jiang Kunyu advances to 3B. Runner on 3B Zeng Songen scores.,pa_play,sacrifice_fly,,FM,,,,,B,,true,,,false,2,3,false,3,H,false,,,,false,true
+"更換選手：右外野手-林哲瑄=>右外野手-周佳樂。
+更換投手：藍愷青=>賴智垣。",Substitution: Right fielder Lin Zhexuan to Right fielder Zhou Jiale. Pitcher Lan Kaixing to Lai Zhiyuan.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+捕手牽制一壘跑者,Catcher picked off the runner on first.,runner_play,pickoff,,,,,,,,,false,1,,true,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者宋晟睿-游擊手  傳二壘手封殺出局 3人出局。趁傳上壘。一、三壘殘壘。,"Ground ball to the infield; runner on 1st Song Shengrui, shortstop, out at 2B on a fielder's choice; batter reaches on a fielder's choice; runners on 1st and 3rd.",pa_play,fielders_choice,,GM,6,4,,,B,1,false,1,2,true,,,false,3,,false,,,,false,false
+更換投手：黃恩賜=>王凱程。,Pitcher change: Huang Enci to Wang Kaicheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：賴智垣=>李吳永勤。,Pitcher change: Lai Zhi-yuan to Li Wu Yongqin.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-一壘手 飛球接殺出局。 1人出局。,Hit a fly ball to the infield; batter is out on a fly ball to the first baseman.,pa_play,pop_out,,P,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 2人出局。,Hit a fly ball to center field; batter is out on a center-field flyout. 2 outs.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者宋晟睿-三壘手  傳二壘手封殺出局 1人出局。 打者出局-雙殺打。 2人出局。,Ground out to the infield; first base runner Song Shengrui - third baseman. Throw to second base for the force out. 1 out. Batter is out - double play. 2 outs.,pa_play,ground_out,,GM,5,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+更換代打：王威晨=>王政順。,Pinch hitter: Wang Wei-chen for Wang Zheng-shun.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，全壘打。2分打點。 一壘跑者黃韋盛回本壘得分。,"Hit a home run to right field. 2 RBIs. The runner on first base, Huang Weisheng, scores.",pa_play,home_run,,FR,,,,,B,H,false,1,H,false,,,false,,,false,,,,false,false
+"更換守備：王政順-=>三壘手。
+更換投手：黃博多=>黃恩賜。",Defensive substitution: Wang Zhengshun to third base. Pitcher change: Huang Boduo to Huang Enci.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 2人出局。,Ground out to the infield; batter - shortstop. Throw to first base for the putout. 2 outs.,pa_play,ground_out,,GM,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：廖任磊=>藍愷青。,Pitcher change: Liao Renlei to Lan Kaiqing.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。,Hit a right-field high fly ball for a single.,pa_play,single,,FR,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，二壘安打 。 一壘跑者曾頌恩 上三壘。,"Hit a left-field high fly ball for a double. The runner on first base, Zeng Songen, advances to third.",pa_play,double,,FL,,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。 一壘跑者許基宏 上二壘。,"Ground ball to the right field for a single. The runner on first, Xu Jihong, advances to second.",pa_play,single,,GR,9,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 二壘跑者許基宏 上三壘。 一壘跑者陳俊秀 上二壘。,Ball four; walk. The runner on second advances to third; the runner on first advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+擊出左外野平飛球，二壘安打 。3分打點。 三壘跑者許基宏回本壘得分。 二壘跑者陳俊秀回本壘得分。 一壘跑者曾頌恩回本壘得分。,Ground ball to the left field for a line drive double. Three RBI. Xu Jihong scores; Chen Junxiu scores; Zeng Songen scores.,pa_play,double,,L,7,,,,B,2,false,1,H,false,2,H,false,3,H,false,,,,false,false
+擊出中外野高飛球，二壘安打 。1分打點。 二壘跑者江坤宇回本壘得分。,Fly out to center field; double. One RBI. Jiang Kunyu scores.,pa_play,double,,FM,8,,,,B,2,false,,,false,2,H,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 2人出局。,Fly ball to left field; batter is out on a catch by the left fielder. Two outs.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出一壘方向內野安打。 二壘跑者詹子賢 上三壘。 一壘跑者宋晟睿 上二壘。,"Ground ball to the infield; infield single toward first base. The runner on second, Zhan Zixian, advances to third. The runner on first, Song Shengrui, advances to second.",pa_play,single,,GM,4,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+擊出內野滾地球，擊出二壘方向內野安打。1分打點。 三壘跑者詹子賢回本壘得分。 二壘跑者宋晟睿 上三壘。 一壘跑者黃韋盛 上二壘。,Ground ball to the infield; infield single toward second base. One RBI. Zhan Zixian scores from third. Song Shengrui advances to third. Huang Weisheng advances to second.,pa_play,single,,GM,4,,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false
+更換投手：力亞士=>游霆崴。,Pitcher change: Li Ya-shi to You Ting-wei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+好球沒揮棒。 打者出局-三振出局。 2人出局。,Called strike; batter struck out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。,Hit a fly ball to center field for a single.,pa_play,single,,FM,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出球(觸擊)， 打者-捕手 飛球接殺出局。 1人出局。,Bunt attempt; fly ball caught for an out by the catcher. 1 out.,pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者詹子賢-游擊手  傳二壘手封殺出局 3人出局。趁傳上壘。一壘殘壘。,Ground ball to the infield; runner on first (Zhan Zijian) out at second as the shortstop to second; batter reaches on a fielder's choice; bases remain with the runner on first.,pa_play,fielders_choice,,GM,6,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+壞球。觸身死球上壘。,"Ball, hit by pitch; batter to first.",pa_play,hit_by_pitch,,,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。 一壘跑者張育成 上二壘。,"Hit a left field fly ball for a single. Runner on first, Zhang Yuchen, advances to second.",pa_play,single,,FL,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。一、二壘殘壘。,Hit a left field high fly ball; batter out on a fly ball to left field. Runners on first and second remain.,pa_play,fly_out,,FL,7,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。,Ground ball to the right side; single.,pa_play,single,,GR,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+界外球(觸擊),Foul ball (foul tip).,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+好球沒揮棒。 一壘跑者陳晨威 盜壘上二壘。,"Ball, did not swing. 1B runner Chen Chen-wei steals second.",runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+更換代打：宋嘉翔=>林智平。,Pinch-hitter: Song Jiaxiang to Lin Zhiping.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：游承勳=>張閔勛。,Pinch-hitter: You Chengxun to Zhang Minxun.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。捕手牽制二壘跑者,Ball. Catcher attempts a pickoff at second base.,runner_play,pickoff,,,,,,,,,false,,,false,2,,false,,,false,,,,false,false
+"更換守備：陳晨威-=>左外野手。
+更換選手：左外野手-董順傑=>二壘手-馮健庭。
+更換守備：林智平-=>一壘手。
+更換守備：張閔勛-=>捕手。",Defensive changes: Chen Chen-wei to left fielder; Substitution: Left fielder Dong Shunjie to second baseman Feng Jian-ting; Defensive changes: Lin Zhiping to first baseman; Defensive changes: Zhang Minxun to catcher.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：朱承洋=>賴胤豪。,Pitcher change: Zhu Chengyang to Lai Yinhao.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+突破僵局上二壘。,"Breakthrough; batter doubles, moving to second base.",pa_play,double,,,,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 3人出局。一、三壘殘壘。,Hit a high fly ball to right field; the batter is retired on a flyout by the right fielder. Three outs recorded. Runners on first and third remain.,pa_play,fly_out,,FR,9,,,,B,,true,1,,false,,,false,3,,false,,,,false,false
+"更換守備：拿莫．伊漾-=>一壘手。
+更換守備：林智勝-=>指定打擊。
+更換投手：吳俊杰=>林子昱。",Defensive substitutions: Namomo Iyan to first baseman. Defensive substitution: Lin Zhisheng to designated hitter. Pitcher change: Wu Junjie for Lin Ziyu.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+"更換選手：游擊手-林承飛=>游擊手-余德龍。
+更換投手：陳冠宇=>朱承洋。",Defensive substitution: Yu Derong in at shortstop for Lin Chengfei. Pitcher change: Chen Guan-yu for Zhu Cheng-yang.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-游擊手 飛球接殺出局。 2人出局。,Hit a fly ball to the infield; the batter is retired on a flyout by the shortstop. Two outs recorded.,pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。 一壘跑者王順和 上二壘。,"Hit a ground ball to right field; the batter singles. The runner on first, Wang Shunhe, advances to second.",pa_play,single,,GR,9,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 3人出局。一、二壘殘壘。,Ground out to the infield; the batter is out at first; runners on first and second remain.,pa_play,ground_out,,GM,4,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+更換投手：林子昱=>陳冠偉。,Pitcher change: Lin Zi-yu for Chen Guan-wei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：陳佳樂=>陳晨威。,Pinch hitter change: Chen Jialei for Chen Chenwei.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。三壘殘壘。,Swing and miss. Batter out - strikeout. 3 outs. Runner on third remains.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,3,,false,,,,false,false
+更換投手：龍聖=>呂偉晟。,Pitcher change: Long-Sheng to Lu Wei-Sheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-游擊手 飛球接殺出局。 2人出局。,Line drive to the infield; batter out on a line drive by the shortstop. 2 outs.,pa_play,line_out,,L,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：呂偉晟=>吳俊杰。,Pitching change: Lu Wei-Sheng to Wu Jun-Jie.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 2人出局。,Ground out to the infield; batter-out on a throw from the third baseman to first base. 2 outs.,pa_play,ground_out,,GM,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，二壘安打 。1分打點。 一壘跑者游承勳回本壘得分。 二壘跑者林政華 趁傳進壘上三壘。,Hit to right field for a double; 1 RBI; runner from first scores; runner on second advances to third.,pa_play,double,,FR,,,,,B,2,false,1,H,false,2,3,false,,,false,,,,false,false
+擊出內野高飛球， 打者-游擊手 飛球接殺出局。 3人出局。三壘殘壘。,"Pop up to the infield; batter - shortstop, pop out. 3 outs. Runner on third remains.",pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,3,,false,,,,false,false
+更換投手：陳克羿=>呂詠臻。,Pitching change: Chen Ke-Yi to Lu Yong-Zhen.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 3人出局。一、二壘殘壘。,Hit a fly ball to center field; batter - center fielder; fly ball for an out. 3 outs in the inning. Runners on first and second remain.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換守備：劉俊緯-=>指定打擊。,Defensive substitution: Liu Jun-wei to designated hitter.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：李超=>郭郁政。,Pitcher change: Li Chao to Guo Yuzheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。 二壘跑者林泓育 上三壘。,Hit a single to center field. Runner Lin Hong-yu on second base advances to third.,pa_play,single,,FM,8,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false
+擊出內野高飛球， 打者-一壘手 界外飛球接殺出局。 2人出局。,Hit an infield fly ball; batter - first baseman; foul fly ball caught for the out. 2 outs.,pa_play,fly_out,,P,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。一、三壘殘壘。,Swing and miss. Batter strikes out. Three outs. Runners on first and third remain.,pa_play,strikeout,,,,,,,B,,true,1,,false,,,false,3,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 2人出局。 一壘跑者李凱威出局-盜壘刺 3人出局。,Swing and miss. Batter out - strikeout. Two outs. First base runner Li Kai-Wei was out on a stolen base attempt (caught stealing). Three outs.,pa_play,strikeout,,,,,,,B,,true,1,,true,,,false,,,false,,,,false,false
+擊出左外野平飛球，一壘安打 。,Hit a line drive to left field for a single.,pa_play,single,,L,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。 一壘跑者林政華 上二壘。,Ground ball to the left side for a single. Runner Lin Zhenghua on first advances to second.,pa_play,single,,GL,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 二壘跑者林政華 上三壘。 一壘跑者成晉 上二壘。,Ball four. Walk. Second base runner Lin Zhenghua to third. First base runner Cheng Jin to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+擦棒被捕球,Foul tip caught.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。1分打點。 三壘跑者林政華回本壘得分。 二壘跑者成晉 上三壘。 一壘跑者梁家榮 上二壘。,Hit a fly ball to center field for a single. RBI: 1. Third base runner Lin Zhenghua scores. Runner on second Cheng Jin advances to third. Runner on first Liang Jiarong advances to second.,pa_play,single,,FM,,,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false
+擊出左外野高飛球， 打者出局-犧牲飛球出局。1分打點。 2人出局。 三壘跑者成晉回本壘得分。,Hit a fly ball to left field; sacrifice fly RBI. Two outs. Third base runner Lin Zhenghua scores.,pa_play,sacrifice_fly,,L,,,,,B,,false,,,false,,,false,3,H,false,,,,false,true
+好球沒揮棒。 打者出局-三振出局。 3人出局。一、二壘殘壘。,Called strike. Batter out - strikeout. Three outs. Runners on first and second left on base.,pa_play,strikeout,,,,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+擊出球(觸擊)， 打者-犧牲短打 投手  傳二壘手刺殺出局。 1人出局。 二壘跑者張政禹 上三壘。,"Sacrifice bunt; batter is out; second baseman makes the putout after the pitcher fielded the bunt. 1 out. The runner on second, Zhang Zhengyu, advances to third.",pa_play,sacrifice_bunt,,GM,1,4,,,B,,true,,,false,2,3,false,,,false,,,,false,true
+擊出左外野平飛球，二壘安打 。1分打點。 三壘跑者張政禹回本壘得分。,Line drive to left field for a double. RBI 1. The third-base runner Zhang Zhengyu scores from third.,pa_play,double,,L,,,,,B,2,false,,,false,,,false,3,H,false,,,,false,false
+更換代跑：吉力吉撈．鞏冠=>林孝程。,Substitution: Pinch runner Lin Xiaocheng replaces Ji Li Gao Gongguan.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 3人出局。二壘殘壘。,Ground out to the infield; batter-shortstop; throw to first base for the out. 3 outs. Runner on second remains.,pa_play,ground_out,,GM,6,3,,,B,,true,,,false,2,,false,,,false,,,,false,false
+更換選手：-林孝程=>捕手-蔣少宏。,Defensive substitution: Lin Xiaocheng replaces catcher Jiang Shaohong.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：陳冠偉=>李超。,Pitcher change: Chen Guan-wei to Li Chao.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出球(觸擊)，趁傳上壘。 二壘跑者張閔勛-投手  傳三壘手觸殺出局(樂天桃猿重播輔助判決-原判) 1人出局。,"Bunted; batter reaches on a fielder's choice. Runner on second, Zhang Minxun, is out at third on a throw to third (replay confirmed the original call). One out.",pa_play,fielders_choice,,GM,1,5,,,B,1,false,,,false,2,3,true,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。 一壘跑者林政華 上二壘。,Ground ball to right field; single. Runner on first advances to second.,pa_play,single,,GR,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出游擊方向內野安打。 一壘跑者曾聖安 上二壘。,"Ground ball to the infield, followed by an infield single to the shortstop direction. Runner on first base 曾聖安 advances to second.",pa_play,single,,GM,6,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。1分打點。 二壘跑者曾聖安回本壘得分。 一壘跑者王順和 上二壘。 二壘跑者王順和-中外野手 傳捕手  傳三壘手 觸殺出局(味全龍重播輔助判決-原判) 1人出局。 一壘跑者李凱威 趁傳進壘上二壘。,"Hit a fly ball to center for a single (RBI). R2 (Zeng Shen An) scores. R1 (Wang Shun Ho) moves to 2B, then is thrown out trying for 3B on 8-2-5 relay. Batter/BR Li Kai-Wei takes 2B on the throw.",pa_play,single,,FM,8,2,5,,B,2,false,1,3,true,2,H,false,,,false,,,,false,false
+擊出右外野高飛球，二壘安打 。1分打點。 二壘跑者李凱威回本壘得分。,"Hit a fly ball to right field for a double with an RBI. The runner on second, 李凱威, scores.",pa_play,double,,FR,9,,,,B,2,false,,,false,2,H,false,,,false,,,,false,false
+更換投手：呂詠臻=>陳冠宇。,Pitcher change: Lu Yongzhen to Chen Guan Yu.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+故意四壞球上壘。,Intentional walk.,pa_play,walk,,,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。1分打點。 二壘跑者郭天信回本壘得分。 一壘跑者吉力吉撈．鞏冠 上三壘。,"Hit a fly ball to center field for a single with an RBI. Runner on 2B (Guo Tianxin) scores. Runner on 1B (Giljegiljaw) to 3B. Runner on 3B holds.",pa_play,single,,FM,8,,,,B,1,false,1,3,false,2,H,false,3,3,false,,,,false,false
+更換代跑：朱育賢=>拿莫．伊漾。,Pinch runner: Zhu Yu-xian replaced by Nammo Iyang.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：黃柏豪=>林智勝。,Pinch hitter: Huang Bo-hao replaced by Lin Zhi-sheng.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。1分打點。 二壘跑者林政華回本壘得分。 一壘跑者成晉 上二壘。,"Hit a left field high-fly ball for a single. 1 RBI. The runner on second, Lin Zhenghua, scores. The runner on first, Cheng Jin, advances to second.",pa_play,single,,FL,,,,,B,1,false,1,2,false,2,H,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者梁家榮-投手 傳游擊手  傳二壘手 封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,"Ground ball to the infield; 1B runner Liang Jiarong (the pitcher) forced at second, then at first for a double play. 2 outs. Batter out - double play. 3 outs. Runner left on second.",pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+更換投手：賴胤豪=>陳柏豪。,Pitching change: Lai Yinhao to Chen Baihao.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代跑：林智勝=>劉俊緯。,Pinch runner: Lin Zhisheng for Liu Junwei.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 1人出局。 二壘跑者劉俊緯 上三壘。,Ground ball to the infield; batter- pitcher; the first baseman tags the batter out. 1 out. The second base runner Liu Junwei advances to third.,pa_play,ground_out,,GM,1,3,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出左外野平飛球，二壘安打 。1分打點。 三壘跑者劉俊緯回本壘得分。,"Left field line drive; a double. 1 RBI. The runner on third, Liu Junwei, scores.",pa_play,double,,L,,,,,B,2,false,,,false,,,false,3,H,false,,,,false,false
+擊出內野滾地球，二壘手 接球失誤上一壘。 二壘跑者王順和 上三壘。,"Ground ball to the infield; the second baseman mishandles the ball, batter reaches on error to first. The runner on second, Wang Shunhe, advances to third.",pa_play,error,,GM,4,,,,B,1,false,,,false,2,3,false,,,false,4,,,false,false
+擊出右外野滾地球，一壘安打 。1分打點。 三壘跑者王順和回本壘得分。 一壘跑者李凱威 上二壘。,"Ground ball to the right field; the batter hits a single to right. 1 RBI. The runner on third, Wang Shunhe, scores. The runner on first, Li Kaiwei, advances to second.",pa_play,single,,GR,9,,,,B,1,false,1,2,false,,,false,3,H,false,,,,false,false
+擊出左外野高飛球，全壘打。1分打點。,"Hit a home run to left field, 1 RBI.",pa_play,home_run,,FL,,,,,B,H,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者張政禹 盜壘上二壘。,Ball. R1 Zhang Zhengyu on first steals second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者游承勳出局-盜壘刺 3人出局。,Ball. R1 You Chengxun is out on a caught stealing to second. 3 outs.,runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手  傳投手刺殺出局。 1人出局。,Grounded to the infield; batter out at first on a throw to the pitcher. 1 out.,pa_play,ground_out,,GM,3,1,,,B,,true,,,false,,,false,,,false,,,,false,false
+壞球。觸身死球上壘。 一壘跑者王順和 上二壘。,"Ball. Hit by pitch, batter to first base. R1 Wang Shunhe to second.",pa_play,hit_by_pitch,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者李凱威-二壘手  傳游擊手封殺出局 1人出局。 二壘跑者王順和 上三壘。,Ground ball to infield; batter reaches on a fielder's choice. R1 Li Kaiwei to second; R2 Wang Shunhe to third. 1 out.,pa_play,fielders_choice,,GM,4,6,,,B,1,false,1,2,true,2,3,false,,,false,,,,false,false
+三壘跑者王順和 因投手  傳一壘手失誤回本壘得分。 一壘跑者張政禹 因投手  傳一壘手失誤上二壘。,3rd base runner Wang Shunhe scores on a pitcher-to-first baseman error. R1 Li Kaiwei to second on the same error.,runner_play,wild_pitch,,,,,,,,,false,1,2,false,,,false,3,H,false,UR,,,false,false
+揮棒落空。 打者出局-三振/遭捕手傳一壘刺殺出局。 2人出局。 二壘跑者張政禹 趁傳進壘上三壘。,Swing and miss. Batter out on strikeout looking. 2 outs. R2 Zhang Zhengyu advances to third on the throw.,pa_play,strikeout,,,,,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出內野平飛球， 打者-三壘手 飛球接殺出局。 1人出局。,"Line drive to the infield, batter-out on a line out to the third baseman.",pa_play,line_out,,L,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 2人出局。,"Ground ball to the infield, batter-out at first on a fielder's choice; 2 outs.",pa_play,ground_out,,GM,1,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者宋嘉翔-三壘手  傳二壘手封殺出局 1人出局。,"Ground ball to the infield, runner on first Song Jiaxiang advances to second but is retired at second on a throw to second; batter reaches on a fielder's choice.",runner_play,fielders_choice,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+一壘跑者游承勳 因投手  傳一壘手失誤上二壘。,"Ground ball to the infield, runner on first You Chengxun advances to second on a pitcher-to-first baseman error; batter reaches on a fielder's choice.",runner_play,,,,5,4,,,,,false,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 3人出局。二壘殘壘。,"Ground ball to the infield, batter-out at first on a throw to first by the second baseman; three outs recorded; runner on second remains on base.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,2,,false,,,false,,,,false,false
+壞球。 一壘跑者王順和 盜壘上二壘。,Ball. Runner on first Wang Shunhe steals second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。二壘殘壘。,"Line drive to left field, batter-out on a fly to the left fielder; runner on second remains on base.",pa_play,fly_out,,FL,7,,,,B,,true,,,false,2,,false,,,false,,,,false,false
+擊出內野高飛球， 打者出局-雙殺打。 1人出局。 一壘跑者梁家榮-一壘手  傳游擊手觸殺出局 2人出局。,"Infield fly, batter-out on a double play; runner on first Liang Jia-rong is out at second on a throw to the shortstop.",pa_play,pop_out,,P,3,6,,,B,,true,1,,true,,,false,,,false,,,,true,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 3人出局。一、二壘殘壘。,Hit a right-field fly ball; the batter - right fielder. Fly ball caught for an out. 3 outs recorded. Runners on first and second left on base.,pa_play,fly_out,,FR,9,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+"更換守備：林子豪-=>一壘手。
+更換投手：黃竣彥=>陳韻文。",Defensive change: Lin Zihao to first base. Pitcher change: Huang Junyan to Chen Yunwen.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 1人出局。,Hit an infield fly ball; batter - third baseman. Fouled pop-out for an out. 1 out.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野滾地球，一壘安打 。2分打點。 三壘跑者魔鷹回本壘得分。 二壘跑者張肇元回本壘得分。,Ground ball to center field; the batter hits a single. 2 RBIs. The 3B runner scores. The 2B runner scores.,pa_play,single,,GM,,,,,B,1,false,,,false,2,H,false,3,H,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者吳念庭出局-野手接球自踩壘包(二壘) 3人出局。一壘殘壘。,"Ground ball to the infield; batter-runner reaches on a fielder's choice. The runner on first, Wu Nian-ting, is out at second on a fielder's choice. Three outs recorded. A runner remains on first.",pa_play,fielders_choice,,GM,6,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+壞球。 一壘跑者潘傑楷 捕手捕逸上二壘。,"Ball; the runner on first, Pan Jie-kai, advances to second on a passed ball by the catcher.",runner_play,passed_ball,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擦棒被捕球 打者出局-三振出局。 2人出局。,Tip of bat caught by catcher; batter is out on strikeout. Two outs recorded.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出界外球。(台鋼雄鷹重播輔助判決-改判),Foul ball. (Video review altered call - overturned).,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：梅賽斯=>髙塩將樹。,Pitcher change: Meses to Takashio Shigeru.,substitution,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球，二壘安打 。(台鋼雄鷹重播輔助判決-原判),Hit to the infield for a fly to the infield; the batter hits a double. (Video review - original ruling).,pa_play,double,,P,6,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 二壘跑者蘇智傑-游擊手  傳三壘手觸殺出局 1人出局。,Ground ball to the infield; batter reaches on a fielder's choice. The 2B runner Su Zhi-jie is out at third on a throw to third baseman. One out recorded.,pa_play,fielders_choice,,GM,6,5,,,B,1,false,,,false,2,3,true,,,false,,,,false,false
+更換投手：髙塩將樹=>黃竣彥。,Pitcher change: from 髙塩將樹 to 黃竣彥.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-三壘手 飛球接殺出局。 3人出局。,Hit a line drive to the infield; batter-out on a line out to the third baseman. 3 outs recorded.,pa_play,line_out,,L,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：黃群=>伍祐城。,Pitcher change: from 黃群 to 伍祐城.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。 一壘跑者陳傑憲 上三壘。 三壘跑者陳傑憲 因右外野手 失誤回本壘得分。 一壘跑者林安可 因右外野手 失誤上三壘。,Hit a line drive to right field for a single. 1B runner 陳傑憲 scores on RF error. Batter 林安可 to third on the error.,pa_play,single,,L,9,,,,B,3,false,1,H,false,,,false,,,false,9,,,false,false
+更換選手：右外野手-曾昱磬=>右外野手-藍寅倫。,Substitution: RF 曾昱磬 replaced by 藍寅倫.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 1人出局。,Ground out: batter hit a ground ball to the infield; pitcher to first for the out. 1 out recorded.,pa_play,ground_out,,GM,1,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換代打：林培緯=>林子豪。,Pinch hitter: 林培緯 -> 林子豪.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。1分打點。 三壘跑者林安可回本壘得分。 一壘跑者林子豪 上二壘。,Hit a right field line drive for a single. 1 RBI. 3B runner 林安可 scores. 1B runner 林子豪 advances to second.,pa_play,single,,L,9,,,,B,1,false,1,2,false,,,false,3,H,false,,,,false,false
+壞球。觸身死球上壘。 一壘跑者陳傑憲 上二壘。,"Ball. Hit by pitch, batter awarded first base. Runner on first, Chen Jie-hsien, advances to second.",pa_play,hit_by_pitch,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出界外球。教練暫停,Foul ball. The coach calls timeout.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。1分打點。 二壘跑者陳傑憲回本壘得分。 一壘跑者林安可 上三壘。 一壘跑者潘傑楷 因右外野手  傳捕手失誤上二壘。,"Ground ball to right field results in a single. 1 RBI. Runner on second, Chen Jiexian, scores from second. Runner on first, Lin An-ke, advances to third. Batter advances to second due to catcher's error.",pa_play,single,,GR,9,,,,B,2,false,1,3,false,2,H,false,,,false,2,,,false,false
+擊出中外野高飛球，二壘安打 。2分打點。 三壘跑者林安可回本壘得分。 二壘跑者潘傑楷回本壘得分。,Center field double. 2 RBI. Lin An-ke scores from third. Pan Jie-kai scores from second.,pa_play,double,,FM,,,,,B,2,false,,,false,2,H,false,3,H,false,,,,false,false
+更換投手：艾速特=>張誠恩。,Pitcher change: Zhang Cheng-en in for Ai Su-te.,substitution,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 界外飛球接殺出局。 2人出局。,"Hit a left field high fly; the batter, a left fielder, makes a catch for the out. Two outs.",pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+"更換選手：二壘手-胡冠俞=>二壘手-林家鋐。
+更換投手：張誠恩=>黃群。",Defensive substitution: Hu Guan-yu is replaced by Lin Jia-hong at second base. Pitcher change: Zhang Cheng-en in for Huang Qun.,substitution,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 3人出局。,"Infield pop fly to the second baseman. The batter, the second baseman, is out. Three outs.",pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。一壘殘壘。,Ground ball to the infield; batter out at first on a 5-3 putout (3B to 1B). 3 outs recorded. Runner on first remains.,pa_play,ground_out,,GM,5,3,,,B,,true,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手 自踩壘包出局。 2人出局。 二壘跑者胡冠俞 上三壘。,Ground ball to the infield; batter out at first on a grounder. 2 outs. Second base runner Hu Guan-yu advances to third.,pa_play,ground_out,,GM,3,,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。三壘殘壘。,Ground ball to the infield; batter out at first on a 5-3 putout. 3 outs recorded. Runner on third remains.,pa_play,ground_out,,GM,5,3,,,B,,true,,,false,,,false,3,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。,Hit to left field; single.,pa_play,single,,FL,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者林祖傑出局-野手接球自踩壘包(二壘) 1人出局。 打者出局-雙殺打。 2人出局。,Ground ball to the infield; runner on first out at second; batter out on a double play.,pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+壞球。 一壘跑者蘇智傑出局-盜壘刺 3人出局。,Ball called; runner on first Su Zhi-jie caught stealing; 3 outs.,runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+裁定壞球-投手。,Ball called — pitcher.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野平飛球，二壘安打 。 一壘跑者魔鷹 上三壘。,Right field line drive; double. Runner on first (Ma Ying) advances to third. Batter to second.,pa_play,double,,FR,,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手 自踩壘包出局。 2人出局。,Grounded to the infield; the batter-runner is out at first base on touching the bag. Two outs.,pa_play,ground_out,,GM,3,,,,B,1,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-游擊手 飛球接殺出局。 1人出局。,Infield pop-up to the infield; batter is out on a catch by the shortstop. One out.,pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-投手 飛球接殺出局。 2人出局。,Infield pop-up to the pitcher; batter is out on a catch by the pitcher. Two outs.,pa_play,pop_out,,P,1,,,,B,,true,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者陳傑憲 投手暴投上二壘。,"Ball. The baserunner on first, Chen Jie-Hsien, advances to second on a wild pitch.",runner_play,wild_pitch,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出三壘方向內野安打。,Grounder to the infield; the batter hits an infield single toward the third-base side.,pa_play,single,,GL,,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。 一壘跑者魔鷹 上三壘。 二壘跑者張肇元 趁傳進壘上三壘。 三壘跑者魔鷹-中外野手 傳二壘手  傳捕手 觸殺出局(台鋼雄鷹重播輔助判決-原判) 1人出局。,Hit to center field; a double. Runner on first Mo Ying thrown out at home (8-4-2). Batter Zhang Zhaoyuan advances to third on the relay.,pa_play,double,,FM,8,4,2,,B,3,false,1,H,true,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。1分打點。 2人出局。 三壘跑者張肇元回本壘得分。,Grounder to the infield; the batter is out at first base on a throw from the second baseman to the first baseman. 1 RBI. Two outs. Third-base runner Zhang Zhaoyuan scores.,pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,3,H,false,,,,false,false
+好球沒揮棒。 打者出局-三振出局。 3人出局。,"Ball, no swing. Batter strikes out. Three outs.",pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 3人出局。一壘殘壘。,Ground out to the infield. Batter - second baseman; first baseman recorded the putout. 3 outs recorded. runner on first remains.,pa_play,ground_out,,GM,4,,,,B,,true,1,,false,,,false,,,false,,,,false,false
+更換投手：黃紹睿=>王躍霖。,Pitcher change: Huang Shaorui to Wang Yue-lin.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 3人出局。二壘殘壘。,Hit to the infield high fly by the third baseman; foul fly caught for an out. 3 outs recorded. runner on second remains.,pa_play,pop_out,,P,5,,,,B,,true,,,false,2,,false,,,false,,,,false,false
+"更換選手：左外野手-陳子豪=>左外野手-冉承霖。
+更換投手：陳禹勳=>陳冠偉。",Substitution: Left fielder Chen Zihao to Ren Chenglin. Pitcher Chen Yuxun to Chen Guanwei.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：曾子祐=>林家鋐。,Pinch-hitter: Zeng Ziyou for Lin Jia-hong.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，二壘安打 。,Ground ball to right field resulting in a double.,pa_play,double,,GR,,,,,,2,false,,,false,,,false,,,false,,,,false,false
+二壘跑者王博玄出局-牽制 3人出局。,Second base runner Wang Bo-xuan is out on a pickoff. Three outs recorded.,runner_play,pickoff,,,,,,,,,false,,,false,2,,true,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手  傳投手刺殺出局。 3人出局。,Ground ball to the infield; batter out on a throw from first baseman to the pitcher.,pa_play,ground_out,,GM,3,1,,,,,true,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者劉基鴻 上二壘。,"Ball; four-ball walk. Runner on first, Liu Ji-hong, advances to second.",pa_play,walk,,,,,,,,1,false,1,2,false,,,false,,,false,,,,false,false
+投手牽制二壘跑者,Pitcher pickoff attempt at second base.,runner_play,pickoff,,,,,,,,,false,,,false,2,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。 二壘跑者劉基鴻 上三壘。 一壘跑者陳子豪 上二壘。,Ground ball to right field; a single. Runner on second Liu Ji-hong advances to third. Runner on first Chen Zi-hao advances to second.,pa_play,single,,GR,9,,,,,1,false,1,2,false,2,3,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者王順和-游擊手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二、三壘殘壘。,Ground ball to the infield; first base runner Wang Shunhe and shortstop; throw to second base for a force out. Two outs. Batter out on a double play. Three outs. Runners on second and third remain.,pa_play,ground_out,,GM,6,4,3,,,,true,1,,true,,,false,,,false,,,,true,false
+揮棒落空。 打者出局-三振出局。 2人出局。 一壘跑者胡冠俞出局-盜壘刺 3人出局。,Swing and miss. Batter struck out. Two outs. First-base runner Hu Guanyu caught stealing.,pa_play,strikeout,,,,,,,B,,true,1,,true,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者胡冠俞-三壘手  傳二壘手封殺出局 3人出局。趁傳上壘。一壘殘壘。,"Grounded to the infield; 1B runner Hu Guan-yu forced out at second. Batter reaches first on fielder's choice. 3 outs.",pa_play,fielders_choice,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-游擊手 飛球接殺出局。 1人出局。,Line drive to the infield; batter is out on a line-drive catch by the shortstop.,pa_play,line_out,,L,6,,,,,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 3人出局。一壘殘壘。,Fly ball to center field; batter is out on a catch by the center fielder. 3 outs. Runner on first remains on first.,pa_play,fly_out,,FM,8,,,,,,true,1,,false,,,false,,,false,,,,false,false
+更換投手：鋼龍=>林子昱。,Pitching change: Ganglong to Lin Zi-yu.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：陳柏清=>黃紹睿。,Pitching change: Chen Bo-ching to Huang Shaorui.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：林子昱=>陳禹勳。,Pitching change: Lin Zi-yu to Chen Yuxun.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出球(觸擊)， 打者-一壘手 界外飛球接殺出局。 1人出局。,Bunt attempt; batter-runner is out on a foul fly caught by the fielder. 1 out.,pa_play,fly_out,,L,3,,,,,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者藍寅倫-投手  傳二壘手封殺出局 2人出局。趁傳上壘。,Grounded to the infield; 1B runner Lan Yinlun to pitcher; thrown to second for a forceout. 2 outs. Runners advance on the throw. Batter takes first on the throw.,pa_play,ground_out,,GM,1,4,,,,1,false,1,,true,,,false,,,false,,,,false,false
+壞球。 一壘跑者李凱威 盜壘上二壘。,Ball. First-base runner Li Kai-wei stole second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。1分打點。 二壘跑者李凱威回本壘得分。,Hit to center field for a single. 1 RBI. The second-base runner Li Kai-wei scores from second.,pa_play,single,,FM,,,,,B,1,false,,,false,2,H,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者朱育賢 上二壘。,Ball. Four balls to base. The batter draws a walk. The first-base runner Zhu Yuxian advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 1人出局。 一壘跑者王博玄 上二壘。,Ground out to the infield. The batter-out is the third baseman; the throw to first baseman for the out. 1 out. The first-base runner Zhu Yuxian advances to second.,pa_play,ground_out,,GM,5,3,,,,,true,1,2,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 2人出局。 一壘跑者王柏融 上二壘。 二壘跑者王博玄 上三壘。,Hit to center field for a fly ball. The batter is out on a catch by the center fielder. 2 outs. The first-base runner Wang Borong advances to second. The second-base runner Wang Boxuan advances to third.,pa_play,fly_out,,FM,8,,,,,,true,1,2,false,2,3,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。二、三壘殘壘。,Swing and miss. Batter strikeout. 3 outs. Runners on second and third left on base.,pa_play,strikeout,,,,,,,,,true,,,false,2,,false,3,,false,,,,false,false
+擊出內野高飛球， 打者-一壘手 飛球接殺出局。 3人出局。,Hit to the infield for a pop fly. The batter is out at first base. 3 outs.,pa_play,pop_out,,P,3,,,,,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者張肇元-三壘手  傳二壘手封殺出局 2人出局。趁傳上壘。,Ground ball to infield; 1B runner forced out at second. Batter reaches first on fielder's choice.,pa_play,fielders_choice,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+更換代跑：胡金龍=>林祖傑。,Pinch runner: Hu Jinlong for Lin Zu-jie.,substitution,pinch_runner,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者林祖傑 投手暴投上二壘。,Ball. The baserunner Lin Zu-jie on first base advances to second on a wild pitch by the pitcher.,runner_play,wild_pitch,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。(統一7-ELEVEn獅重播輔助判決-原判) 3人出局。二壘殘壘。,Ground out to the infield; batter - shortstop to first for the out. (Replay assisted judgment by the Uni-President Lions' 7-Eleven replay) 3 outs. Runner on second remains.,pa_play,ground_out,,GM,6,3,,,B,,true,,,false,2,,false,,,false,,,,false,false
+"更換守備：潘傑楷-三壘手=>一壘手。
+更換守備：林祖傑-=>三壘手。
+更換投手：邱浩鈞=>陳韻文。",Defensive substitutions: Pan Jie-kai moves from third base to first base. Lin Zu-jie moves to third base. Pitching change: Qiu Haojun out; Chen Yunwen in.,substitution,,player_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出球(觸擊)， 打者-犧牲短打 投手  傳二壘手刺殺出局。 1人出局。 一壘跑者陳重羽 上二壘。 二壘跑者陳聖平 上三壘。,"Sacrifice bunt; batter out; runners advance: 1st base runner to 2nd, 2nd base runner to 3rd.",pa_play,sacrifice_bunt,,GM,1,4,,,B,,true,1,2,false,2,3,false,,,false,,,,false,true
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。二、三壘殘壘。,Left field fly out; batter out; three outs recorded. Runners on 2nd and 3rd left on base.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,2,,false,3,,false,,,,false,false
+擊出內野滾地球，擊出游擊方向內野安打。,Ground ball to the infield; infield single toward the shortstop direction.,pa_play,single,,GM,6,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。 一壘跑者成晉 上二壘。,Right field fly ball; single. Runner on first advances to second.,pa_play,single,,FR,9,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 3人出局。一、二壘殘壘。,Ground out to infield; batter - pitcher; throw to first baseman for the out. Three outs recorded. Runners on 1st and 2nd remain.,pa_play,ground_out,,GM,1,3,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 3人出局。,Ground out to infield; batter - pitcher; throw to first baseman for the out. Three outs recorded.,pa_play,ground_out,,GM,1,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者林泓育 上二壘。,Ball four. Base on balls. 1st base runner advances to 2nd.,pa_play,walk,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。 二壘跑者林泓育 上三壘。 一壘跑者廖健富 上二壘。,Ground ball to left field; single. Runner on 2nd advances to 3rd; runner on 1st advances to 2nd.,pa_play,single,,GL,7,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+壞球。四壞球上壘。1分打點。 三壘跑者林泓育回本壘得分。 二壘跑者廖健富 上三壘。 一壘跑者林子偉 上二壘。,Ball. Four balls to a walk. 1 RBI. The 3B runner Lin Hongyu scores from home. The 2B runner Liao Jianfu advances to 3B. The 1B runner Lin Ziwei advances to 2B.,pa_play,walk,,,3,4,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false
+更換投手：蒙德茲=>王鏡銘。,Pitcher change: Mondesi to Wang Jingming.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者出局-犧牲飛球出局。1分打點。 1人出局。 二壘跑者林子偉 上三壘。 三壘跑者廖健富回本壘得分。,"Hit to center field, batter out on sacrifice fly. 1 RBI. 1 out. Runner on second Lin Ziwei advances to third. Runner on third Liao Jianfu scores.",pa_play,sacrifice_fly,,FM,,,,,B,,true,,,false,2,3,false,3,H,false,,,,false,true
+擊出球(觸擊)， 打者-犧牲短打 一壘手  傳二壘手刺殺出局。1分打點。 2人出局。 一壘跑者馬傑森 上二壘。 三壘跑者林子偉回本壘得分。,"Bunt (sacrifice bunt). Batter out on sacrifice bunt. First baseman to second baseman to retire the runner. 1 RBI. Two outs. The runner on first, Jason Ma, advances to second. The runner on third Lin Ziwei scores.",pa_play,sacrifice_bunt,,GR,3,4,,,B,,true,1,2,true,,,false,3,H,false,,,,false,true
+擊出內野高飛球， 打者-三壘手 飛球接殺出局。 3人出局。二壘殘壘。,Hit to the infield fly; batter - third baseman; fly-out. 3 outs. Runner left on second.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：王鏡銘=>林子崴。,Pitcher change: Wang Jingming to Lin Ziwei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手 自踩壘包出局。 3人出局。,Ground ball to the infield; batter - first baseman; batter-runner is out at first on the bag. 3 outs.,pa_play,ground_out,,GR,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：林子崴=>邱浩鈞。,Pitcher change: Lin Ziwei to Qiu Haojun.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者梁家榮 投手暴投上二壘。,Ball. On-base runner Liang Jia-rong advances to second on a wild pitch by the pitcher.,runner_play,wild_pitch,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+一壘跑者邱智呈出局-盜壘刺 2人出局。,On-base runner Qiu Zhicheng is out on a stolen-base attempt (caught stealing). Two outs.,runner_play,caught_stealing,,,,,,,,,false,1,,true,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。一壘殘壘。,Swing and a miss. Batter strikes out. Three outs. A runner remains on first.,pa_play,strikeout,,,,,,,B,,true,1,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 界外飛球接殺出局。 1人出局。,Hit to left field for a high fly ball; batter out on a catch by the left fielder. One out.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 一壘跑者潘傑楷 盜壘上二壘。 二壘跑者潘傑楷 因捕手  傳二壘手失誤上三壘。,"Swing and a miss. Runner on first steals second; advances to third on catcher's throwing error to second baseman.",runner_play,stolen_base,,,,,,,,,false,1,3,false,,,false,,,false,4,,,false,false
+擊出內野滾地球， 打者-投手  傳一壘手刺殺出局。 3人出局。一壘殘壘。,"Ground out to the pitcher; batter out on a ground ball to the pitcher, throw to first for the out. Three outs. A runner remains on first.",pa_play,ground_out,,GM,1,3,,,B,,true,1,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。 一壘跑者陳重廷 上二壘。,Single to center field. Runner Chen Zhongting advances to second base.,pa_play,single,,FM,8,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 1人出局。 二壘跑者陳重廷 上三壘。,Hit to center field for a fly out; batter out on a catch by the center fielder. One out. Runner on second Chen Zhongting advances to third.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出右外野高飛球，三壘安打 。2分打點。 三壘跑者陳重廷回本壘得分。 一壘跑者邱智呈回本壘得分。,"Right-field fly ball, a triple. 2 RBIs. Third baseman Chen Zhong-ting scored from third. First baseman Qiu Zhi-cheng scored from first.",pa_play,triple,,FR,,,,,B,3,false,,,false,,,false,3,H,false,,,,false,false
+擊出右外野平飛球，二壘安打 。1分打點。 三壘跑者陳傑憲回本壘得分。,Right-field line drive for a double. 1 RBI. Third baseman Chen Jie-hsen scored from third.,pa_play,double,,L,9,,,,B,2,false,,,false,,,false,3,H,false,,,,false,false
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 2人出局。 二壘跑者林安可 上三壘。,Ground ball to the infield; batter out at first on a throw from third baseman. Two outs. Second baseman Lin An-ke advanced to third.,pa_play,ground_out,,GM,5,3,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 3人出局。三壘殘壘。,Infield pop-out to third baseman. Out. Runner on third remains on base.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,3,,false,,,,false,false
+擊出內野滾地球，擊出游擊方向場地安打。,Ground ball to the infield; infield single to shortstop.,pa_play,single,,GM,6,,,,B,1,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。 一壘跑者林泓育 上三壘。,"Center-field fly ball for a double. Runner on first, Lin Hong-yu, advances to third.",pa_play,double,,FM,8,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 3人出局。二、三壘殘壘。,"Infield fly ball, batter- second baseman; fly ball caught for out. Three outs. Runners on second and third remain.",pa_play,pop_out,,P,4,,,,B,,true,,,false,2,,false,3,,false,,,,false,false
+擊出球(觸擊)，犧牲短打-一壘手 失誤上一壘。 一壘跑者陳聖平 上二壘。,Sacrifice bunt to first; first baseman commits an error allowing batter to reach first and runner to advance to second.,pa_play,error,,GR,3,,,,B,1,false,1,2,false,,,false,,,false,3,,,false,true
+壞球。四壞球上壘。 一壘跑者廖健富 上二壘。,Ball four. Walk. The 1B runner Liao Jianfu advances to 2B.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出球(觸擊)，趁傳上壘。 一壘跑者林子偉 上二壘。 二壘跑者廖健富-投手  傳三壘手封殺出局 1人出局。,Bunt; batter reaches first on fielder's choice. 1B runner to 2B. 2B runner out at third.,pa_play,fielders_choice,,GM,1,5,,,B,1,false,1,2,false,2,3,true,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者馬傑森-三壘手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,Ground ball to the infield. The 1B runner Mason Ma is thrown out at second by the second baseman; batter is out on a double play.,pa_play,ground_out,,GM,5,4,,,B,,true,1,2,true,,,false,,,false,,,,true,false
+更換投手：威能帝=>陳冠宇。,Pitching change: Wei Nuo Di to Chen Guan Yu.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，二壘手 接球失誤上一壘。,"Ground ball to the infield. The 2B fielder makes an error, allowing the batter to reach 1B.",pa_play,error,,GM,,,,,B,1,false,,,false,,,false,,,false,4,,,false,false
+擊出左外野高飛球，二壘安打 。 一壘跑者林安可 上三壘。,A fly ball to left field. The batter hits a double. The 1B runner Lin An-ke advances to 3B.,pa_play,double,,FL,,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+更換代打：林子豪=>胡金龍。,Pinch hitter: Lin Zihao for Hu Jinlong.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野滾地球，一壘安打 。2分打點。 三壘跑者林安可回本壘得分。 二壘跑者潘傑楷回本壘得分。,Ground ball to center field. The batter hits a single. 2 RBIs. The 3B runner Lin An-ke scores. The 2B runner Pan Jie-kai scores.,pa_play,single,,GM,,,,,B,1,false,,,false,2,H,false,3,H,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 1人出局。 一壘跑者陳俊秀 上二壘。,"Ground out to the infield; batter out on a throw to first by the second baseman. 1 out. Runner on first, Chen Junxiu, advances to second.",pa_play,ground_out,,GM,4,3,,,B,,true,1,2,false,,,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 2人出局。 二壘跑者陳俊秀 上三壘。,The batter hits a fly ball to left field; left fielder catches for the out. 2 outs. Runner on second advances to third.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出內野高飛球， 打者-一壘手 界外飛球接殺出局。 3人出局。三壘殘壘。,The batter hits an infield fly; batter is out at first on a foul pop caught by the first baseman. 3 outs. Runner on third remains.,pa_play,pop_out,,P,3,,,,B,,true,,,false,,,false,3,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。1分打點。 三壘跑者林哲瑄回本壘得分。 一壘跑者戴培峰 上二壘。,"Ground ball to the left side, single. RBI: 1. 3B runner Lin Zhexuan scores. 1B runner Dai Peifeng advances to second.",pa_play,single,,GL,,,,,B,1,false,1,2,false,,,false,3,H,false,,,,false,false
+壞球。 二壘跑者戴培峰 投手暴投上三壘。 一壘跑者范國宸 投手暴投上二壘。,Ball. A wild pitch advances runners: 2B Dai Peifeng to third; 1B Fan Guocen to second.,runner_play,wild_pitch,,,,,,,,,false,1,2,false,2,3,false,,,false,,,,false,false
+擊出中外野平飛球，一壘安打 。2分打點。 三壘跑者戴培峰回本壘得分。 二壘跑者范國宸回本壘得分。,"Line drive to center field, single. RBI: 2. 3B runner Dai Peifeng scores; 2B runner Fan Guocen scores.",pa_play,single,,FM,,,,,B,1,false,,,false,2,H,false,3,H,false,,,,false,false
+更換投手：王奕凱=>蔡齊哲。,Pitcher change: Wang Yikai to Cai Qizhe.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野平飛球，一壘安打 。 一壘跑者董子恩 上二壘。,"Line drive to left field, single. 1B runner Dong Zi-en advances to second.",pa_play,single,,L,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+"更換守備：林哲瑄-=>右外野手。
+更換守備：周佳樂-右外野手=>左外野手。
+更換投手：李吳永勤=>林旺熙。",Defensive substitution: Lin Zhexuan -> Right fielder. Defensive substitution: Zhou Jiale -> Left fielder. Pitcher change: Li Wuyongqin -> Lin Wangxi.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者許基宏 上二壘。,Ball. Four balls for a walk. 1B runner Xu Jihong to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+更換投手：林旺熙=>廖任磊。,Pitcher change: Lin Wangxi to Liao Renlei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。 二壘跑者江坤宇 上三壘。 一壘跑者詹子賢 上二壘。,Hit a ground ball to right field for a single. The runner on second (江坤宇) advances to third. The runner on first (詹子賢) advances to second.,pa_play,single,,GR,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+壞球。四壞球上壘。1分打點。 三壘跑者江坤宇回本壘得分。 二壘跑者詹子賢 上三壘。 一壘跑者宋晟睿 上二壘。,Walk with bases loaded (ball four). 1 RBI. Runner on third (江坤宇) scores; runner on second (詹子賢) advances to third; runner on first (宋晟睿) advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false
+更換代打：岳東華=>黃韋盛。,Pinch hitter substitution: Huang Weisheng for Yue Donghua.,substitution,substitution,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。一、二、三壘殘壘。,Swing and miss. Batter strikes out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+"更換守備：黃韋盛-=>二壘手。
+更換投手：陳琥=>王奕凱。",Defensive substitution: Huang Weisheng to second base; Pitcher change: Chen Hu replaced by Wang Yikai.,substitution,substitution,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：蔡佳諺=>林哲瑄。,Pinch hitter substitution: Lin Zhexuan for Cai Jia-en.,substitution,substitution,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者林哲瑄 投手暴投上二壘。,Ball. The runner on first (林哲瑄) advances to second on a wild pitch.,runner_play,wild_pitch,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+壞球。 二壘跑者林哲瑄 投手暴投上三壘。四壞球上壘。,"Ball. The runner on second (林哲瑄) advances to third on a wild pitch. Ball four, batter awarded a base.",pa_play,walk,,,,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。一、二、三壘殘壘。,Hit a high fly ball to left field; batter is retired on a fly out by the left fielder. Three outs recorded. Bases loaded remain.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，中外野手 接球失誤上一壘。,Hit a fly ball to center field; Center fielder misplayed the ball and the batter reaches on error at first base.,pa_play,error,,FM,8,,,,B,,false,,,false,,,false,,,false,8,,,false,false
+壞球。 一壘跑者許基宏 投手暴投上二壘。,Ball. Runner on first base Xu Ji-hong advances to second on a wild pitch.,runner_play,wild_pitch,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-一壘手 飛球接殺出局。 1人出局。,Hit an infield line drive; batter is out at first base on a line drive caught by the first baseman.,pa_play,line_out,,L,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。 二壘跑者許基宏 上三壘。,Ground ball to left field; single. Runner on second Xu Ji-hong advances to third.,pa_play,single,,GL,7,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false
+更換投手：張奕=>賴智垣。,Pitcher change: Zhang Yi -> Lai Zhi-yuan.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者曾頌恩 上二壘。,Ball. Four balls on the batter; batter awarded a walk. Runner on first advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出中外野平飛球，一壘安打 。2分打點。 三壘跑者許基宏回本壘得分。 二壘跑者曾頌恩回本壘得分。 一壘跑者江坤宇 上二壘。,Center field line drive single; 2 RBI. Xu Ji-hong scores from third; Zeng Song-en scores from second; Jiang Kun-yu advances to second.,pa_play,single,,L,8,,,,B,1,false,1,2,false,2,H,false,3,H,false,,,,false,false
+擊出左外野高飛球，二壘安打 。2分打點。 三壘跑者周佳樂回本壘得分。 一壘跑者李宗賢回本壘得分。,"Hit a fly ball to left field for a double. 2 RBIs. The runner on third, Zhou Jiale, scored. The runner on first, Li Zongxian, scored.",pa_play,double,,FL,,,,,B,2,false,1,H,false,,,false,3,H,false,,,,false,false
+擊出內野滾地球， 一壘跑者岳東華-二壘手  傳游擊手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,"Ground ball to the infield; the runner on first, Yue Donghua, was forced to second; Shortstop turned a double play, batter out on the double play. Three outs.",pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+擊出內野高飛球， 打者-一壘手 界外飛球接殺出局。 1人出局。,"Infield pop-up to first base; the batter, first baseman; foul fly caught for an out. One out.",pa_play,pop_out,,P,3,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 3人出局。一壘殘壘。,"Infield pop-up to the second baseman; the batter, second baseman, fly ball caught for an out. Three outs. One on base remains on first.",pa_play,pop_out,,P,4,,,,B,,true,1,,false,,,false,,,false,,,,false,false
+壞球。觸身死球上壘。 一壘跑者陳俊秀 上二壘。,"Ball four; batter awarded first on a base on balls; the runner on first, Chen Junxiu, advances to second.",pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+揮棒落空。 打者出局-三振出局。 3人出局。一、二壘殘壘。,Swing and miss. Batter strikeout. Three outs. Runners on first and second remain.,pa_play,strikeout,,,,,,,B,,true,1,,false,2,,false,,,false,,,,false,false
+壞球。 一壘跑者李宗賢出局-盜壘刺 2人出局。,"Ball. Runner on first, Li Zongxian, is picked off or caught stealing second.",runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-捕手 界外飛球接殺出局。 3人出局。,Pop out to catcher; foul fly caught for an out. Three outs.,pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，二壘安打 。,"Ground ball to left field, double.",pa_play,double,,GL,,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，擊出三壘方向內野安打。 二壘跑者宋晟睿-三壘手  傳游擊手觸殺出局 1人出局。,"Ground ball to the infield; infield single to the third-base side. The runner on second, Song Shengrui, was tagged out by the shortstop. 1 out.",pa_play,single,,GM,5,6,,,B,1,false,,,false,2,3,true,,,false,,,,false,false
+擊出內野平飛球， 打者-二壘手 飛球接殺出局。 2人出局。,"Line drive to the infield, batter - second baseman; line drive out.",pa_play,line_out,,L,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，全壘打。2分打點。 二壘跑者申皓瑋回本壘得分。,"Left field home run, with 2 RBI. Runner on second base Shen Haowei scores.",pa_play,home_run,,FL,,,,,B,H,false,,,false,2,H,false,,,false,,,,false,false
+更換投手：鄭凱文=>陳琥。,Pitcher change: Zheng Kai-wen to Chen Hu.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+捕手牽制二壘跑者,Catcher pickoff attempt at second base.,runner_play,pickoff,,,,,,,,,false,,,false,2,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 2人出局。 二壘跑者戴培峰 上三壘。,"Ground ball to the infield, batter out at first; runner on second advances to third.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者王念好 上二壘。,Ball four. Walk. Runner on first advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野平飛球，一壘安打 。1分打點。 二壘跑者許基宏回本壘得分。 一壘跑者陳俊秀 上二壘。,"Hit a line drive to left field for a single. RBI: 1. The runner from second, Xu Ji-hong, scores. The runner on first, Chen Junxiu, advances to second.",pa_play,single,,L,7,,,,B,1,false,1,2,false,2,H,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。 二壘跑者陳俊秀 上三壘。 一壘跑者詹子賢 上二壘。,"Hit a line drive to right field for a single. The runner on second, Chen Junxiu, advances to third. The runner on first, Zhan Zixian, advances to second.",pa_play,single,,L,9,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+更換投手：蔡齊哲=>李振昌。,Pitcher change: Cai Qizhe to Li Zhenchang.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：廖任磊=>富藍戈。,Pitcher change: Liao Renlei to Flango.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：李振昌=>陳冠穎。,Pitcher change: Li Zhenchang to Chen Guanying.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-三壘手 飛球接殺出局。 1人出局。,"Hit an infield fly ball; the batter, the third baseman, flies out to catch. One out.",pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者范國宸-二壘手  傳游擊手封殺出局 3人出局。趁傳上壘。一壘殘壘。,"Ground ball to the infield; the runner on first, Fan Guochen, advances to second but is put out by the shortstop; three outs recorded. A baserunner advanced on the throw, leaving a runner on first.",pa_play,ground_out,,GM,4,6,,,,,true,1,2,true,,,false,,,false,,,,false,false
+更換投手：富藍戈=>賴鴻誠。,Pitcher change: Flango -> Lai Hongcheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-三壘手 飛球接殺出局。 2人出局。,Hit an infield line drive; the third baseman caught it for an out. 2 outs recorded.,pa_play,fly_out,,L,5,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。,Hit a deep fly ball to center field for a double.,pa_play,double,,FM,,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。1分打點。 二壘跑者曾頌恩回本壘得分。,Hit a high fly ball to right field for a single. RBI. The runner from second scored.,pa_play,single,,FR,,,,,B,1,false,,,false,2,H,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者江坤宇出局-野手接球自踩壘包(二壘) 3人出局。趁傳上壘。一壘殘壘。,Ground ball to the infield; the first base runner Jiang Kun-yu was out at second on a fielder's choice; three outs recorded. The batter-runner reached on a fielder's choice; one runner left on base.,pa_play,fielders_choice,,GM,4,,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+擊出右外野高飛球，全壘打。2分打點。 一壘跑者張育成回本壘得分。,"Hit a home run to right field; 2 RBI. The runner on first, Zhang Yucheng, scored.",pa_play,home_run,,FR,,,,,B,H,false,1,H,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，二壘安打 。1分打點。 一壘跑者范國宸回本壘得分。,Ground ball to left field for a double; RBI. The runner on first scored.,pa_play,double,,GL,,,,,B,2,false,1,H,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，二壘安打 。1分打點。 二壘跑者董子恩回本壘得分。,"Hit a high fly ball to right field for a double; RBI. The runner on second, Dong Zi-en, scored.",pa_play,double,,FR,,,,,B,2,false,,,false,2,H,false,,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。 二壘跑者周佳樂 上三壘。,"Hit a ground ball to left field for a single; The runner on second, Zhou Jiale, advanced to third.",pa_play,single,,GL,,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false
+"更換守備：邱智呈-右外野手=>左外野手。
+更換守備：朱迦恩-=>右外野手。",Defensive change: Qiu Zhi-Cheng - from right field to left field. Defensive change: Zhu Jia-En - to right field.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：張閔勛=>董順傑。,Pinch hitter: Zhang Minxun for Dong Shunjie.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：成晉=>林政華。,Pinch hitter: Cheng Jin for Lin Zhenghua.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，二壘安打 。,Hit a fly ball to right field for a double.,pa_play,double,,FR,,,,,B,2,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 2人出局。 二壘跑者陳傑憲 上三壘。,"Ground ball to the infield; batter out at first on a throw to first base. Two outs recorded. The runner on second, Chen Jiexian, advances to third.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+擊出中外野高飛球，一壘安打 。1分打點。 三壘跑者陳傑憲回本壘得分。,"Hit a fly ball to center field for a single. RBI: 1. The runner on third, Chen Jiexian, scores.",pa_play,single,,FM,8,,,,B,1,false,,,false,,,false,3,H,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 一壘跑者林子豪-二壘手  傳游擊手封殺出局 3人出局。一壘殘壘。,"Ground ball to the infield; the runner on first advances to second on the play; throw to shortstop forces out at second. Three outs recorded, one left on base.",pa_play,fielders_choice,,GM,4,6,,,B,1,false,1,2,true,,,false,,,false,,,,false,false
+更換投手：劉軒荅=>黃竣彥。,Pitcher change: Liu Xiada to Huang Junyan.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：黃子鵬=>莊昕諺。,Pitcher change: Huang Zipeng to Zhuang Xin-yen.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：莊昕諺=>王志煊。,Pitcher change: Huang Junyan to Wang Zhixuan.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：蘇智傑=>胡金龍。,Pinch hitter substitution: Su Zhijie to Hu Jinlong.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者林立 盜壘上二壘。,Ball. First base runner Lin Li steals second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，二壘安打 。1分打點。 二壘跑者林立回本壘得分。,"Hit a ball to left field for a double. RBI: 1. The runner on second, Lin Li, scores from second.",pa_play,double,,FL,,,,,B,2,false,,,false,2,H,false,,,false,,,,false,false
+擊出內野滾地球， 打者-一壘手  傳投手刺殺出局。 2人出局。 二壘跑者梁家榮 上三壘。,"Ground ball to the infield; batter out at first on a throw from the first baseman to the pitcher. Two outs. The runner on second, Liang Jia-rong, advances to third.",pa_play,ground_out,,GM,3,1,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+壞球。捕手牽制一壘跑者,Ball. Catcher attempts a pickoff at first base.,runner_play,pickoff,,,,,,,,,false,1,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 1人出局。 一壘跑者林子偉 上二壘。,"Ground ball to the infield; batter goes to second on a throw, but the runner on first advances to second. One out. Lin Ziwei advances to second.",pa_play,ground_out,,GM,4,3,,,B,,true,1,2,false,,,false,,,false,,,,false,false
+壞球。 一壘跑者邱智呈 盜壘上二壘。,Ball. First base runner Chiu Zhi Cheng steals second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+更換投手：姚杰宏=>劉軒荅。,Pitcher change: Yao Jiehong to Liu Xuan-da.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 打者-捕手  傳一壘手刺殺出局。 1人出局。,Ground ball to the infield; batter - catcher; throw to first base for the out.,pa_play,ground_out,,GM,2,3,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出界外球。三壘手 接球失誤。,Hit a foul ball. Third baseman misplayed the catch.,runner_play,foul_error,,,,,,,,,false,,,false,,,false,,,false,5,,,false,false
+更換選手：捕手-陳重羽=>捕手-林岱安。,Substitution: Catcher Chen Zhongyu replaced by Lin Da-an.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野平飛球， 打者-二壘手 飛球接殺出局。 3人出局。,Hit a line drive to the infield; the batter was retired on a fly out by the second baseman. Three outs.,pa_play,line_out,,L,4,2,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 二壘跑者林子偉 上三壘。 三壘跑者林泓育-二壘手  傳捕手觸殺出局 2人出局。,"Ground ball to the infield; batter-runner reaches on a fielder's choice. Runner on second, Lin Ziwei, advances to third. Runner on third, Lin Hongyu, is out at home on a throw to the catcher. Two outs.",pa_play,ground_out,,GM,4,2,,,B,1,false,,,false,2,3,false,3,H,true,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 3人出局。一、三壘殘壘。,Hit a deep fly ball to center field; the batter is retired on a fly out by the center fielder. Three outs. Runners on first and third left on base.,pa_play,fly_out,,FM,8,,,,B,,true,1,,false,,,false,,,false,,,,false,false
+一壘跑者潘傑楷出局-牽制 3人出局。,First base runner Pan Jie-kai is picked off. Three outs.,runner_play,pickoff,,,,,,,,,false,1,,true,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者馬傑森 上二壘。,"Ball four, walk. First base runner Mason advances to second.",pa_play,walk,,,,,,,,1,false,1,2,false,,,false,,,false,,,,false,false
+更換投手：胡智爲=>姚杰宏。,Substitution: Pitcher Hu Zhiwei replaced by Yao Jiehong.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出左外野高飛球，一壘安打 。1分打點。 二壘跑者陳重廷回本壘得分。 一壘跑者邱智呈 上二壘。,"Batter hits a fly ball to left field for a single, driving in a run; the runner from second scores, and the runner on first advances to second.",pa_play,single,,FL,,,,,B,1,false,1,2,false,2,H,false,,,false,,,,false,false
+更換代跑：胡金龍=>朱迦恩。,Pinch runner: Zhu Jia-en for Hu Jinlong.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 二壘跑者邱智呈 上三壘。 一壘跑者朱迦恩-二壘手  傳游擊手封殺出局 1人出局。 三壘跑者邱智呈 因游擊手  傳一壘手失誤回本壘得分。,"Ground ball to the infield, batter reaches on a fielder's choice. Runner from second advances and scores on a throwing error; runner on first is forced out at second on the 4-6 putout.",pa_play,fielders_choice,,GM,4,6,,,B,1,false,1,2,true,2,H,false,,,,6,,,false,false
+擊出內野滾地球，趁傳上壘。 二壘跑者邱智呈 上三壘。 一壘跑者朱家恩-二壘手  傳游擊手封殺出局 1人出局。 三壘跑者邱智呈 因游擊手  傳一壘手失誤回本壘得分。,"Ground ball to the infield, batter reaches on a fielder's choice. Runner from second advances and scores on a throwing error; runner on first is forced out at second on the 4-6 putout.",pa_play,fielders_choice,,GM,4,6,,,B,1,false,1,2,true,2,H,false,,,,6,,,false,false
+壞球。 一壘跑者陳傑憲 盜壘上二壘。,"Ball. The lead-off batter on first, Chen Jie-han, steals second base.",runner_play,stolen_base,,,,,,,B,,false,1,2,false,,,false,,,false,,,,false,false
+擊出左外野滾地球，一壘安打 。1分打點。 二壘跑者陳傑憲回本壘得分。(樂天桃猿重播輔助判決-原判),Ground ball to left field; batter hits a single with an RBI; runner from second scores.,pa_play,single,,GM,,,,,B,1,false,,,false,2,H,false,,,false,,,,false,false
+擊出左外野高飛球，二壘安打 。 一壘跑者潘傑楷 上三壘。,Hit to left field for a double; the runner on first advances to third.,pa_play,double,,FL,,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+更換投手：王志煊=>蘇俊璋。,Pitcher change: Wang Zhixuan replaced by Su Junzhang.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-捕手 界外飛球接殺出局。 3人出局。二、三壘殘壘。,Infield pop-out: batter out on a foul fly caught by the catcher; runners on second and third remain. Three outs recorded.,pa_play,pop_out,,P,2,,,,B,,true,,,false,2,,false,3,,false,,,,false,false
+"更換守備：林家鋐-=>二壘手。
+更換選手：-藍寅倫=>捕手-吳柏萱。",Defensive change: Lin Jia-hong to second baseman. Substitution: Lan Yinlun to catcher Wu Boxuan.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野平飛球，一壘安打 。 一壘跑者陳子豪 因右外野手 失誤上二壘。,"Hit a line drive to right field for a single. The baserunner on first, Chen Zihao, advanced to second on an error by the right fielder.",pa_play,single,,FR,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代跑：陳子豪=>冉承霖。,Pinch runner: Ran Chenglin for Chen Zihao.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：施子謙=>黃群。,Pitcher change: Shi Ziqian to Huang Qun.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+好球沒揮棒。 打者出局-三振出局。 3人出局。二壘殘壘。,"Called ball, batter did not swing. Batter struck out. 3 outs recorded. Runners left on base at second.",pa_play,strikeout,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+"更換守備：冉承霖-=>左外野手。
+更換投手：林凱威=>陳冠偉。",Defensive change: Ran Chenglin to left fielder. Pitcher change: Lin Kaiwei to Chen Guanwei.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：杜家明=>張肇元。,Pinch hitter: Du Jiaming for Zhang Zhaoyuan.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者王柏融-游擊手  傳二壘手封殺出局 3人出局。趁傳上壘。一壘殘壘。,"Ground ball to the infield; baserunner on first Wang Borong, the shortstop, advanced on a fielder's choice; force out at second; three outs recorded; runner on first remains.",pa_play,fielders_choice,,GM,6,4,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者林智勝 上二壘。,"Ball four, walk. Runner on first Lin Chih-Sheng advances to second.",pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 二壘跑者林智勝 上三壘。 一壘跑者曾聖安 上二壘。,"Ball four, walk. Runner on second Lin Chih-Sheng advances to third. Runner on first Zeng Sheng-An advances to second.",pa_play,walk,,,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false
+更換投手：王柏傑=>施子謙。,Pitcher change: Wang Bojie to Shi Zijian.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者張政禹出局-妨礙守備 3人出局。擊出二壘方向內野安打。一、二、三壘殘壘。,Ground out to the infield; 1B runner Zhang Zheng-Yu is out for interference. 3 outs. Infield single to second base. Bases loaded.,pa_play,ground_out,,GM,,,,,B,,true,1,,true,,,false,,,false,,,,false,false
+"更換守備：林智勝-=>指定打擊。
+更換投手：龍聖=>郭郁政。",Defensive change: Lin Chih-Sheng to designated hitter.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：郭郁政=>林凱威。,Pitcher change: Guo Yu-Zheng to Lin Kai-Wei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：胡冠俞=>林家鋐。,Defensive change: Hu Guan-Yu to Lin Jia-Hong.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：陳世嘉=>藍寅倫。,Pinch hitter: Chen Shi-Jia to Lan Yin-Lun.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出右外野高飛球，一壘安打 。1分打點。 三壘跑者杜家明回本壘得分。 一壘跑者吳念庭 上三壘。,Hit a deep fly ball to right field for a single. 1 RBI. Du Jia-ming scores from third. Wu Nian-ting advances to third base.,pa_play,single,,FR,,,,,B,1,false,1,3,false,,,false,3,H,false,,,,false,false
+擊出中外野平飛球，一壘安打 。1分打點。 二壘跑者張政禹回本壘得分。,Line drive to center field for a single. 1 RBI. Zhang Zhengyu scores from second.,pa_play,single,,L,,,,,B,1,false,,,false,2,H,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。1分打點。 一壘跑者李凱威回本壘得分。,Hit a high fly ball to center field for a double. 1 RBI. Li Kaiwei scores from first.,pa_play,double,,FM,,,,,B,2,false,1,H,false,,,false,,,false,,,,false,false
+擊出內野滾地球，三壘手 接球失誤上一壘。,"Ground ball to the infield; the third baseman mishandled the ball, batter reaches on an error at first base.",pa_play,error,,GM,5,,,,B,1,false,,,false,,,false,,,false,5,,,false,false
+擊出內野滾地球， 一壘跑者曾子祐-三壘手  傳游擊手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,Ground ball to the infield; 1B runner Zeng Ziyou and the third baseman; shortstop turned a double play for two outs. Batter out on double play. Three outs.,pa_play,ground_out,,GM,5,6,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+更換投手：石萬金=>王柏傑。,Pitcher change: Shi Wanjin to Wang Bojie.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換代打：郭嚴文=>林智勝。,Pinch hitter: Guo Yanwen to Lin Zhisheng.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+一壘跑者陳子豪出局-盜壘刺 2人出局。,First base runner Chen Zihao was caught stealing.,runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+壞球。 一壘跑者郭天信 盜壘上二壘。,Ball. 1B runner Guo Tianxin stole second base.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球，游擊手 接球失誤上一壘。 二壘跑者郭天信回本壘得分。,"Ground ball to the infield, shortstop's fielding error allows batter to reach first. The runner on second, Guo Tianxin, scores.",pa_play,error,,GM,6,,,,B,1,false,,,false,2,H,false,,,false,6,,,false,false
+擊出內野滾地球， 二壘跑者林安可 上三壘。趁傳上壘。 一壘跑者潘傑楷 因游擊手 失誤上二壘。,Ground ball; R2 Lin An-Ko takes third on the throw; R1 Pan Chieh-Kai to second on SS error; batter safe.,pa_play,error,,GM,6,,,,B,1,false,1,2,false,2,3,false,,,false,6,,,false,false
+揮棒落空。 一壘跑者劉基鴻 盜壘上二壘。,Swing and a miss. 1B runner Liu Ji-hong stole second base.,pa_play,strikeout,,,,,,,B,,true,1,2,false,,,false,,,false,,,,false,false
+擊出中外野高飛球，二壘安打 。 一壘跑者朱育賢 上三壘。,"Hit to center field for a double. Runner on first, Zhu Yu-xian, advances to third.",pa_play,double,,FM,8,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false
+擊出內野滾地球，趁傳上壘。 三壘跑者朱育賢-一壘手  傳捕手封殺出局 2人出局。 二壘跑者吉力吉撈．鞏冠 上三壘。 一壘跑者陳子豪 上二壘。 三壘跑者吉力吉撈．鞏冠-二壘手  傳捕手觸殺出局 3人出局。一、二壘殘壘。,Ground ball to infield; runners advance on the throw. The 3B runner Zhu Yu-xian to first; throw to catcher tags out; 2 outs. 2B runner Gi li/Guang Guan advances to third. 1B runner Chen Zihao to second. 3B runner Gi li/Guang Guan to 2B; catcher tag out; 3 outs. Runners on 1st and 2nd remain.,pa_play,fielders_choice,,GM,6,,,,B,1,false,1,2,false,2,3,false,3,H,true,,,,false,false
+擊出左外野滾地球，一壘安打 。 一壘跑者杜家明 上二壘。,"Left field grounder, single. 1B runner Du Jia-ming advances to second.",pa_play,single,,GL,7,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+壞球。教練暫停,Ball. Timeout by the coach.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 1人出局。 二壘跑者杜家明 上三壘。,Hit to center field for a fly out. Batter out to center fielder. Runner on 2nd advances to 3rd.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,2,3,false,,,false,,,,false,false
+更換代跑：王政順=>張仁瑋。,Pinch runner: Wang Zheng-shun replaced by Zhang Ren-wei.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者張仁瑋-游擊手  傳二壘手封殺出局 3人出局。趁傳上壘。一壘殘壘。,Ground ball to the infield; 1B runner Zhang Ren-wei (SS) out at second on a throw; batter reaches base at first; three outs recorded.,pa_play,fielders_choice,,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：黃恩賜=>伍立辰。,Pitching change: Huang Enci for Wu Lichen.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：魔力藍=>富藍戈。,Pitching change: Magic Blue for Fu Lang-ge.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+"更換守備：周佳樂-右外野手=>左外野手。
+更換選手：左外野手-蔡佳諺=>右外野手-林哲瑄。",Defensive substitution: Zhou Jiale moves from right field to left field; Cai Jianan is replaced by Lin Zhexuan at right field.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-游擊手 飛球接殺出局。 3人出局。,Infield pop-out: batter - shortstop; fly out.,pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換投手：伍立辰=>王凱程。,Pitching change: Wu Li-chen for Wang Kai-cheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+更換投手：富藍戈=>曾峻岳。,Pitching change: Fu-lang-ge for Zeng Jun-yue.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 界外飛球接殺出局。 1人出局。,Infield pop-out: batter - second baseman; foul fly out.,pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+更換代打：黃韋盛=>王政順。,Pinch hitter: Huang Weisheng for Wang Zhengshun.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+打者出局-三振出局。 2人出局。,Batter is out - strikeout. 2 outs.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野高飛球， 打者-二壘手 界外飛球接殺出局。 2人出局。,Infield fly ball; batter out on a pop to the second baseman. 2 outs.,pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false
+揮棒落空。 一壘跑者張育成 盜壘上二壘。(中信兄弟重播輔助判決-原判),Swing and miss. First-base runner Zhang Yu-Cheng stole second (replay-assisted ruling—original call).,pa_play,strikeout,,,,,,,B,,true,1,2,false,,,false,,,false,,,,false,false
+擊出球(觸擊)， 一壘跑者詹子賢-三壘手  傳游擊手封殺出局 1人出局。趁傳上壘。,Bunt (sacrifice); runner on first advances to second; batter is out. One out. Takes advantage on the throw.,pa_play,sacrifice_bunt,,GM,5,6,,,B,,true,1,2,false,,,false,,,false,,,,false,true
+揮棒落空。 打者出局-三振出局。 2人出局。 一壘跑者王威晨出局-盜壘刺 3人出局。,Swung and missed. Batter out - strikeout. 2 outs. First-base runner Wang Wei-Chen caught stealing; 3 outs.,pa_play,strikeout,,,,,,,B,,true,1,2,true,,,false,,,false,,,,false,false
+更換投手：羅戈=>黃恩賜。,Pitcher change: Roggo to Huang En-chi.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false
+壞球。四壞球上壘。 一壘跑者申皓瑋 上二壘。,Ball four; walk. Runner on first Shen Hao-wei to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者戴培峰-二壘手  傳游擊手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,"Ground ball to the infield; runner on first Dai Pei-Feng advances to second; shortstop to second, then to first, completing a double play; batter out on double play; 3 outs; runner on second remains.",pa_play,ground_out,,GM,4,6,3,,B,,true,1,2,true,2,,false,,,false,,,,true,false
+壞球。 一壘跑者宋晟睿 盜壘上二壘。,Ball. 1B runner Song Shengrui stole second.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,,,false,,,,false,false
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 3人出局。二壘殘壘。,Hit to right field; batter – right fielder; fly out caught for an out. 3 outs recorded.,pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者申皓瑋-三壘手  傳二壘手封殺出局 3人出局。趁傳上壘。一壘殘壘。,Ground ball to the infield; 1B runner Shin Hao-wei (3B) advanced to second on the throw to second for the force out. 3 outs. Runner on first remains on base.,pa_play,ground_out,,GM,5,4,3,,B,,true,1,2,false,,,false,,,false,,,,false,false
+擊出內野滾地球， 一壘跑者江坤宇-游擊手  傳二壘手封殺出局 1人出局。 打者出局-雙殺打。 2人出局。,Ground ball to the infield; 1B runner Jiang Kunyu (SS); throw to second for the force out; batter out on a double play. 2 outs.,pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false
+觸擊落空。,Foul tip.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false
+擊出右外野滾地球，一壘安打 。1分打點。 二壘跑者戴培峰回本壘得分。 一壘跑者董子恩 因右外野手 失誤上二壘。,Ground ball to right field; single. 1 RBI. Dai Peifeng scores from second. Dong Zi'en on first advances to second due to right fielder's error.,pa_play,single,,GR,,,,,B,1,false,1,2,false,2,H,false,,,false,,9,,false,false
+擊出界外球。右外野手 接球失誤。,Foul ball. Right fielder misplays the catch.,pa_play,error,,,9,,,,B,,false,,,false,,,false,,,false,9,,,false,false
+揮棒落空。 一壘跑者岳東華 盜壘上二壘。,Swing and miss. 1B runner Yue Donghua stole second.,pa_play,strikeout,,,,,,,B,,true,1,2,false,,,false,,,false,,,,false,false
+更換投手：王奕凱=>江忠城。,Pitcher change: Wang Yikai -> Jiang Zhongcheng.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+更換代跑：胡金龍=>陳重廷。,Pinch runner: Hu JInlong -> Chen Zhongting.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 打者出局-三振出局。 3人出局。二壘殘壘。,Swinging strikeout. Batter out on strike; runner on 2B remains.,pa_play,strikeout,,,,,,,B,,true,,,false,2,,false,,,false,,,,false,false,false,R2 remains on 2B,
+更換守備：陳重廷-=>二壘手。,Defensive change: Chen Zhongting to second base.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+更換投手：布雷克=>林子崴。,Pitcher change: Blake -> Lin Ziwei.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。,Left field fly out; batter out.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+更換投手：江忠城=>李振昌。,Pitcher change: Jiang Zhongcheng -> Li Zhenchang.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 2人出局。,Right field fly out; batter out.,pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+壞球。,Ball.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 1人出局。,Hit a fly ball to left field; batter out on a fly ball caught by the left fielder. 1 out.,pa_play,fly_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出界外球。,Foul ball.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 2人出局。,Hit an infield pop-up; batter out on a fly ball caught by the second baseman. 2 outs.,pa_play,pop_out,,P,4,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+好球沒揮棒。,"Called strike, batter did not swing.",no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 3人出局。,Hit a fly ball to right field; batter out on a fly ball caught by the right fielder. 3 outs.,pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。,Swing and miss.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 1人出局。,Hit a ground ball to the infield; batter out on a ground out (shortstop to first).,pa_play,ground_out,,GM,6,3,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+壞球。四壞球上壘。 一壘跑者陳重廷 上二壘。,Ball. Four balls on the batter; walk. 1B runner Chen Zhong-ting advances to 2B.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false,false,R1B advances to 2B; batter to 1B,
+擊出內野高飛球， 打者-三壘手 飛球接殺出局。 3人出局。一、二壘殘壘。,Hit to infield fly; batter - third baseman; flyout. 3 outs. Runners on first and second remain.,pa_play,fly_out,,P,8,,,,B,,true,1,,false,2,,false,,,false,,,,false,false,false,,"R1 on 1B, R2 on 2B remain"
+"更換選手：游擊手-陳聖平=>游擊手-林泓弦。
+更換投手：鄭鈞仁=>邱浩鈞。",Defensive substitution: Shortstop Chen Sheng-ping to Lin Hong-xian. Pitcher Zheng Jun-ren to Qiu Hao-jun.,substitution,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 1人出局。,Hit to center field; batter - center fielder; flyout. 1 out.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野高飛球， 打者-中外野手 飛球接殺出局。 3人出局。,Hit to center field; batter - center fielder; flyout. 3 outs.,pa_play,fly_out,,FM,8,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+更換投手：伍立辰=>陳冠穎。,Pitcher change: Wu Li-chen to Chen Guan-ying.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-一壘手 自踩壘包出局。 1人出局。,Ground out to the infield; batter-runner is out at first base.,pa_play,ground_out,,GR,3,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-捕手 飛球接殺出局。 2人出局。,Infield pop fly; batter - catcher; flyout. 2 outs.,pa_play,fly_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，擊出二壘方向內野安打。 二壘跑者蘇智傑 上三壘。 一壘跑者陳傑憲 上二壘。,Ground ball to the infield; the batter hits an infield single toward second base. Runner on second (Su Zhijie) advances to third. Runner on first (Chen Jiexian) advances to second.,pa_play,single,,GM,,,,,B,1,false,1,2,false,2,3,false,,,false,,,,false,false,false,Batter to 1B; R1 to 2B; R2 to 3B,
+擊出右外野高飛球，一壘安打 。2分打點。 三壘跑者蘇智傑回本壘得分。 二壘跑者陳傑憲回本壘得分。 一壘跑者林安可 上二壘。,A right-field high fly ball; a single with 2 RBIs. R3 (Su Zhijie) scores from third base. R2 (Chen Jiexian) scores from second base. R1 (Lin Anke) advances to second.,pa_play,single,,FR,,,,,B,1,false,1,2,false,2,H,false,3,H,false,,,,false,false,false,R3 scores; R2 scores; Batter to 1B; R1 to 2B,
+更換投手：德保拉=>王奕凱。,Pitcher change: DePaula to Wang Yikai.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 二壘跑者林安可 上三壘。趁傳上壘。 一壘跑者潘傑楷 因游擊手 失誤上二壘。,Ground ball; R2 Lin An-Ko takes third on the throw; R1 Pan Chieh-Kai to second on SS error; batter safe.,pa_play,error,,GM,6,,,,B,1,false,1,2,false,2,3,false,,,false,6,,,false,false
+擊出左外野高飛球，一壘安打 。1分打點。 三壘跑者林安可回本壘得分。 二壘跑者潘傑楷 上三壘。 一壘跑者林培緯 上二壘。,A left-field high fly ball; a single with 1 RBI. R3 (Lin Anke) scores from third. R2 (Pan Jie-kai) advances to third. R1 (Lin Pei-wei) advances to second.,pa_play,single,,FL,,,,,B,1,false,1,2,false,2,3,false,3,H,false,,,,false,false,false,R3 scores; R2 to 3B; R1 to 2B; Batter to 1B,
+擊出內野高飛球， 打者-游擊手 內野高飛球出局。 2人出局。,Ground ball to the infield; batter-runner hits an infield fly/pop-up; batter is out on a popped ball. 2 outs.,pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+更換代打：林祖傑=>胡金龍。,Pinch hitter: Lin Zu-jie for Hu Chin-long.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野高飛球，二壘安打 。3分打點。 三壘跑者潘傑楷回本壘得分。 二壘跑者林培緯回本壘得分。 一壘跑者陳聖平回本壘得分。,A center-field high fly ball; a double with 3 RBIs. R3 (Pan Jie-kai) scores from third. R2 (Lin Pei-wu) scores from second. R1 (Chen Sheng-ping) scores from first.,pa_play,double,,FM,,,,,B,2,false,1,H,false,2,H,false,3,H,false,,,,false,false,false,"R3, R2, and R1 all score; Batter to 2B",
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 2人出局。,"Ground ball to the infield; batter - second baseman, throw to first for the out. 2 outs recorded.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 3人出局。,"Ground ball to the infield; batter - second baseman, throw to first for the out. 3 outs recorded.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 打者出局-三振出局。 1人出局。,Swing and miss. Batter out on a strikeout. 1 out.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野滾地球，一壘安打 。,Ground ball to the middle field; batter hits a single.,pa_play,single,,GM,,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 一壘跑者潘傑楷-游擊手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,"Ground ball to the infield; 1B runner Pan Jie-kai, shortstop, thrown to second for the out; batter out, double play.",pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false,false,,
+擊出右外野高飛球， 打者-右外野手 飛球接殺出局。 1人出局。,"Fly ball to right field; batter - right fielder, flyout. 1 out.",pa_play,fly_out,,FR,9,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 打者出局-三振/遭捕手傳一壘刺殺出局。 2人出局。,Swing and miss; strikeout looking. 2 outs.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 打者出局-三振出局。 3人出局。,Swing and miss; strikeout. 3 outs.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-二壘手 飛球接殺出局。 1人出局。,"Infield fly to the infield; batter - second baseman, fly ball caught for an out. 1 out.",pa_play,pop_out,,P,6,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+投手牽制一壘跑者,Pitcher attempted to pick off the runner at first.,runner_play,pickoff,,,,,,,,,false,1,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 一壘跑者林岱安-二壘手  傳游擊手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。,Ground ball to the infield; 1B runner Lin Dai-an out at second on a throw to shortstop; batter out on a double play.,pa_play,ground_out,,GM,4,6,3,,B,,true,1,2,true,,,false,,,false,,,,true,false,true,,
+擊出左外野高飛球，二壘安打 。,Hit a double to left field; batter to second base.,pa_play,double,,FL,7,,,,B,2,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 1人出局。,Ground ball to the infield; batter - third baseman; throw to first base for the putout.,pa_play,ground_out,,GM,5,3,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 打者出局-三振出局。 2人出局。,Swing and miss; batter struck out. 2 outs.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野平飛球， 打者-左外野手 飛球接殺出局。 3人出局。二壘殘壘。,Hit a line drive to left field; batter - left fielder; line drive caught for an out. 3 outs; runner on second remains.,pa_play,line_out,,L,7,,,,B,,true,,,false,2,,false,,,false,,,,false,false,false,,
+擊出左外野平飛球，二壘安打 。,Hit a line drive to left field; batter to second base on the hit.,pa_play,double,,L,7,,,,B,2,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，擊出游擊方向內野安打。 二壘跑者邱智呈 上三壘。,"Ground ball to the infield; infield single toward the shortstop. The runner on 2B, Qiu Zhi-cheng, advances to third.",pa_play,single,,GM,6,,,,B,1,false,,,false,2,3,false,,,false,,,,false,false,false,,
+擊出右外野平飛球，一壘安打 。1分打點。 三壘跑者邱智呈回本壘得分。 一壘跑者陳傑憲 上二壘。,Line drive to right field for a single; 1 RBI. Runner on 3B scores. Runner on 1B advances to 2B.,pa_play,single,,FR,9,,,,B,1,false,1,2,false,,,false,3,H,false,,,,false,false,false,R3 scores on the play; batter to 1B.,
+教練暫停,Timeout by coach.,no_play,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-三壘手 內野高飛球出局。 2人出局。,Infield pop-out to the third baseman; batter out to the third baseman. 2 outs recorded.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-三壘手  傳一壘手刺殺出局。 3人出局。一、二壘殘壘。,Ground ball to the infield; batter out at first on a throw from the third baseman to the first baseman. 3 outs recorded. Runners on 1st and 2nd remain.,pa_play,ground_out,,GM,5,3,,,B,,true,1,,false,2,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，擊出二壘方向內野安打。,Ground ball to the infield; infield single toward second-base direction.,pa_play,single,,GM,4,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+壞球。 一壘跑者王威晨出局-盜壘刺 1人出局。,Ball four; runner on first is caught stealing. One out recorded.,runner_play,caught_stealing,,,,,,,,,false,1,2,true,,,false,,,false,,,,false,false
+擊出右外野平飛球，二壘安打 。,Line drive to the right field for a double.,pa_play,double,,L,9,,,,B,2,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野高飛球，全壘打。1分打點。,"Hit a fly ball to right field, home run. 1 RBI.",pa_play,home_run,,FR,,,,,B,H,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野平飛球， 打者-三壘手 飛球接殺出局。 3人出局。一壘殘壘。,"Line drive to the infield, batter-out on a catch by the third baseman. 3 outs recorded. Runner left on first.",pa_play,line_out,,L,5,,,,B,,true,1,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：邱智呈-右外野手=>左外野手。
+更換選手：左外野手-蘇智傑=>右外野手-朱迦恩。
+更換投手：林子崴=>鄭鈞仁。",Defensive change: Chiu Chih-cheng moves from right field to left field. Substitution: Su Chih-chieh from left field to right field to replace Zhu Jia-en. Pitcher change: Li Zhenchang to Zheng Junren.,substitution,substitution,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-捕手 界外飛球接殺出局。 1人出局。,"Pop-up to the infield, batter-out with catcher catching the ball. 1 out.",pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野平飛球，一壘安打 。,"Line drive to center field, single.",pa_play,single,,L,,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，趁傳上壘。 一壘跑者陳俊秀-三壘手  傳二壘手封殺出局 3人出局。一壘殘壘。,"Ground ball to the infield, runner on first advances to second on a fielder's choice; second baseman tags out the runner at second. 3 outs recorded. One runner left on first.",pa_play,fielders_choice,,GM,5,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false,true,R1 to 2 on FC; R2 out at 2; Batter to 1.,
+更換投手：李振昌=>伍立辰。,Pitching change: Li Zhenchang to Wu Lichen.,substitution,substitution,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-二壘手  傳一壘手刺殺出局。 1人出局。,"Ground ball to the infield, batter-out at first on a throw from the second baseman to the first baseman. 1 out.",pa_play,ground_out,,GM,4,3,,,B,,true,,,false,,,false,,,false,,,,false,false,true,,
+壞球。四壞球上壘。,Ball four. Batter walks to first.,pa_play,walk,,,,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 一壘跑者陳俊秀-三壘手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,Ground out to the infield; 1B runner Chen Junxiu is out at second on a fielder's choice by the second baseman. Batter is out on a double play. 3 outs. Runner on second remains.,pa_play,ground_out,,GM,5,4,3,,B,,true,1,2,true,2,,false,,,false,,,,true,false,true,,
+擊出左外野滾地球，一壘安打 。,Ground ball to the left side; single to left field.,pa_play,single,,GL,,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 一壘跑者林岱安出局-野手接球自踩壘包(二壘) 2人出局。 打者出局-雙殺打。 3人出局。,Ground out to the infield; 1B runner Lin Dai-an is out at second on a ball fielded by the shortstop and thrown to second. Batter out on a double play. 3 outs.,pa_play,ground_out,,GM,6,4,3,,B,,true,1,2,true,,,false,,,false,,,,true,false,true,,
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 2人出局。,Fly out to foul territory; batter is out (3B).,pa_play,fly_out,,FL,5,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+好球沒揮棒。 打者出局-三振出局。 1人出局。,Called strike. Batter is out on strikeout.,pa_play,strikeout,,,,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野平飛球，一壘安打 。,Single to right field on a line drive.,pa_play,single,,L,,,,,B,1,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野高飛球，一壘安打 。 一壘跑者蘇智傑 上二壘。,"Single to left field; runner on first, Su Zhi-jie, advances to second.",pa_play,single,,FL,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-游擊手  傳一壘手刺殺出局。 3人出局。,Ground ball to the infield; batter-out at first on a throw from the shortstop. 3 outs.,pa_play,ground_out,,GM,6,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+更換投手：邱浩鈞=>劉軒荅。,Pitching change: Qiu Haojun to Liu Xuan-da.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，一壘手 接球失誤上一壘。,"Ground ball to the infield; first baseman mishandled, batter reaches on error.",pa_play,error,,GM,3,,,,B,1,false,,,false,,,false,,,false,3,,,false,false,false,,
+更換代跑：許基宏=>張仁瑋。,Pinch runner: Xu Ji-hong for Zhang Ren-wei.,substitution,,pinch_runner,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，趁傳上壘。 一壘跑者張仁瑋-游擊手  傳二壘手封殺出局 3人出局。一壘殘壘。,Ground ball to the infield; batter reaches on a fielder's choice to 1B; 1B runner Zhang Renwei (shortstop) out at 2B on the throw to 2B; 3 outs; runner remains on first.,pa_play,fielders_choice,,GM,6,4,,,B,1,false,1,2,true,,,false,,,false,,,,false,false,false,,R1 out at 2B; batter to 1B.
+比賽結束,Game over.,game_end,,,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：拿莫．伊漾-=>一壘手。
+更換守備：林智勝-=>指定打擊。
+更換投手：吳俊杰=>林子昱。",Defensive substitutions: Nammo Yiang to first base; Lin Chih-Sheng to designated hitter. Pitcher change: Wu Junjie to Lin Ziyu.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Nammo Yiang to 1B; Lin Chih-Sheng to DH; Pitcher change: Wu Junjie to Lin Ziyu.,
+"更換選手：游擊手-林承飛=>游擊手-余德龍。
+更換投手：陳冠宇=>朱承洋。",Defensive substitutions: Lin Chengfei was replaced at shortstop by Yu Derong. Pitcher change: Chen Guanyu to Zhu Chengyang.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,"Lin Chengfei out, Yu Derong in at SS; Chen Guanyu to Zhu Chengyang.",
+"更換守備：陳晨威-=>左外野手。
+更換選手：左外野手-董順傑=>二壘手-馮健庭。
+更換守備：林智平-=>一壘手。
+更換守備：張閔勛-=>捕手。",Defensive substitutions: Chen Chen-Wei to left field; Left fielder Dong Shunjie replaced by second baseman Feng Jianting; Lin Zhiping to first base; Zhang Minxun to catcher.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,"Chen Chen-Wei to LF; Dong Shunjie out, Feng Jianting to 2B; Lin Zhiping to 1B; Zhang Minxun to catcher.",
+??????? ???  ???????????? ??????? ???  ??????????,Runner on 3B (Wang Shun Ho) scores on pitcher throw error to 1B; runner on 1B (Chang Cheng Yu) advances to 2B.,runner_play,wild_pitch,,,,,,,,,false,1,2,false,,,false,3,H,false,,,,false,false
+"更換守備：王政順-=>三壘手。
+更換投手：黃博多=>黃恩賜。",Defensive substitution: Wang Zhengshun to third base. Pitching change: Huang Boduo to Huang Enci.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換選手：右外野手-林哲瑄=>右外野手-周佳樂。
+更換投手：藍愷青=>賴智垣。",Defensive substitution: Lin Zhexuan to right field. Pitching change: Lan Kaiqing to Lai Zhiyuan.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換選手：二壘手-黃韋盛=>二壘手-岳東華。
+更換守備：張仁瑋-=>指定打擊。
+更換投手：王凱程=>呂彥青。",Defensive substitution: Huang Weisheng to second base. Defensive substitution: Zhang Renwei to designated hitter. Pitching change: Wang Kaicheng to Lu Yanqing.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：王政順-=>三壘手。
+更換投手：黃博多=>黃恩賜。",Defensive change: Wang Zhengshun moved to third base. Pitcher change: Huang Boduo to Huang Enci.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive change: Wang Zhengshun to third base; Pitcher change: Huang Boduo to Huang Enci.,
+"更換選手：右外野手-林哲瑄=>右外野手-周佳樂。
+更換投手：藍愷青=>賴智垣。",Defensive change: Lin Zhexuan to Zhou Jiale; Pitcher change: Lan Kaiqing to Lai Zhiyuan.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive change: Lin Zhexuan to Zhou Jiale; Pitcher change: Lan Kaiqing to Lai Zhiyuan.,
+"更換選手：二壘手-黃韋盛=>二壘手-岳東華。
+更換守備：張仁瑋-=>指定打擊。
+更換投手：王凱程=>呂彥青。",Defensive changes: Huang Weisheng to Yue Donghua at second base; Zhang Renwei to designated hitter; Pitcher change: Wang Kaicheng to Lü Yanquing.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive changes: Huang Weisheng to Yue Donghua at second base; Zhang Renwei to designated hitter; Pitcher change: Wang Kaicheng to Lü Yanquing.,
+"更換選手：二壘手-胡冠俞=>二壘手-林家鋐。
+更換投手：張誠恩=>黃群。",Substitution: 2B Hu Guan-yu out for 2B Lin Jia-hong. Pitching change: Huang Qun in for Zhang Cheng-en.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive substitution: 2B Hu Guan-yu out for 2B Lin Jia-hong; Pitching change: Huang Qun in for Zhang Cheng-en.,
+"更換守備：林子豪-=>一壘手。
+更換投手：黃竣彥=>陳韻文。",Defensive substitution: Lin Zihao to 1B. Pitching change: Huang Jun-yan in for Chen Yun-wen.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive substitution: Lin Zihao to 1B; Pitching change: Huang Jun-yan in for Chen Yun-wen.,
+"更換選手：左外野手-陳子豪=>左外野手-冉承霖。
+更換投手：陳禹勳=>陳冠偉。",Substitution: Left fielder Chen Zihao replaced by Ran Chenglin. Pitcher substitution: Chen Yuxun replaced by Chen Guanwei.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：黃韋盛-=>二壘手。
+更換投手：陳琥=>王奕凱。",Defensive substitution: Huang Weisheng to second base. Pitcher change: Chen Hu to Wang Yikai.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive substitution: Huang Weisheng to 2B; Pitcher change: Chen Hu to Wang Yikai.,
+"更換守備：林哲瑄-=>右外野手。
+更換守備：周佳樂-右外野手=>左外野手。
+更換投手：李吳永勤=>林旺熙。",Defensive substitution: Lin Zhexuan to right field. Defensive substitution: Zhou Jiale to left field. Pitcher change: Li Wu Yongqin to Lin Wangxi.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,Defensive substitutions: Lin Zhexuan to RF; Zhou Jiale to LF. Pitcher change: Li Wu Yongqin to Lin Wangxi.,
+"更換守備：邱智呈-右外野手=>左外野手。
+更換守備：朱迦恩-=>右外野手。",Defensive changes: Chiu Chih-cheng - Right fielder to Left fielder. Defensive change: Zhu Jia-en - to Right fielder.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：林智勝-=>指定打擊。
+更換投手：龍聖=>郭郁政。",Defensive substitution: Lin Chih-Sheng to designated hitter. Pitcher substitution: Long Sheng to Guo Yu-Cheng.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：林家鋐-=>二壘手。
+更換選手：-藍寅倫=>捕手-吳柏萱。",Defensive substitution: Lin Jia-Hung to second base. Substitution: Lan Yin-Lun for catcher Wu Bo-Xuan.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+"更換守備：冉承霖-=>左外野手。
+更換投手：林凱威=>陳冠偉。",Defensive substitution: Ren Cheng-Lin to left fielder. Pitcher substitution: Lin Kai-Wei to Chen Guan-Wei.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野高飛球， 打者-左外野手 飛球接殺出局。 3人出局。一壘殘壘。,Hit a fly ball to left field; batter - left fielder. Fly ball caught for an out. 3 outs recorded. Runner on first base remains.,pa_play,fly_out,,FL,7,,,,B,,true,1,,false,,,false,,,false,,,,false,false,false,R1 remains on 1B.,
+更換投手：朱承洋=>陳柏豪。,Pitcher change: Zhu Chengyang to Chen Bohao.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+揮棒落空。 一壘跑者陳晨威 盜壘上二壘。,Swing and miss. The first-base runner Chen Chen-wei steals second base.,pa_play,strikeout,,,,,,,B,,true,1,2,false,,,false,,,false,,,,false,false,false,R1 steals 2B,
+擊出中外野滾地球，一壘安打 。1分打點。 二壘跑者陳晨威回本壘得分。,"Ground ball to center field for a single. RBI 1. The runner on second, Chen Chen-wei, scores.",pa_play,single,,GM,,,,,B,1,false,,,false,2,H,false,,,false,,,,false,false,false,R2 scores; batter to 1B,
+一壘跑者林立出局-牽制(樂天桃猿重播輔助判決-原判) 2人出局。,First base runner Lin Li is out on a pickoff (replay-assisted decision - original call stands).,runner_play,pickoff,,,,,,,,,false,1,,true,,,false,,,false,,,,false,false,false,,
+更換選手：游擊手-余德龍=>游擊手-馬傑森。,Substitution: Shortstop Yu Derong to Shortstop Mason.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野滾地球，二壘安打 。1分打點。 一壘跑者林泓育回本壘得分。,"Hit to the right side for a ground ball; double. RBI 1. The runner on first, Lin Hongyu, scores.",pa_play,double,,GR,,,,,B,2,false,1,H,false,,,false,,,false,,,,false,false,false,R1 scores; batter to 2B,
+擊出右外野平飛球，一壘安打 。1分打點。 二壘跑者梁家榮回本壘得分。 一壘跑者宋嘉翔-右外野手 傳捕手  傳游擊手 觸殺出局 3人出局。,"Hit to the right field for a line drive; single. RBI 1. The runner on second Liang Ja-rong scores. The runner on first Song Jiaxiang, right fielder, is tagged out at second; 3 outs.",pa_play,single,,L,9,2,6,,B,1,false,1,2,true,2,H,false,,,false,,,,false,false,false,R2 scores; R1 out at 2 on FC; batter to 1,
+更換選手：一壘手-林智平=>一壘手-李勛傑。,Substitution: First baseman Lin Zhi-ping to First baseman Li Xun-jie.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出右外野平飛球，三壘安打 。1分打點。 一壘跑者董子恩回本壘得分。,Hit to the right field for a line drive; triple. RBI 1. The runner on first Dong Zi'en scores.,pa_play,triple,,L,,,,,B,3,false,1,H,false,,,false,,,false,,,,false,false,false,R1 scores; batter to 3B,
+擊出中外野高飛球， 打者出局-犧牲飛球出局。1分打點。 1人出局。 三壘跑者孔念恩回本壘得分。,Hit to center field for a sacrifice fly; the batter is out. 1 RBI. 1 out. 3B runner Kong Nian-en scores.,pa_play,sacrifice_fly,,FM,,,,,B,,true,,,false,,,false,3,H,false,,,,false,true,false,R3 scores on sacrifice fly.,
+更換代打：王念好=>高國麟。,Pinch hitter: Gao Guolin for Wang Nianhao.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+壞球。四壞球上壘。 一壘跑者高國麟 上二壘。,Ball four; walk. Batter awarded first base. 1B runner Gao Guolin advances to second.,pa_play,walk,,,,,,,B,1,false,1,2,false,,,false,,,false,,,,false,false,false,BB to 1B; R1 advances to 2B.,
+更換投手：威能帝=>呂詠臻。,Pitcher change: Wei Nengdi to Lu Yongzhen.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+更換代打：池恩齊=>林哲瑄。,Pinch hitter: Lin Zhexuan for Chi Enqi.,substitution,,pinch_hitter,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 一壘跑者李宗賢-三壘手  傳二壘手封殺出局 2人出局。 打者出局-雙殺打。 3人出局。二壘殘壘。,Ground ball to the infield; 1B runner Li Zongxian to 2B; 2B seals out; 2 outs. Batter out – double play. 3 outs. Runner on 2B remains.,pa_play,ground_out,,GM,5,4,3,,B,,true,1,2,true,2,,false,,,false,,,,true,false,false,,DP 5-4-3; R2 remains on 2B.
+"更換守備：李宗賢-二壘手=>三壘手。
+更換選手：-林哲瑄=>二壘手-林岳谷。
+更換守備：張育成-一壘手=>游擊手。
+更換守備：董子恩-三壘手=>一壘手。
+更換守備：高國麟-=>指定打擊。
+更換投手：張奕=>林旺熙。",Defensive substitutions: Li Zongxian moves from second base to third base; Lin Zhexuan is replaced by Lin Yuegu at second base; Zhang Yucheng moves from first base to shortstop; Dong Zien moves from third base to first base; Gao Guolin moves to designated hitter; Pitcher change: Zhang Yi to Lin Wangxi.,substitution,,defensive_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,"Multiple defensive and roster substitutions: Li Zongxian from 2B to 3B; Lin Zhexuan out, Lin Yuegu in at 2B; Zhang Yucheng from 1B to SS; Dong Zien from 3B to 1B; Gao Guolin to DH; Pitcher Zhang Yi to Lin Wangxi.",
+更換投手：呂詠臻=>朱承洋。,Pitcher change: Lu Yongzhen to Zhu Chengyang.,substitution,,pitcher_change,,,,,,,,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出中外野高飛球，三壘安打 。,"Hit a fly ball to center field, batter hits a triple.",pa_play,triple,,FM,,,,,B,3,false,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，三壘手 接球失誤上一壘。 三壘跑者林子偉回本壘得分。,"Ground ball to the infield; third baseman mishandles, batter reaches on error at first. R3 scores.",pa_play,error,,GM,5,,,,B,1,false,,,false,,,false,3,H,false,5,,,false,false,false,R3 scores.,
+擊出右外野高飛球，二壘安打 。1分打點。 一壘跑者林泓育回本壘得分。,"Hit a fly ball to right field for a double; 1 RBI. Runner on first, Lin Hongyu, scores.",pa_play,double,,FR,,,,,B,2,false,1,H,false,,,false,,,false,,,,false,false,false,R1 scores; batter to 2B.,
+擊出內野高飛球， 打者-捕手 界外飛球接殺出局。 2人出局。,Hit an infield pop-out; catcher catches for the out.,pa_play,pop_out,,P,2,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球， 打者-捕手  傳一壘手刺殺出局。 3人出局。一壘殘壘。,Ground ball to the infield; batter out at first on a fielder's choice; runner on first remains.,pa_play,fielders_choice,,GM,2,3,,,B,,true,1,,false,,,false,,,false,,,,false,false,false,,
+擊出左外野平飛球，二壘安打 。 一壘跑者陳真 上三壘。,"Hits a left field line drive for a double; Runner on first, Chen Zhen, advances to third.",pa_play,double,,FL,,,,,B,2,false,1,3,false,,,false,,,false,,,,false,false,false,R1 to 3B; batter to 2B.,
+擊出中外野高飛球，一壘安打 。 一壘跑者林立 上三壘。,Hits a center field fly ball for a single; Runner on first Lin Li advances to third.,pa_play,single,,FM,,,,,B,1,false,1,3,false,,,false,,,false,,,,false,false,false,R1 to 3B; batter to 1B.,
+壞球。 一壘跑者林子偉 雙盜壘上二壘。 三壘跑者林立 雙盜壘回本壘得分。,Ball. 1st base runner Lin Ziwei steals second; 3rd base runner Lin Li steals home and scores.,runner_play,stolen_base,,,,,,,,,false,1,2,false,,,false,3,H,false,,,,false,false,false,R1 steals 2B; R3 scores on steal of home.,
+擊出內野滾地球，游擊手 接球失誤上一壘。,"Ground ball to the infield, shortstop misplayed the ball for an error, batter reaches first base.",pa_play,error,,GM,6,,,,B,1,false,,,false,,,false,,,false,6,,,false,false,false,,
+擊出球(觸擊)， 二壘跑者張育成 上三壘。 一壘跑者戴培峰-三壘手  傳游擊手封殺出局(富邦悍將重播輔助判決-原判) 1人出局。趁傳上壘。,Bunt (sacrifice) bunt; 2B runner Zhang Yucheng advances to 3B. 1B runner Dai Peifeng moves toward 3B; shortstop makes the force out. 1 out. Runners advance.,pa_play,sacrifice_bunt,,GM,6,,,,B,,true,,,false,2,3,false,,,false,,,,false,true,false,,
+擊出內野滾地球， 一壘跑者董子恩-二壘手  傳游擊手封殺出局 2人出局。趁傳上壘。1分打點。 三壘跑者張育成回本壘得分。,Ground ball to the infield; 1B runner Dong Zien advances to 2B; shortstop to first for a double play; 2 outs. 3B runner Zhang Yucheng scores.,pa_play,ground_out,,GM,6,3,,,B,,true,1,2,false,,,false,3,H,false,,,,true,false,false,R3 scores,
+揮棒落空。 一壘跑者孔念恩 盜壘上二壘。,Swing and miss. 1B runner Kong Nian-en steals second base.,runner_play,stolen_base,,,2,,,,,,false,1,2,false,,,false,,,false,,,,false,false,false,,
+擊出左外野平飛球， 打者-左外野手 飛球接殺出局。 1人出局。,"Line drive to left field; batter out, caught by the left fielder. 1 out.",pa_play,line_out,,FL,7,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野高飛球， 打者-三壘手 界外飛球接殺出局。 3人出局。,Ground ball to the infield; batter on a foul fly out? Batter out on a foul fly ball. 3 outs.,pa_play,pop_out,,P,5,,,,B,,true,,,false,,,false,,,false,,,,false,false,false,,
+擊出內野滾地球，游擊手  傳一壘手接球失誤上一壘。,Ground ball to the infield; shortstop; throw to first base; error on first baseman; batter reaches first base.,pa_play,error,,GM,6,3,,,B,1,false,,,false,,,false,,,false,3,,,false,false,false,,
+揮棒落空。 打者出局-三振出局。 2人出局。 一壘跑者李宗賢出局-盜壘刺 3人出局。,Swing and miss. Batter out on strikeout. 2 outs. 1B runner Li Zong-xian is out attempting to steal second.,runner_play,caught_stealing,,,2,,,,B,,true,1,2,true,,,false,,,false,,,,false,false,false,,

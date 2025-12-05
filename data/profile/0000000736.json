@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000736",
+  "collectedAt": "2025-11-14 09:18:02",
+  "profile": {
+    "playerID": "0000000736",
+    "name": "Luis Gonzalez",
+    "nameFirst": "Luis",
+    "nameLast": "Gonzalez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "185",
+    "weight": "100",
+    "born": "1983-02-27",
+    "debut": "2012-04-06",
+    "nationality": "Puerto Rico",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Luis Gonzalez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "ELEPHANTS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Luis Gonzalez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325640514286416454"
+        },
+        "Cdt": "2024-11-20T17:47:31",
+        "Mdt": "2024-11-20T17:47:31",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2012",
+        "Acnt": "0000000736",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 16,
+        "PitchStarting": 10,
+        "PitchCloser": 6,
+        "CompleteGames": 1,
+        "ShoutOut": 1,
+        "NoBaseBalled": 0,
+        "Wins": 7,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 2,
+        "ReliefPointCnt": 0,
+        "InningPitched": 85.0,
+        "Whip": 1.552,
+        "Era": 4.447,
+        "PlateAppearances": 381,
+        "PitchCnt": 1482,
+        "HittingCnt": 100,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 32,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 84,
+        "WildPitchCnt": 1,
+        "BalkCnt": 1,
+        "RunCnt": 45,
+        "EarnedRunCnt": 42,
+        "GroundOut": 88,
+        "FlyOut": 71,
+        "Goao": 1.2394,
+        "SacrificeHitCnt": 9,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.3003,
+        "Bbk": 0.452,
+        "K9": 8.894,
+        "B9": 3.388,
+        "H9": 10.588
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "ELEPHANTS",
+        "Engname": "Luis Gonzalez",
+        "TeamEngAbbrName": "ELEPHANTS",
+        "SId": {
+          "Value": "0O325641222181180523"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2012",
+        "Acnt": "0000000736",
+        "KindCode": "A",
+        "TeamNo": "ACC011",
+        "TotalTeamGames": 120,
+        "TotalGames": 16,
+        "DefendStationName": "P",
+        "DefendCnt": 8,
+        "PutoutCnt": 0,
+        "AssistCnt": 7,
+        "ErrorCnt": 1,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.875,
+        "TotalYearGames": 16
+      }
+    ]
+  },
+  "splits": {}
+}

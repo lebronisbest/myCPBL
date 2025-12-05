@@ -1,0 +1,250 @@
+{
+  "playerID": "0000000212",
+  "collectedAt": "2025-11-12 08:32:01",
+  "profile": {
+    "playerID": "0000000212",
+    "name": "Luis Torruellas",
+    "nameFirst": "Luis",
+    "nameLast": "Torruellas",
+    "position": "Third-Base Man",
+    "team": "",
+    "playerNumber": "0",
+    "height": "180",
+    "weight": "86",
+    "born": "1962-04-28",
+    "debut": "1997-03-04",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/files/atts/0L087781898471901083/S0000000212.jpg",
+    "imagePath": "photos\\0000000212.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Luis Torruellas",
+        "PersKindCode": "A",
+        "TeamAbbrName": "SINON",
+        "AcntImgPath": "/files/atts/0L087781898471901083/S0000000212.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Luis Torruellas",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214435181098264040"
+        },
+        "Cdt": "2021-08-02T12:05:17",
+        "Mdt": "2021-08-02T12:05:17",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1997",
+        "Acnt": "0000000212",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 31,
+        "PlateAppearances": 124,
+        "HitCnt": 108,
+        "RunBattedINCnt": 16,
+        "ScoreCnt": 18,
+        "HittingCnt": 35,
+        "OneBaseHitCnt": 21,
+        "TwoBaseHitCnt": 12,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 2,
+        "TotalBases": 53,
+        "StrikeOutCnt": 15,
+        "StealBaseOKCnt": 2,
+        "Obp": 0.387,
+        "Slg": 0.4907,
+        "Avg": 0.324,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 3,
+        "BasesONBallsCnt": 13,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 30,
+        "FlyOut": 31,
+        "Goao": 0.9677,
+        "Ops": 0.878,
+        "SB": 0.6666,
+        "TA": 0.92,
+        "Ssa": 497.074,
+        "Xbh": 14,
+        "Bbk": 0.866
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Luis Torruellas",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446941886084990"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000212",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 27,
+        "DefendStationName": "3B",
+        "DefendCnt": 91,
+        "PutoutCnt": 25,
+        "AssistCnt": 63,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 8,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.967,
+        "TotalYearGames": 27
+      },
+      {
+        "TeamAbbrName": "SINON",
+        "Engname": "Luis Torruellas",
+        "TeamEngAbbrName": "SINON",
+        "SId": {
+          "Value": "0L214446778974710111"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1997",
+        "Acnt": "0000000212",
+        "KindCode": "A",
+        "TeamNo": "AEG011",
+        "TotalTeamGames": 96,
+        "TotalGames": 1,
+        "DefendStationName": "2B",
+        "DefendCnt": 0,
+        "PutoutCnt": 0,
+        "AssistCnt": 0,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.0,
+        "TotalYearGames": 27
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1997": [
+        {
+          "SId": {
+            "Value": "0M015197827789046776"
+          },
+          "Cdt": "2022-01-15T05:29:41",
+          "Mdt": "2022-01-15T05:29:41",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000212",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 84,
+          "HitCnt": 76,
+          "RunBattedINCnt": 13,
+          "HittingCnt": 24,
+          "OneBaseHitCnt": 15,
+          "TwoBaseHitCnt": 7,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 2,
+          "TotalBases": 37,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 2,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 1,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 8,
+          "GroundOuts": 22,
+          "FlyOuts": 24,
+          "Slg": 0.4868,
+          "Obp": 0.3571,
+          "Avg": 0.3157,
+          "Ops": 0.844,
+          "Goao": 0.9166
+        },
+        {
+          "SId": {
+            "Value": "0M015197823051530299"
+          },
+          "Cdt": "2022-01-15T05:29:41",
+          "Mdt": "2022-01-15T05:29:41",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1997",
+          "KindCode": "A",
+          "HitterAcnt": "0000000212",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 40,
+          "HitCnt": 32,
+          "RunBattedINCnt": 3,
+          "HittingCnt": 11,
+          "OneBaseHitCnt": 6,
+          "TwoBaseHitCnt": 5,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 16,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 1,
+          "BasesONBallsCnt": 7,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 7,
+          "GroundOuts": 8,
+          "FlyOuts": 7,
+          "Slg": 0.5,
+          "Obp": 0.45,
+          "Avg": 0.3437,
+          "Ops": 0.95,
+          "Goao": 1.1428
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000522",
+  "collectedAt": "2025-11-14 09:17:39",
+  "profile": {
+    "playerID": "0000000522",
+    "name": "Javier DelaHoya",
+    "nameFirst": "Javier",
+    "nameLast": "DelaHoya",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "83",
+    "born": "1970-02-21",
+    "debut": "1998-03-27",
+    "nationality": "Mexico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Javier DelaHoya",
+        "PersKindCode": "A",
+        "TeamAbbrName": "DRAGONS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Javier DelaHoya",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0O250832348114432108"
+        },
+        "Cdt": "2024-09-06T23:07:14",
+        "Mdt": "2024-09-06T23:07:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000000522",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 105,
+        "TotalGames": 11,
+        "PitchStarting": 1,
+        "PitchCloser": 10,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 1,
+        "Loses": 1,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 28.1,
+        "Whip": 1.058,
+        "Era": 3.811,
+        "PlateAppearances": 116,
+        "PitchCnt": 396,
+        "HittingCnt": 25,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 5,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StrikeOutCnt": 26,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 12,
+        "GroundOut": 34,
+        "FlyOut": 24,
+        "Goao": 1.4166,
+        "SacrificeHitCnt": 1,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.2336,
+        "Bbk": 0.269,
+        "K9": 8.258,
+        "B9": 1.588,
+        "H9": 7.941
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "DRAGONS",
+        "Engname": "Javier DelaHoya",
+        "TeamEngAbbrName": "DRAGONS",
+        "SId": {
+          "Value": "0O250832354801604037"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000000522",
+        "KindCode": "A",
+        "TeamNo": "AAA011",
+        "TotalTeamGames": 105,
+        "TotalGames": 11,
+        "DefendStationName": "P",
+        "DefendCnt": 3,
+        "PutoutCnt": 2,
+        "AssistCnt": 1,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 11
+      }
+    ]
+  },
+  "splits": {}
+}

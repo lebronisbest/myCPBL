@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000177",
+  "collectedAt": "2025-11-12 08:31:52",
+  "profile": {
+    "playerID": "0000000177",
+    "name": "Tetsuhiru Nonaka",
+    "nameFirst": "Tetsuhiru",
+    "nameLast": "Nonaka",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "183",
+    "weight": "82",
+    "born": "1965-05-22",
+    "debut": "1993-03-12",
+    "nationality": "Japan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Tetsuhiru Nonaka",
+        "PersKindCode": "A",
+        "TeamAbbrName": "BEAR",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Tetsuhiru Nonaka",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214449535416938767"
+        },
+        "Cdt": "2021-08-02T12:29:12",
+        "Mdt": "2021-08-02T12:29:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1993",
+        "Acnt": "0000000177",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 29,
+        "PitchStarting": 15,
+        "PitchCloser": 14,
+        "CompleteGames": 6,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 15,
+        "Loses": 4,
+        "SaveOK": 1,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 151.0,
+        "Whip": 1.198,
+        "Era": 3.158,
+        "PlateAppearances": 625,
+        "PitchCnt": 2376,
+        "HittingCnt": 127,
+        "HomeRunCnt": 10,
+        "BasesONBallsCnt": 54,
+        "IntentionalBasesONBallsCnt": 2,
+        "HitBYPitchCnt": 10,
+        "StrikeOutCnt": 94,
+        "WildPitchCnt": 8,
+        "BalkCnt": 2,
+        "RunCnt": 59,
+        "EarnedRunCnt": 53,
+        "GroundOut": 209,
+        "FlyOut": 130,
+        "Goao": 1.6076,
+        "SacrificeHitCnt": 10,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2317,
+        "Bbk": 0.68,
+        "K9": 5.602,
+        "B9": 3.218,
+        "H9": 7.569
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "BEAR",
+        "Engname": "Tetsuhiru Nonaka",
+        "TeamEngAbbrName": "BEAR",
+        "SId": {
+          "Value": "0L214446227111333035"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1993",
+        "Acnt": "0000000177",
+        "KindCode": "A",
+        "TeamNo": "AEE011",
+        "TotalTeamGames": 90,
+        "TotalGames": 29,
+        "DefendStationName": "P",
+        "DefendCnt": 41,
+        "PutoutCnt": 10,
+        "AssistCnt": 29,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 2,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9512,
+        "TotalYearGames": 29
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "1993": [
+          {
+            "SId": {
+              "Value": "0M015227521009734800"
+            },
+            "Cdt": "2022-01-15T06:19:11",
+            "Mdt": "2022-01-15T06:19:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000177",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 470,
+            "PitchCnt": 1754,
+            "StrikeCnt": 1047,
+            "BallCnt": 707,
+            "HittingCnt": 93,
+            "HomeRunCnt": 6,
+            "SacrificeHitCnt": 10,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 40,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 7,
+            "StrikeOutCnt": 71,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 159,
+            "FlyOuts": 100,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2262,
+            "Whip": null,
+            "Goao": 1.59
+          },
+          {
+            "SId": {
+              "Value": "0M015227527371219314"
+            },
+            "Cdt": "2022-01-15T06:19:11",
+            "Mdt": "2022-01-15T06:19:11",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "1993",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000177",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 155,
+            "PitchCnt": 601,
+            "StrikeCnt": 347,
+            "BallCnt": 254,
+            "HittingCnt": 34,
+            "HomeRunCnt": 4,
+            "SacrificeHitCnt": 0,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 23,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 50,
+            "FlyOuts": 30,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2481,
+            "Whip": null,
+            "Goao": 1.6666
+          }
+        ]
+      }
+    }
+  }
+}

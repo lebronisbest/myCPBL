@@ -1,0 +1,131 @@
+{
+  "playerID": "0000003752",
+  "collectedAt": "2025-11-14 09:19:22",
+  "profile": {
+    "playerID": "0000003752",
+    "name": "Alex Sanchez",
+    "nameFirst": "Alex",
+    "nameLast": "Sanchez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "186",
+    "weight": "91",
+    "born": "1966-04-08",
+    "debut": "1995-06-23",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Alex Sanchez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "TIGER",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Alex Sanchez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214449384528923536"
+        },
+        "Cdt": "2021-08-02T12:28:57",
+        "Mdt": "2021-08-02T12:28:57",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1995",
+        "Acnt": "0000003752",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 0,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 45.1,
+        "Whip": 1.257,
+        "Era": 1.985,
+        "PlateAppearances": 192,
+        "PitchCnt": 709,
+        "HittingCnt": 31,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 26,
+        "IntentionalBasesONBallsCnt": 3,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 19,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 15,
+        "EarnedRunCnt": 10,
+        "GroundOut": 78,
+        "FlyOut": 37,
+        "Goao": 2.1081,
+        "SacrificeHitCnt": 2,
+        "SacrificeFlyCnt": 1,
+        "PK": 0.0,
+        "Avg": 0.1913,
+        "Bbk": 1.421,
+        "K9": 3.772,
+        "B9": 5.161,
+        "H9": 6.154
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "TIGER",
+        "Engname": "Alex Sanchez",
+        "TeamEngAbbrName": "TIGER",
+        "SId": {
+          "Value": "0L214446121606590828"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1995",
+        "Acnt": "0000003752",
+        "KindCode": "A",
+        "TeamNo": "ABB011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 13,
+        "PutoutCnt": 2,
+        "AssistCnt": 11,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {}
+}

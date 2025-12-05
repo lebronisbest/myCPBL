@@ -1,0 +1,123 @@
+{
+  "playerID": "0000000849",
+  "collectedAt": "2025-11-14 09:18:12",
+  "profile": {
+    "playerID": "0000000849",
+    "name": "Mario Encarnacion",
+    "nameFirst": "Mario",
+    "nameLast": "Encarnacion",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "188",
+    "weight": "110",
+    "born": "1975-09-24",
+    "debut": "2005-04-16",
+    "nationality": "Dominican Republic",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": "https://en.cpbl.com.tw/theme/client/images/player_no_img.jpg"
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Mario Encarnacion",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Mario Encarnacion",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640348688637560"
+        },
+        "Cdt": "2024-11-20T17:47:14",
+        "Mdt": "2024-11-20T17:47:14",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000849",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 66,
+        "PlateAppearances": 258,
+        "HitCnt": 225,
+        "RunBattedINCnt": 45,
+        "ScoreCnt": 42,
+        "HittingCnt": 69,
+        "OneBaseHitCnt": 42,
+        "TwoBaseHitCnt": 10,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 17,
+        "TotalBases": 130,
+        "StrikeOutCnt": 67,
+        "StealBaseOKCnt": 3,
+        "Obp": 0.3953,
+        "Slg": 0.5777,
+        "Avg": 0.3066,
+        "DoublePlayBatCnt": 9,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 32,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 1,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 64,
+        "FlyOut": 25,
+        "Goao": 2.56,
+        "Ops": 0.973,
+        "SB": 0.75,
+        "TA": 1.0,
+        "Ssa": 1001.666,
+        "Xbh": 27,
+        "Bbk": 0.492
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Mario Encarnacion",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0O325640873057217512"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000849",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 101,
+        "TotalGames": 65,
+        "DefendStationName": "OF",
+        "DefendCnt": 115,
+        "PutoutCnt": 111,
+        "AssistCnt": 2,
+        "ErrorCnt": 2,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.9826,
+        "TotalYearGames": 65
+      }
+    ]
+  },
+  "splits": {}
+}

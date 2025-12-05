@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000036",
+  "collectedAt": "2025-11-12 08:11:42",
+  "profile": {
+    "playerID": "0000000036",
+    "name": "Robert Marquez",
+    "nameFirst": "Robert",
+    "nameLast": "Marquez",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "0",
+    "height": "181",
+    "weight": "82",
+    "born": "1973-04-21",
+    "debut": "2004-03-04",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Robert Marquez",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Robert Marquez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0L214449498573146537"
+        },
+        "Cdt": "2021-08-02T12:29:09",
+        "Mdt": "2021-08-02T12:29:09",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2004",
+        "Acnt": "0000000036",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "PitchStarting": 5,
+        "PitchCloser": 7,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 37.2,
+        "Whip": 1.566,
+        "Era": 2.867,
+        "PlateAppearances": 173,
+        "PitchCnt": 603,
+        "HittingCnt": 41,
+        "HomeRunCnt": 2,
+        "BasesONBallsCnt": 18,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 3,
+        "StrikeOutCnt": 22,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 12,
+        "GroundOut": 52,
+        "FlyOut": 37,
+        "Goao": 1.4054,
+        "SacrificeHitCnt": 4,
+        "SacrificeFlyCnt": 3,
+        "PK": 0.0,
+        "Avg": 0.2827,
+        "Bbk": 0.954,
+        "K9": 5.256,
+        "B9": 4.3,
+        "H9": 9.796
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Robert Marquez",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0L214446312123158241"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2004",
+        "Acnt": "0000000036",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 12,
+        "DefendStationName": "P",
+        "DefendCnt": 10,
+        "PutoutCnt": 1,
+        "AssistCnt": 6,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.7,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2004": [
+          {
+            "SId": {
+              "Value": "0M015140392013920604"
+            },
+            "Cdt": "2022-01-15T03:53:59",
+            "Mdt": "2022-01-15T03:53:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000036",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 126,
+            "PitchCnt": 423,
+            "StrikeCnt": 262,
+            "BallCnt": 161,
+            "HittingCnt": 32,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 2,
+            "BasesONBallsCnt": 14,
+            "IntentionalBasesONBallsCnt": 1,
+            "HitBYPitchCnt": 3,
+            "StrikeOutCnt": 15,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 38,
+            "FlyOuts": 24,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3076,
+            "Whip": null,
+            "Goao": 1.5833
+          },
+          {
+            "SId": {
+              "Value": "0M015140398385414118"
+            },
+            "Cdt": "2022-01-15T03:53:59",
+            "Mdt": "2022-01-15T03:53:59",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2004",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000036",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 47,
+            "PitchCnt": 177,
+            "StrikeCnt": 106,
+            "BallCnt": 71,
+            "HittingCnt": 9,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 1,
+            "SacrificeFlyCnt": 1,
+            "BasesONBallsCnt": 4,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 0,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 14,
+            "FlyOuts": 13,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2195,
+            "Whip": null,
+            "Goao": 1.0769
+          }
+        ]
+      }
+    }
+  }
+}

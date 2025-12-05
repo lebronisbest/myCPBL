@@ -1,0 +1,131 @@
+{
+  "playerID": "0000000810",
+  "collectedAt": "2025-11-14 01:10:14",
+  "profile": {
+    "playerID": "0000000810",
+    "name": "Bobby Munoz",
+    "nameFirst": "Bobby",
+    "nameLast": "Munoz",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "201",
+    "weight": "105",
+    "born": "1968-03-03",
+    "debut": "2003-05-08",
+    "nationality": "Puerto Rico",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Bobby Munoz",
+        "PersKindCode": "A",
+        "TeamAbbrName": "COBRAS",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "R",
+        "HittingHabit": "R",
+        "Engname": "Bobby Munoz",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214449475030261810"
+        },
+        "Cdt": "2021-08-02T12:29:06",
+        "Mdt": "2021-08-02T12:29:06",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2003",
+        "Acnt": "0000000810",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "PitchStarting": 0,
+        "PitchCloser": 14,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 0,
+        "Loses": 1,
+        "SaveOK": 7,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 17.0,
+        "Whip": 1.235,
+        "Era": 2.647,
+        "PlateAppearances": 69,
+        "PitchCnt": 276,
+        "HittingCnt": 17,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 4,
+        "IntentionalBasesONBallsCnt": 1,
+        "HitBYPitchCnt": 1,
+        "StrikeOutCnt": 14,
+        "WildPitchCnt": 1,
+        "BalkCnt": 0,
+        "RunCnt": 5,
+        "EarnedRunCnt": 5,
+        "GroundOut": 18,
+        "FlyOut": 15,
+        "Goao": 1.2,
+        "SacrificeHitCnt": 3,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2786,
+        "Bbk": 0.357,
+        "K9": 7.411,
+        "B9": 2.117,
+        "H9": 9.0
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "COBRAS",
+        "Engname": "Bobby Munoz",
+        "TeamEngAbbrName": "COBRAS",
+        "SId": {
+          "Value": "0L214446442578853773"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2003",
+        "Acnt": "0000000810",
+        "KindCode": "A",
+        "TeamNo": "AII011",
+        "TotalTeamGames": 100,
+        "TotalGames": 14,
+        "DefendStationName": "P",
+        "DefendCnt": 6,
+        "PutoutCnt": 0,
+        "AssistCnt": 6,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 14
+      }
+    ]
+  },
+  "splits": {}
+}

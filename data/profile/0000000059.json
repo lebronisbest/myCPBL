@@ -1,0 +1,246 @@
+{
+  "playerID": "0000000059",
+  "collectedAt": "2025-11-12 08:11:49",
+  "profile": {
+    "playerID": "0000000059",
+    "name": "Matthew Beech",
+    "nameFirst": "Matthew",
+    "nameLast": "Beech",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "61",
+    "height": "192",
+    "weight": "95",
+    "born": "1972-01-20",
+    "debut": "2005-05-29",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Matthew Beech",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/theme/client/images/player_no_img.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Matthew Beech",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325640267933660677"
+        },
+        "Cdt": "2024-11-20T17:47:05",
+        "Mdt": "2024-11-20T17:47:05",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2005",
+        "Acnt": "0000000059",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "PitchStarting": 8,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 2,
+        "Loses": 4,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 48.2,
+        "Whip": 1.335,
+        "Era": 2.958,
+        "PlateAppearances": 213,
+        "PitchCnt": 833,
+        "HittingCnt": 41,
+        "HomeRunCnt": 1,
+        "BasesONBallsCnt": 24,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 6,
+        "StrikeOutCnt": 48,
+        "WildPitchCnt": 4,
+        "BalkCnt": 0,
+        "RunCnt": 21,
+        "EarnedRunCnt": 16,
+        "GroundOut": 70,
+        "FlyOut": 24,
+        "Goao": 2.9166,
+        "SacrificeHitCnt": 5,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2303,
+        "Bbk": 0.625,
+        "K9": 8.876,
+        "B9": 4.438,
+        "H9": 7.582
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Matthew Beech",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0O325641214024737965"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2005",
+        "Acnt": "0000000059",
+        "KindCode": "A",
+        "TeamNo": "AJK011",
+        "TotalTeamGames": 100,
+        "TotalGames": 8,
+        "DefendStationName": "P",
+        "DefendCnt": 12,
+        "PutoutCnt": 0,
+        "AssistCnt": 12,
+        "ErrorCnt": 0,
+        "JoinDoublePlayCnt": 0,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 1.0,
+        "TotalYearGames": 8
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2005": [
+          {
+            "SId": {
+              "Value": "0O325778610515957252"
+            },
+            "Cdt": "2024-11-20T21:37:40",
+            "Mdt": "2024-11-20T21:37:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000059",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 172,
+            "PitchCnt": 682,
+            "StrikeCnt": 414,
+            "BallCnt": 268,
+            "HittingCnt": 34,
+            "HomeRunCnt": 1,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 21,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 5,
+            "StrikeOutCnt": 41,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 52,
+            "FlyOuts": 19,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2361,
+            "Whip": null,
+            "Goao": 2.7368
+          },
+          {
+            "SId": {
+              "Value": "0O325778616887431766"
+            },
+            "Cdt": "2024-11-20T21:37:40",
+            "Mdt": "2024-11-20T21:37:40",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2005",
+            "KindCode": "A",
+            "PitcherAcnt": "0000000059",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 41,
+            "PitchCnt": 151,
+            "StrikeCnt": 89,
+            "BallCnt": 62,
+            "HittingCnt": 7,
+            "HomeRunCnt": 0,
+            "SacrificeHitCnt": 3,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 3,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 1,
+            "StrikeOutCnt": 7,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 18,
+            "FlyOuts": 5,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2058,
+            "Whip": null,
+            "Goao": 3.6
+          }
+        ]
+      }
+    }
+  }
+}

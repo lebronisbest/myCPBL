@@ -1,0 +1,25 @@
+{
+  "playerID": "0000003082",
+  "collectedAt": "2025-11-12 08:19:26",
+  "profile": {
+    "playerID": "0000003082",
+    "name": "HSU Jung Chuan",
+    "nameFirst": "Jung Chuan",
+    "nameLast": "HSU",
+    "position": "Center-Fielder",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "77",
+    "born": "1985-10-21",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {},
+  "fielding": {},
+  "splits": {}
+}

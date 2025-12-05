@@ -1,0 +1,130 @@
+id,TSG202501010
+version,2
+info,visteam,RAK
+info,hometeam,TSG
+info,site,TPE01
+info,date,2025/01/01
+info,number,0
+info,gametype,regular
+info,starttime,6:35PM
+info,daynight,night
+info,innings,9
+info,tiebreaker,0
+info,usedh,true
+info,umphome,(none)
+info,ump1b,(none)
+info,ump2b,(none)
+info,ump3b,(none)
+info,howscored,unknown
+info,pitches,pitches
+info,temp,0
+info,winddir,unknown
+info,windspeed,-1
+info,fieldcond,unknown
+info,precip,unknown
+info,sky,unknown
+info,timeofgame,0
+info,attendance,0
+start,chenc633,"CHEN Chen Wei",0,1,7
+start,linxl286,"LIN Li",0,2,9
+start,lianc132,"LIANG Chia Jung",0,3,5
+start,linxh467,"LIN Hung Yu",0,4,10
+start,linxt618,"LIN Tzu Wei",0,5,4
+start,linxc345,"LIN Chih Ping",0,6,3
+start,chanm282,"CHANG Min Hsun",0,7,2
+start,linxc235,"LIN Cheng Hua",0,8,8
+start,maxxc240,"MA Chieh Sen",0,9,6
+start,jonab555,"Jonathan BERMUDEZ",0,0,1
+start,wangp340,"WANG Po Hsuan",1,1,9
+start,tsent927,"TSENG Tzu Yu",1,2,6
+start,wangp935,"WANG Po Jung",1,3,7
+start,stevm239,"Steven MOYA",1,4,10
+start,jhanj211,"JHANG Jhao Yuan",1,5,2
+start,wuxxn649,"WU Nien Ting",1,6,5
+start,tseny301,"TSENG Yu Ching",1,7,8
+start,huxxk643,"HU Kuan Yu",1,8,4
+start,tuxxc753,"TU Chia Ming",1,9,3
+start,bradh507,"Bradin HAGENS",1,0,1
+play,1,0,chenc633,32,BFBBFC,S3
+play,1,0,linxl286,02,SC,S9.1-3
+play,1,0,lianc132,01,C,43/G.3-H;1-2
+play,1,0,linxh467,02,CC,S7.2-3
+play,1,0,linxt618,11,BC,7/F
+play,1,0,linxc345,41,BSBBB,W.1-2
+play,1,0,chanm282,01,C,S8.3-H;2-3;1X2(864)
+play,1,1,wangp340,02,CCS,K
+play,1,1,tsent927,12,BCC,S7
+play,1,1,wangp935,,BBBCC,CS2
+play,1,1,wangp935,01,C,K
+play,2,0,linxc235,12,FBCC,S3
+play,2,0,maxxc240,12,BFC,63/G
+play,2,0,chenc633,02,CCC,K
+play,2,0,linxl286,22,CBFBC,63/G
+play,2,1,stevm239,01,C,HR
+play,2,1,jhanj211,22,CSBBC,6/P
+play,2,1,wuxxn649,22,CBBC,4/P
+play,2,1,tseny301,11,BC,7/F
+play,3,0,lianc132,12,CFBS,K
+play,3,0,linxh467,02,FC,63/G
+play,3,0,linxt618,22,BBFSS,K
+play,3,1,huxxk643,32,BBBCFS,K
+play,3,1,tuxxc753,11,BC,43/G
+play,3,1,wangp340,12,FFFBS,K
+play,4,0,linxc345,22,FBBSS,K
+play,4,0,chanm282,22,BSBC,S8
+play,4,0,linxc235,11,BC,64(1)3/GDP
+play,4,1,tsent927,22,BCBFC,S3
+play,4,1,wangp935,01,C,S9.1-2
+play,4,1,stevm239,01,C,8/F.2-3;1-2
+play,4,1,jhanj211,22,BFBC,FC5.3XH(52);2-2
+play,4,1,wuxxn649,32,CBBFBC,8/F
+play,5,0,maxxc240,22,CFBBFFS,K
+play,5,0,chenc633,01,C,31/G
+play,5,0,linxl286,32,BBFFBS,K
+play,5,1,tseny301,22,CBCBFC,43/G
+play,5,1,huxxk643,22,FBCBS,K
+play,5,1,tuxxc753,22,BSBC,7/F
+sub,linxj928,"LIN Jia Hong",1,8,4
+play,6,0,lianc132,12,CBFC,63/G
+play,6,0,linxh467,12,CBSFFC,53/G
+play,6,0,linxt618,21,BBC,S7
+play,6,0,linxc345,32,BBCBC,S8.1-2
+play,6,0,chanm282,40,BBBB,W.2-3;1-2
+play,6,0,linxc235,02,CC,FC2.2XH(2);1-2
+play,6,1,wangp340,02,CCS,K
+play,6,1,tsent927,22,CBBSC,T9
+play,6,1,wangp935,22,BFCBC,3/G.3-H
+sub,wangc228,"WANG Chih Hsuan",0,0,1
+play,6,1,stevm239,22,BFBC,7/F
+sub,huans922,"HUANG Shao Ray",1,0,1
+play,7,0,maxxc240,22,BFBC,S7
+play,7,0,chenc633,22,FBBC,S9.1-3
+play,7,0,linxl286,02,FSC,S9.3-H;1-2
+play,7,0,lianc132,01,C,46(1)3/GDP.2-3
+play,7,0,linxh467,01,C,63/G
+sub,luxxy372,"LU Yung Chen",0,0,1
+play,7,1,jhanj211,22,FFBFBFC,8/F
+play,7,1,wuxxn649,12,BFC,8/F
+play,7,1,tseny301,12,BSFC,8/F
+sub,jixxq929,"JI Qing Ran",1,7,8
+sub,huanq982,"Huang Qun",1,0,1
+play,8,0,linxt618,22,CBBC,S8
+play,8,0,linxc345,11,BC,64(1)3/GDP
+play,8,0,chanm282,41,BBBCB,W
+play,8,0,linxc235,02,CFC,K
+sub,chenk941,"CHEN Kuan Yu",0,0,1
+play,8,1,linxj928,32,BBCCBC,K
+play,8,1,tuxxc753,22,CSBFBC,7/F
+play,8,1,wangp340,32,CBBBFFS,K
+sub,linxs949,"LIN Shi Xiang",1,0,1
+play,9,0,maxxc240,11,BC,S5
+play,9,0,chenc633,22,BFBC,8/F
+play,9,0,linxl286,21,BBC,43/G
+play,9,0,lianc132,12,BFFC,43/G
+sub,chenb779,"CHEN Bo Hao",0,0,1
+sub,chenc159,"CHENG Chin",0,2,9
+play,9,1,tsent927,32,BCBSBFC,K
+play,9,1,wangp935,22,FBBFFC,S3
+play,9,1,stevm239,11,BC,D9.1-3
+sub,lanxy533,"LAN Yin Lun",1,4,12
+play,9,1,jhanj211,22,FBBFFC,S7.2-H;3-H

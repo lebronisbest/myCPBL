@@ -1,0 +1,123 @@
+{
+  "playerID": "0000003354",
+  "collectedAt": "2025-11-14 01:11:12",
+  "profile": {
+    "playerID": "0000003354",
+    "name": "YEH Yen Nan",
+    "nameFirst": "Yen Nan",
+    "nameLast": "YEH",
+    "position": "Catcher",
+    "team": "",
+    "playerNumber": "",
+    "height": "176",
+    "weight": "85",
+    "born": "1984-12-05",
+    "debut": "",
+    "nationality": "Taiwan",
+    "bats": "R",
+    "throws": "R",
+    "imageUrl": ""
+  },
+  "batting": {
+    "D": [
+      {
+        "Name": "YEH Yen Nan",
+        "PersKindCode": "D",
+        "TeamAbbrName": "中信二軍",
+        "AcntImgPath": "/files/atts/0L087782131596288837/S0000003354.jpg",
+        "IsAvgQualify": null,
+        "Engname": "YEH Yen Nan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325640352448259200"
+        },
+        "Cdt": "2024-11-20T17:47:15",
+        "Mdt": "2024-11-20T17:47:15",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2008",
+        "Acnt": "0000003354",
+        "KindCode": "D",
+        "TeamNo": "AHH022",
+        "TotalTeamGames": 28,
+        "TotalGames": 26,
+        "PlateAppearances": 82,
+        "HitCnt": 75,
+        "RunBattedINCnt": 10,
+        "ScoreCnt": 11,
+        "HittingCnt": 17,
+        "OneBaseHitCnt": 11,
+        "TwoBaseHitCnt": 3,
+        "ThreeBaseHitCnt": 2,
+        "HomeRunCnt": 1,
+        "TotalBases": 27,
+        "StrikeOutCnt": 6,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.2682,
+        "Slg": 0.36,
+        "Avg": 0.2266,
+        "DoublePlayBatCnt": 0,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 2,
+        "BasesONBallsCnt": 3,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 2,
+        "StealBaseFailCnt": 1,
+        "GroundOut": 26,
+        "FlyOut": 28,
+        "Goao": 0.9285,
+        "Ops": 0.628,
+        "SB": 0.5,
+        "TA": 0.5593,
+        "Ssa": 323.666,
+        "Xbh": 6,
+        "Bbk": 0.833
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "D": [
+      {
+        "TeamAbbrName": "中信二軍",
+        "Engname": "YEH Yen Nan",
+        "TeamEngAbbrName": "",
+        "SId": {
+          "Value": "0O325641291528297298"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2008",
+        "Acnt": "0000003354",
+        "KindCode": "D",
+        "TeamNo": "AHH022",
+        "TotalTeamGames": 28,
+        "TotalGames": 26,
+        "DefendStationName": "C",
+        "DefendCnt": 140,
+        "PutoutCnt": 130,
+        "AssistCnt": 7,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 5,
+        "StealCnt": 20,
+        "CSPct": 0.2,
+        "Fpct": 0.9785,
+        "TotalYearGames": 26
+      }
+    ]
+  },
+  "splits": {}
+}

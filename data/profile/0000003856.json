@@ -1,0 +1,216 @@
+{
+  "playerID": "0000003856",
+  "collectedAt": "2025-11-12 08:23:32",
+  "profile": {
+    "playerID": "0000003856",
+    "name": "Kevin Riggs",
+    "nameFirst": "Kevin",
+    "nameLast": "Riggs",
+    "position": "Second-Base Man",
+    "team": "",
+    "playerNumber": "",
+    "height": "175",
+    "weight": "80",
+    "born": "1969-02-03",
+    "debut": "1998-06-15",
+    "nationality": "United States",
+    "bats": "R",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {
+    "A": [
+      {
+        "Name": "Kevin Riggs",
+        "PersKindCode": "A",
+        "TeamAbbrName": "WHALES",
+        "AcntImgPath": "/files/atts/0L087782177302020550/S0000003856.jpg",
+        "IsAvgQualify": null,
+        "Engname": "Kevin Riggs",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832349761269735"
+        },
+        "Cdt": "2024-09-06T23:07:13",
+        "Mdt": "2024-09-06T23:07:13",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "1998",
+        "Acnt": "0000003856",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 15,
+        "PlateAppearances": 43,
+        "HitCnt": 36,
+        "RunBattedINCnt": 2,
+        "ScoreCnt": 5,
+        "HittingCnt": 10,
+        "OneBaseHitCnt": 10,
+        "TwoBaseHitCnt": 0,
+        "ThreeBaseHitCnt": 0,
+        "HomeRunCnt": 0,
+        "TotalBases": 10,
+        "StrikeOutCnt": 3,
+        "StealBaseOKCnt": 1,
+        "Obp": 0.3953,
+        "Slg": 0.2777,
+        "Avg": 0.2777,
+        "DoublePlayBatCnt": 1,
+        "SacrificeHitCnt": 0,
+        "SacrificeFlyCnt": 0,
+        "BasesONBallsCnt": 7,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 0,
+        "StealBaseFailCnt": 0,
+        "GroundOut": 19,
+        "FlyOut": 4,
+        "Goao": 4.75,
+        "Ops": 0.673,
+        "SB": 1.0,
+        "TA": 0.6666,
+        "Ssa": 297.777,
+        "Xbh": 0,
+        "Bbk": 2.333
+      }
+    ]
+  },
+  "pitching": {},
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "WHALES",
+        "Engname": "Kevin Riggs",
+        "TeamEngAbbrName": "WHALES",
+        "SId": {
+          "Value": "0O250832353304651731"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "1998",
+        "Acnt": "0000003856",
+        "KindCode": "A",
+        "TeamNo": "AHH011",
+        "TotalTeamGames": 105,
+        "TotalGames": 10,
+        "DefendStationName": "2B",
+        "DefendCnt": 34,
+        "PutoutCnt": 10,
+        "AssistCnt": 20,
+        "ErrorCnt": 4,
+        "JoinDoublePlayCnt": 7,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8823,
+        "TotalYearGames": 10
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "1998": [
+        {
+          "SId": {
+            "Value": "0O250833254402090353"
+          },
+          "Cdt": "2024-09-06T23:08:44",
+          "Mdt": "2024-09-06T23:08:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003856",
+          "ItemGroupCode": 3,
+          "ItemIndex": 1,
+          "ItemName": "VS. Right",
+          "ItemNote": "R",
+          "PlateAppearances": 38,
+          "HitCnt": 32,
+          "RunBattedINCnt": 2,
+          "HittingCnt": 10,
+          "OneBaseHitCnt": 10,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 10,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 6,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 2,
+          "GroundOuts": 17,
+          "FlyOuts": 3,
+          "Slg": 0.3125,
+          "Obp": 0.421,
+          "Avg": 0.3125,
+          "Ops": 0.734,
+          "Goao": 5.6666
+        },
+        {
+          "SId": {
+            "Value": "0O250833259774474866"
+          },
+          "Cdt": "2024-09-06T23:08:44",
+          "Mdt": "2024-09-06T23:08:44",
+          "CSId": {
+            "Value": "00001000010000000000"
+          },
+          "MSId": {
+            "Value": "00001000010000000000"
+          },
+          "MDeled": false,
+          "Enabled": true,
+          "Year": "1998",
+          "KindCode": "A",
+          "HitterAcnt": "0000003856",
+          "ItemGroupCode": 3,
+          "ItemIndex": 2,
+          "ItemName": "VS. Left",
+          "ItemNote": "L",
+          "PlateAppearances": 5,
+          "HitCnt": 4,
+          "RunBattedINCnt": 0,
+          "HittingCnt": 0,
+          "OneBaseHitCnt": 0,
+          "TwoBaseHitCnt": 0,
+          "ThreeBaseHitCnt": 0,
+          "HomeRunCnt": 0,
+          "TotalBases": 0,
+          "SacrificeHitCnt": 0,
+          "SacrificeFlyCnt": 0,
+          "BasesONBallsCnt": 1,
+          "IntentionalBasesONBallsCnt": 0,
+          "HitBYPitchCnt": 0,
+          "StrikeOutCnt": 1,
+          "GroundOuts": 2,
+          "FlyOuts": 1,
+          "Slg": 0.0,
+          "Obp": 0.2,
+          "Avg": 0.0,
+          "Ops": 0.2,
+          "Goao": 2.0
+        }
+      ]
+    }
+  }
+}

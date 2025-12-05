@@ -1,0 +1,246 @@
+{
+  "playerID": "0000006908",
+  "collectedAt": "2025-11-12 08:24:59",
+  "profile": {
+    "playerID": "0000006908",
+    "name": "Brandon Waddell",
+    "nameFirst": "Brandon",
+    "nameLast": "Waddell",
+    "position": "Pitcher",
+    "team": "",
+    "playerNumber": "44",
+    "height": "190",
+    "weight": "81",
+    "born": "1994-06-03",
+    "debut": "2023-04-01",
+    "nationality": "United States",
+    "bats": "L",
+    "throws": "L",
+    "imageUrl": ""
+  },
+  "batting": {},
+  "pitching": {
+    "A": [
+      {
+        "Name": "Brandon Waddell",
+        "PersKindCode": "A",
+        "TeamAbbrName": "Monkeys",
+        "AcntImgPath": "/files/atts/0N075625366664061919/增44威達爾.jpg",
+        "IsEraQualify": null,
+        "AcntBigImgPath": "",
+        "PitchingHabbit": "L",
+        "HittingHabit": "L",
+        "Engname": "Brandon Waddell",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397325779031031"
+        },
+        "Cdt": "2025-01-03T11:02:12",
+        "Mdt": "2025-01-03T11:02:12",
+        "CSId": {
+          "Value": "00001000010000000000"
+        },
+        "MSId": {
+          "Value": "00001000010000000000"
+        },
+        "MDeled": false,
+        "Enabled": true,
+        "Year": "2023",
+        "Acnt": "0000006908",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 12,
+        "PitchStarting": 12,
+        "PitchCloser": 0,
+        "CompleteGames": 0,
+        "ShoutOut": 0,
+        "NoBaseBalled": 0,
+        "Wins": 5,
+        "Loses": 5,
+        "SaveOK": 0,
+        "SaveFail": 0,
+        "ReliefPointCnt": 0,
+        "InningPitched": 71.0,
+        "Whip": 1.295,
+        "Era": 3.295,
+        "PlateAppearances": 309,
+        "PitchCnt": 1195,
+        "HittingCnt": 78,
+        "HomeRunCnt": 5,
+        "BasesONBallsCnt": 14,
+        "IntentionalBasesONBallsCnt": 0,
+        "HitBYPitchCnt": 4,
+        "StrikeOutCnt": 60,
+        "WildPitchCnt": 5,
+        "BalkCnt": 0,
+        "RunCnt": 39,
+        "EarnedRunCnt": 26,
+        "GroundOut": 83,
+        "FlyOut": 70,
+        "Goao": 1.1857,
+        "SacrificeHitCnt": 8,
+        "SacrificeFlyCnt": 0,
+        "PK": 0.0,
+        "Avg": 0.2756,
+        "Bbk": 0.3,
+        "K9": 7.605,
+        "B9": 1.774,
+        "H9": 9.887
+      }
+    ]
+  },
+  "fielding": {
+    "A": [
+      {
+        "TeamAbbrName": "Monkeys",
+        "Engname": "Brandon Waddell",
+        "TeamEngAbbrName": "Monkeys",
+        "SId": {
+          "Value": "0P003397929301885089"
+        },
+        "Cdt": "0001-01-01T00:00:00",
+        "Mdt": "0001-01-01T00:00:00",
+        "CSId": null,
+        "MSId": null,
+        "MDeled": false,
+        "Enabled": false,
+        "Year": "2023",
+        "Acnt": "0000006908",
+        "KindCode": "A",
+        "TeamNo": "AJL011",
+        "TotalTeamGames": 120,
+        "TotalGames": 12,
+        "DefendStationName": "P",
+        "DefendCnt": 16,
+        "PutoutCnt": 1,
+        "AssistCnt": 12,
+        "ErrorCnt": 3,
+        "JoinDoublePlayCnt": 1,
+        "JoinTripplePlayCnt": 0,
+        "PassedBallCnt": 0,
+        "CaughtStealingCnt": 0,
+        "StealCnt": 0,
+        "CSPct": 0.0,
+        "Fpct": 0.8125,
+        "TotalYearGames": 12
+      }
+    ]
+  },
+  "splits": {
+    "A": {
+      "pitching": {
+        "2023": [
+          {
+            "SId": {
+              "Value": "0P003422544949245148"
+            },
+            "Cdt": "2025-01-03T11:44:13",
+            "Mdt": "2025-01-03T11:44:13",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006908",
+            "ItemGroupCode": 3,
+            "ItemIndex": 1,
+            "ItemName": "VS. Right",
+            "ItemNote": "R",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 172,
+            "PitchCnt": 660,
+            "StrikeCnt": 418,
+            "BallCnt": 242,
+            "HittingCnt": 48,
+            "HomeRunCnt": 2,
+            "SacrificeHitCnt": 2,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 9,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 31,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 49,
+            "FlyOuts": 33,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.3018,
+            "Whip": null,
+            "Goao": 1.4848
+          },
+          {
+            "SId": {
+              "Value": "0P003422544583124175"
+            },
+            "Cdt": "2025-01-03T11:44:13",
+            "Mdt": "2025-01-03T11:44:13",
+            "CSId": {
+              "Value": "00001000010000000000"
+            },
+            "MSId": {
+              "Value": "00001000010000000000"
+            },
+            "MDeled": false,
+            "Enabled": true,
+            "Year": "2023",
+            "KindCode": "A",
+            "PitcherAcnt": "0000006908",
+            "ItemGroupCode": 3,
+            "ItemIndex": 2,
+            "ItemName": "VS. Left",
+            "ItemNote": "L",
+            "GameResultWCnt": null,
+            "GameResultLCnt": null,
+            "SPCnt": null,
+            "CompleteGameCnt": null,
+            "ShoutOutCnt": null,
+            "SaveOKCnt": null,
+            "InningPitchedCnt": null,
+            "InningPitchedDiv3Cnt": null,
+            "PlateAppearances": 137,
+            "PitchCnt": 528,
+            "StrikeCnt": 352,
+            "BallCnt": 176,
+            "HittingCnt": 30,
+            "HomeRunCnt": 3,
+            "SacrificeHitCnt": 6,
+            "SacrificeFlyCnt": 0,
+            "BasesONBallsCnt": 5,
+            "IntentionalBasesONBallsCnt": 0,
+            "HitBYPitchCnt": 2,
+            "StrikeOutCnt": 29,
+            "WildPitchCnt": null,
+            "BalkCnt": null,
+            "RunCnt": null,
+            "EarnedRunCnt": null,
+            "GroundOuts": 34,
+            "FlyOuts": 37,
+            "StealCnt": null,
+            "PitchOutCnt": null,
+            "Era": null,
+            "Avg": 0.2419,
+            "Whip": null,
+            "Goao": 0.9189
+          }
+        ]
+      }
+    }
+  }
+}
